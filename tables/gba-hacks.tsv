@@ -1,101 +1,859 @@
 md5	code	kind	name	src
+00adbd6a694f	AAME	translation	Castlevania - Circle of the Moon (USA) (Pt) (POBRE)	ra
+0111310e79b0		hack	Pokemon Emerald - Final (Deluxe, No Gen VI Exp Share, Vanilla Wi	ra
+013a715ae50e		hack	Pokemon Emerald - League of Legends (v20171209) (C me)	ra
+0168acb0d18c	AMTE	translation	Metroid Fusion (USA) (Ru) (v1.0) (Shedevr)	ra
 01aca1bcd382		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.2) (Aftermarket) (Unl)	lr
+023deff01a52		hack	Castlevania - Aria of Sorrow - Symphony of the Night Edition (Tr	ra
 0281c499edb8		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.6) (Aftermarket) (Unl)	lr
+02865e1b0b38	BS3J	translation	Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Mass	ra
 028812173ffd		homebrew	Apotris (World)	lr
+02b9f72c129f		homebrew	BulletGBA (World) (v5.0) (Aftermarket) (Unl)	ra
+02f10b8aff21		hack	Pokemon Emerald - Legacy (v1.1.0) (TheSmithPlays)	ra
+033f4849d9df		cosmetic	Pokemon - Sapphire Version (USA) (Moemon Gen3) (v2.0)	ra
+04025b24d369		homebrew	Astrohawk Advance (World) (Demo) (Unl)	ra
+04507c08f149	ASPE	prototype	SpongeBob SquarePants - SuperSponge (USA, Europe) (Beta) (2001-0	ra
+0493453a2ed9		homebrew	Bridge Quest (World) (GBA Jam 2021) (Aftermarket) (Unl)	ra
+04fac41821eb		hack	FE8 - Fire Emblem - Homecoming (v1.0.5) (Parrhesia)	ra
+054b20eed28e	BPEE	fix	Pokemon - Emerald Version (USA, Europe) (32-bit RTC+TIMER RNG Fi	ra
+05f5ffcea31f		hack	Pokemon Emerald - Perfect Emerald (Original) (v5.5)	ra
+068c1784d3e6		hack	Pokemon Emerald - Pokemon Heart & Soul (v2.0.6) (Lil Dill)	ra
+06943f4136a4		hack	Pokemon Aquamarine - Topaz (v2.0.2) (AquamarineVaporeon)	ra
+069590b64f62		homebrew	Bust-A-Move GBA (World) (Fan Port by Russ Prince) (Unl)	ra
+06bcdc20120e		homebrew	Gleam (World) (v2006) (Unl)	ra
+06f259a49843		hack	Pokemon FireRed - Pokemon Fuligin (v20120404) (Sloo)	ra
+071019e9ba6d		hack	Pokemon - FireRed Omega (Drayano)	ra
 07969e0362f5		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.7) (Aftermarket) (Unl)	lr
+079d46658562		hack	GBADoom - WAD - Maps of Chaos (Bazooka_Face)	ra
+07c35fe1c718		hack	Pokemon FireRed - Pokemon Vega (En) (v20200823) (Pokemon Vega Te	ra
 080835f4b6bd		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.3) (Aftermarket) (Unl)	lr
+08373925ffbf		homebrew	Coin Fall (World) (GBA Jam 2022) (Aftermarket) (Unl)	ra
+0860a674599a	AAWE	translation	Contra Advance - The Alien Wars EX (USA) (Zh) (v1.0) (Unknown)	ra
+08dec67ed4d8		hack	Pokemon - FireRed Version - Rocket Edition (v1.0) (colonelsalt)	ra
+08e00c1469f8		hack	Pokemon FireRed - Pokemon Minced Fusions (Alpha 2.1) (mincedmead	ra
+092608265cc4		homebrew	OpenLara (World) (Demo) (Aftermarket) (Unl)	ra
+0a0e22c53235	A2CE	cosmetic	Castlevania - Aria of Sorrow (USA) (Recolor) (v1.2) (JonataGuita	ra
+0aa17178edfb		translation	Sonic Advance 2 (USA) (Ru) (v1.0) (Unknown)	ra
+0ab3b3ffa752		homebrew	Starbi Daytrip Cassettedisk (World) (Album) (Aftermarket) (Unl)	ra
+0ad2aa4377ad		hack	Megaman - Battle Network 6 - Cybeast Falzar - MegaRock (v3.04) (	ra
+0b05bbe610ec		homebrew	Discrete Orange (World) (Incube8 Games) (Aftermarket) (Unl)	ra
+0b9462d49fcf		hack	Pokemon Emerald - Too Many Types 2 (v1.5.2) (kobazco)	ra
+0bc483bbb1ba		homebrew	Donkey Kong (World) (Demo) (DragonBASIC) (Aftermarket) (Unl)	ra
+0c0450cf5556		hack	Metroid - Zero Mission - Super Metroid GBA Edition (v4.0) (The B	ra
+0c7177020807		homebrew	Hollow Knight (Wordl) (Beta 2) (Aftermarket) (Elvies)	ra
+0cb3d605b151	KYGE	fix	Yoshi Topsy-Turvy (USA) (TILT Patch)	ra
 0dbbd6df8d26		translation	Mother 3 (Japan) [T-En by Chewy, Jeffman and Tomato 1.3a)	lr
+0eaa0e5cba74		homebrew	Collie Defense (World) (Digital) (Aftermarket) (Unl)	ra
+0eaffe3960f8		homebrew	GBA Microjam '23 (World) (v1.02) (Aftermarket) (Unl)	ra
+0ed0e8a83ccf		hack	FE8 - Grug's Primitive Disadventure (Diamond Is Definitive Editi	ra
 0f55fc941638		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.3) (Aftermarket) (Unl)	lr
+0fdcbecd708e		hack	Pokemon FireRed - Pokemon Crystal Advance Redux (v20260313) (Arn	ra
 0fe6daf45e34	AORJ	translation	Oriental Blue - Ao no Tengai (Japan) [T-En]	lr
+10812395a93c		hack	Pokemon Aquamarine - Aquamarine (v2.0.2) (AquamarineVaporeon)	ra
+113061a5ee4a		hack	AW2 - Fire Emblem Wars (v2.0) (Kartal)	ra
+1131cadf6b48		hack	Final Fantasy Tactics Advance - X (v1.0.3.1) (hance)	ra
+11716b06dad0	AOCJ	translation	Chobits for Game Boy Advance - Atashi Dake no Hito (Japan) (En)	ra
+11b265267e21		hack	FE8 - Fire Emblem - Shackled Power (v1.334) (Sphealnuke)	ra
+11efa888be73		hack	Pokemon FireRed - FRLG.IPS (v1.0) (novameow)	ra
 120daf545bbf		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.7) (Aftermarket) (Unl)	lr
+128590420662		hack	Pokemon FireRed - Shiny Gold Sigma (v1.3.7) (Alex Sanchez)	ra
+12d05fec1eec		hack	FE8 - Pokemblem (v1.20.03) (Vesly)	ra
+130634e04f2b		hack	Pokemon FireRed - AlteRed (v1.9.2) (kingfin128)	ra
+1320997696ea		hack	Pokemon FireRed - Dreary (v1.4) (Anthroyd)	ra
+134d429130c2		hack	Pokemon FireRed - Pokemon Crimson Red (v2.5.2) (Noodle_00)	ra
 13602c6fd1e6	BZ4P	hack	Final Fantasy IV - Sound Restoration hack	lr
+13b62cbc4b42		translation	Medal of Honor - Infiltrator (USA, Europe) (Ru) (Unknown)	ra
+13d7c9ecc69d		homebrew	Elements of Darkness (World) (Demo) (Unl)	ra
+14114836ab7c		hack	Pokemon - Dark Rising Origins (DarkRisingGirl)	ra
+143a4f557d85		hack	FE7 - Fire Emblem - Mistakes Were Made (v3.1) (KainDarkfire)	ra
+1462d70092d9		homebrew	They See Me Rollin' (World) (Kiwijam 2021) (Aftermarket) (Unl)	ra
+15213777d023	BG3E	translation	Dragon Ball Z - Buu's Fury (USA) (Pt) (v1.0) (Breno)	ra
+1544e75b936a		hack	Pokemon Emerald - R.O.W.E. (v2.0.3.2) (rioluwott)	ra
+158ff6129d5d	B3CJ	translation	Summon Night - Craft Sword Monogatari - Hajimari no Ishi (Japan)	ra
 160649dc6cce		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.1) (Aftermarket) (Unl)	lr
 16b84fa95312		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.1) (Aftermarket) (Unl)	lr
+16ef4dfb283d		hack	Pokemon Emerald - Final (Deluxe, Gen VI Exp Share, Vanilla Wilds	ra
+1702da0281e6		hack	Doom - Ultimate Doom - The Way ID Did (Bazooka_Face)	ra
+17c2dbd853dc		hack	Pokemon Emerald - Pokemon - Wishes of Tomorrow (v1.2.6) (Flatfoo	ra
+1826279d8510		hack	Pokemon Emerald - Pokemon Null (v1.2.6) (Terra)	ra
+1854b8c89dc9		translation	Mega Man Battle Network (Europe) (Pt) (v1.0) (TransFac)	ra
+18d34e7af159		hack	Pokemon FireRed - FireRed 251 (Complete) (Chronosplit)	ra
+1983512180b6		hack	Pokemon - FireRed Version - Der Erif (Slike)	ra
+19b30b760b04		hack	Pokemon Emerald - Pokemon Monomyth (v1.1) (Team Monomyth)	ra
+19d45b972662		hack	Pokemon Emerald - Mach Bike Racing (thewaffleman)	ra
+19fd2ecb5304		hack	Metroid ZM - Metroid - Operation Execution (v1.0 - Hotfix) (Roeb	ra
+1a9034291774		hack	Metroid ZM - Desolation (v1.1.2) (jasinchen)	ra
+1ae72dd57f41		cosmetic	Super Mario Advance 3 - Yoshi's Island (Europe) (Color Restorati	ra
+1b7904a96c3a		hack	Pokemon Ruby - Pokemon Islas Doradas (v2.0) (Team Doradas)	ra
+1b838d49ca7c		hack	FE8 - Bells of Byelen (v1.4) (Loog,Team Adversity)	ra
+1b88e8bc5e1c		hack	Pokemon FireRed - Pokemon Fury Red (v2.0) (CosmicView)	ra
+1bc11786a91c		hack	Pokemon FireRed - Hardcore Nuzlocke (v1.3) (Cnat)	ra
+1d0d29c33cc9		hack	Pokemon Emerald - Flora Sky (Completed Dex) (Sky)	ra
 1d35e4868e7b		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.2) (Aftermarket) (Unl)	lr
+1d4b5c5eb1cd	U33J	translation	Shin Bokura no Taiyou - Gyakushuu no Sabata (Japan) (En) (v0.7b	ra
+1d9eb0f4c799		homebrew	Kadu Bird (World) (v1.0) (Aftermarket) (Unl)	ra
+1dabbc7a8618		unlicensed	Digimon Adventure (China) (Prototype) (Sintax)	ra
+1e07bf895e9d		hack	Pokemon FireRed - Rocket Science (Complete) (LocksmithArmy)	ra
 1e2ed077d1db	AGKJ	translation	Gensou Suikoden - Card Stories (Japan) [T-En]	lr
+1e3945e2f9ea		hack	Pokemon Emerald - Fusion 3 (Grillo&Lurge)	ra
+1f674b8f94d3		unlicensed	Kirby Red Diamond	ra
+1ff49ca009cc		hack	Pokemon Ruby - Light Platinum (Pt) (Wesley FG)	ra
+204befeb649c		hack	Metroid Zero Mission - DOOM Hunt for an Apple! (v3.4.1) (Roebloz	ra
+2050e27bdf4b		homebrew	Tetrigram (World) (v1.0) (Aftermarket) (Unl)	ra
 209b53a492ee		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.3) (Aftermarket) (Unl)	lr
+211747564a7e		translation	Grim Adventures of Billy and Mandy, The (USA) (Pt) (v1.0) (Tradu	ra
+21247675e26a		hack	Doom - GBADoom (v2.6) (KippyKip)	ra
+214fd38f121e		translation	Klonoa Heroes - The Legendary Star Medal (Japan) (En) (v1.1.8) (	ra
+2152cd61760a		fix	Super Mario Advance (Color Restoration, Original Enemy Colors, S	ra
+219ec41d577c		hack	Pokemon - FireRed Version - Hypno's Lullaby (7G06)	ra
+21c75cf6ea78		translation	Pokemon - FireRed Version (USA) (Eo) (v0.93) (Kaifi)	ra
+21f934f5738b	BPEE	cosmetic	Pokemon - Emerald Version (USA, Europe) (Moemon Emerald Gen 3) (	ra
+2243d9cce26f		hack	Pokemon FireRed - The New Kanto - Fractured Fate (v20250815) (Re	ra
+228118ce7dfd		hack	Pokemon FireRed - Pokemon Pseudo Red (v1.2.5) (Blackflameds)	ra
+22b622baf610		hack	Metroid Zero Mission - AP Boss Rush (v1.0) (Trivial Man)	ra
 23ed4bcab840	ABFP	hack	Breath of Fire - Sound Restoration (Europe)	lr
+24f2c9254a96		translation	Shaman King - Master of Spirits (Europe) (Zh) (v1.0) (Unknown)	ra
+24f59551c49f		translation	Morning Adventure, The (Spain) (En) (v1.01) (Vague Rant, Prof. 9	ra
+254fafda5e31	AFEJ	translation	Fire Emblem - Fuuin no Tsurugi (Japan) (En) (v1.2.1) (Gringe)	ra
+256b69761459		hack	Sonic Advance 2 - SP (v1.01) (Tracker_TD)	ra
+25f183b62b93		translation	Shaman King - Master of Spirits (Europe) (It) (v1.0d) (Mentz)	ra
+265bf8587c59		homebrew	Worm Wars (USA) (v9.34) (Aftermarket) (Unl)	ra
+2757e5e7b572		homebrew	Xiangui (World) (v20040816) (Unl)	ra
+280f5320f54e	B33E	translation	Santa Clause 3, The - The Escape Clause (USA) (Ru) (MagicGame)	ra
+2887d50b9817		hack	Pokemon Emerald - Final (Deluxe, No Gen VI Exp Share, Vanilla Wi	ra
+292f62b53924	AMTE	translation	Metroid Fusion (USA) (Pt) (v1.0) (Unknown)	ra
+2935aa787a58		hack	Pokemon Emerald - Mini (v1.2.2) (King Cradi)	ra
+29ed385bcfb4		hack	Doom - The Ultimate Doom (Subliminal Siren)	ra
+2a01b36959c9		hack	Golden Sun - Dawn of Djinn (v1.1.4) (JackitK)	ra
+2a61c47153fa		hack	SMA2 - Yet Another Vanilla SMA2 Hack (v1.1) (Gamer Hedgehog)	ra
 2a7a1eebc795		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.5) (Aftermarket) (Unl)	lr
+2ac0c455032e		hack	Pokemon FireRed - Liquid Ocean (Pt) (Alpha v1.2) (Christos)	ra
+2b03e12e180a	AHUE	translation	Shining Soul (USA) (Pt) (v2.0) (Mr. Magoo)	ra
+2c6ecf4b98b1		hack	Metroid - Zero Mission - Scrolls 6 (v6.1) (Conner)	ra
+2c6fbaa9cf37		hack	Pokemon FireRed - Pokemon Eclat Pourpre (En) (v2.0) (Myst, Micke	ra
+2cca01b2f958	RZWJ	fix	Mawaru - Made in Wario (Japan) (Gyro Fix)	ra
 2d01d63435e1		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.7) (Aftermarket) (Unl)	lr
+2d247bfe3a26		hack	Yu-Gi-Oh! Ultimate Masters - Worst CPU Edition (v1.0) (Scrub Bus	ra
+2d3461729e93		hack	FE7 - Fire Emblem - Mistakes Were Made (v3.1 Fixed Growths) (Kai	ra
+2de127d87948		hack	Pokemon FireRed - Shiny Gold Sigma (v1.5.1) (Alex Sanchez)	ra
+2dfeaaab8276		homebrew	SonyC (World) (Demo - MSX Port) (Unl)	ra
+2e13a93cc89c		homebrew	Kimiga Nozomu Eien (Japan) (Fan Port) (Unl)	ra
+2e29bffe513d	A62E	translation	Mega Man Zero 2 (USA) (Pt) (v1.1) (MegaMan_Exe)	ra
+2e8a0b195fb8		hack	Pokemon FireRed - Touhou Puppet Play Enhanced (Reloaded) (v6.8d)	ra
+2e9179020a3d	BFTJ	translation	F-Zero - Climax (Japan) (En) (v1.1) (FCTPT)	ra
+2fe6b141cef9		fix	WarioWare - Twisted (USA) (Gyro Fix)	ra
+2feec25ba8f2	AWAE	improvement	Wario Land 4 (USA, Europe) (Jungle Rumble) (v1.0.4) (djedditt)	ra
+2ffd06d01efe		hack	FE7 - Fire Emblem - Mistakes Were Made (v3.1 DEVIL) (KainDarkfir	ra
+30e6c02acdf3		hack	Pokemon Emerald - Recharged Yellow (v1.9.4) (Jaizu)	ra
 30f60f6ed1fa		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.6) (Aftermarket) (Unl)	lr
+310498d4b2e3		translation	Sonic Advance 3 (USA) (Ru) (MagicGame)	ra
 31321db87c76		translation	Mother 3 (Japan) [T-En by Chewy, Jeffman and Tomato 1.2)	lr
+3135915853aa		cosmetic	Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0	ra
 320506a3ba3e		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.0) (Aftermarket) (Unl)	lr
+332056a1cab3		hack	Pokemon FireRed - Smile (Beta) (Notrisky)	ra
+3367b2f4ac4e		hack	Pokemon Emerald - Elite Redux (v2.5) (darkyy92)	ra
+336a7f9d60a1		homebrew	Sonic Epoch Advance (World) (v20040904) (Unl)	ra
+338974c064c1		hack	Pokemon FireRed - Pokeluv FireRed (v20220825) (Akiak)	ra
+33b79b486c32		hack	Pokemon Ruby - Pokemon Dark Realm (Beta 3) (Duchuy)	ra
+33c513111814		prototype	Sea Boy (USA) (Proto) (2022-10-24)	ra
+344c07ad6b71		homebrew	Super Block Jump (World) (v1.13a) (Aftermarket) (Unl)	ra
+34626887281e		cosmetic	Golden Sun - The Lost Age (Color Correction) (v1.1) (Granville)	ra
+349184896e3c		translation	Legendary Starfy, The (Japan) (En - Japanese Names) (v1.1) (Star	ra
+34d0cf3cadfc		hack	Fire Emblem - The Sacred Stones - Bases and Bandits (ArcherBias)	ra
 34d50b2e3fa3	BKCS	translation	Shin chan - Aventuras en Cineland (Spain) [T-En]	lr
+365fcf9b2391	ALVE	translation	Lost Vikings, The (USA) (Ru) (Shedevr)	ra
+36617ed9b3d6		hack	Castlevania AoS - Call of Chaos (v1.7) (caminopreacher)	ra
+366f654175a8		translation	Legendary Starfy, The (Japan) (En) (v1.1) (Starfy Translation Te	ra
+36865a9b9ac8		hack	Pokemon FireRed - Fused Dimensions (v2.3) (DanteZ.35)	ra
+36eaa1d0f159	AMTE	translation	Metroid Fusion (USA) (Pt) (v0.70) (Unknown)	ra
+36ee38d7a14a		hack	DK - King of Swing Remix (v1.0) (fex34)	ra
+37313f0a503c	A2UJ	translation	Mother 1+2 (Japan) (En) (v20220709) (Jeffman)	ra
+3799e4aee79b		homebrew	Nuclear Love (World) (v1.1) (Aftermarket) (Unl)	ra
+37c496730495		prototype	Adventures of Mr. Bean (Europe) (Demo)	ra
+38057829821c		hack	Pokemon Emerald - Altair (v202009940) (Dr. Akimbo)	ra
+381031341068		hack	Pokemon Emerald - Double Edition (v1.2) (Saiklex)	ra
+3821ecbaaa4b		hack	FE8 - Twilight of the Tyrant (dioRE)	ra
+38342b14fbd1	AJ4E	translation	Earthworm Jim 2 (USA) (Ru) (Unknown)	ra
+39050bd4b968		hack	Fire Emblem - The Sacred Stones - Vision Quest (v3) (Pandan and	ra
+395506b34c20		hack	Pokemon Emerald - No Damage (v1.0) (Cnat)	ra
+3958f95015c1		hack	Rhythm Tengoku - Tempo Up! (v1.0) (Jornker) (En) (Beta 14) (Shaf	ra
+39891f6dc623		demo	WarioWare, Inc. - Trial Version (USA)	ra
+39e286433d45		hack	Pokemon FireRed - Regis Origin (Beta 1) (Hoennwalker)	ra
+3a64e39eb361		hack	FE8 - Fire Emblem - Destined Travels (v1.1) (HunterAurzo)	ra
+3a90ecad7f96		hack	Pokemon Emerald - The Wooloo & Obstagoon (v1.0) (Shachar700)	ra
+3aed7fc1da2d		hack	Pokemon Ruby - Renev (v1.4.3) (AtecainCorp)	ra
+3b03935f605d	BN2E	translation	Naruto - Ninja Council 2 (USA) (Ru) (v1.01) (MagicGame)	ra
+3ba5c639cd01		hack	GBADoom - Master Levels (v20250813) (JosephTheCat)	ra
+3c1061b284c5	AD5J	translation	Mr. Driller A - Fushigi na Pacteria (Japan) (En) (v1.0) (Keep Sm	ra
 3c29922b367d	BRIJ	translation	Rhythm Tengoku (Japan) [T-En]	lr
+3c2a67fc98ad		hack	FE8 - Life of Seiros (Augenis)	ra
+3c793a77ea0c	AXPS	fix	Pokemon - Edicion Zafiro (Spain) (Fix)	ra
+3c9fb4f0b50b		hack	Castlevania AoS - Dawn of Symphony (v1.1) (DarkPrinceAlucard)	ra
+3cb9d8061ec8	ABFE	translation	Breath of Fire (USA) (Ru) (v1.0) (Shedevr)	ra
+3cded5508b03	BZME	translation	Legend of Zelda, The - The Minish Cap (USA) (Ru) (v1.0) (Unknown	ra
+3d26111c90fc		hack	Pokemon Emerald - Recharged Yellow (v1.9.0) (Jaizu)	ra
+3d7603d17a05		hack	Pokemon Emerald - Sirius (v202009940) (Dr. Akimbo)	ra
+3e18faadb97e		hack	Pokemon - Ruby Version - Snakewood (Alt) (Cutlerine)	ra
+3e399fdc568d	AWRE	fix	Advance Wars (USA) (Rev 1) (No Glitch Patch) (Beta) (Bartis1989)	ra
+3e8a8bb1b31f		hack	Pokemon FireRed - Pokemon Korosu (v2016-07-23) (Crizzle)	ra
+3e9c40d826b9		hack	Metroid Zero Mission - Castle (v1.1) (justaicon)	ra
+3ea4d35785f6	AGSE	translation	Golden Sun (USA, Europe) (Pt) (v1.0) (Unknown)	ra
+3ed9de537365		translation	Broken Sword - The Shadow of the Templars (USA) (Ru) (v1.0) (She	ra
+3f170590d44f	BSOE	translation	Shaman King - Master of Spirits (USA) (Ru) (v1.0) (Unknown)	ra
+3f6b9bce0fde	AAWE	translation	Contra Advance - The Alien Wars EX (USA) (Ru) (MagicGame)	ra
+3ff0d0a6d17b		hack	Pokemon FireRed - Pokemon FireRed & LeafGreen+ (v1.5.1) (Deokish	ra
+40bc3fd0d7a5		homebrew	Clock Tower Advance (World) (v1.0) (Aftermarket) (BobSchneeder45	ra
+410c6df8eaef	BR5J	translation	Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (Wii U Extr	ra
+41318776b97f		hack	Pokemon FireRed - Pokemon FireRed Slide (v1.1) (Team Aqua's Hide	ra
+414b953767d1		hack	Pokemon Ruby Destiny - Life of Guardians (destinedjagold)	ra
 41ae16d0c017		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.5) (Aftermarket) (Unl)	lr
+41c079cf9b28		hack	Pokemon FireRed - Sienna (Final) (Manipulation)	ra
+421529c38de1		hack	Wario Land 4 - Burning Nightmares (v1.0) (Hiro-sofT)	ra
+4278162a4708	AQ2J	improvement	Choro Q Advance 2 (Japan) (Link Extras Enabled) (v1.0) (Souzooka	ra
+4288f29631de		hack	Metroid ZM - Return to Zebes (v2.5.4) (alexman25)	ra
+428f79286acc		hack	FE8 - Fire Emblem - Justice & Pride (v6.0) (DrGreen3339)	ra
+42b33d4427cd		translation	Comix Zone (Europe) (Ru) (v1.0) (MagicGame)	ra
+42fd457ee4a5		hack	Pokemon FireRed - Pokemon GS Chronicles (Beta 2.7.6) (Ruki Studi	ra
+43c29e64c16e		translation	Legendary Starfy Origins, The (Japan) (En) (v1.1) (Starfy Transl	ra
+43c413e3b438		homebrew	Picross Advance (World) (GBAX2005) (Aftermarket) (Unl)	ra
+4414d304f1fb	AZLE	translation	Legend of Zelda, The - A Link to the Past & Four Swords (USA) (P	ra
+44214175b0dc		hack	Castlevania - Aria of Sorrow Persephone (v1.0) (caminopreacher)	ra
+44b5e18bb226		hack	Pokemon - Ruby Version - Pokemon Edicion Naranja (Sergio, salvad	ra
 453d4a487346		hack	Moemon Quetzal	lr
+45487c50d750		hack	Pokemon LeafGreen - A Grand Day Out (Cutlerine)	ra
+457fafdf69b5		hack	Pokemon FireRed - Celia's Stupid Romhack (v1.0.0) (celia_dawn)	ra
+45dd08a9db16		hack	FE8 - The Hag in White (v2.5) (SaintRubenio)	ra
+45e0e1501ec4		homebrew	DragonBasic Space Invaders (World) (Unl) (fjsantos)	ra
+463515a7c47e		hack	Pokemon - Emerald Version - Theta Emerald Renev (LCCoolJ95)	ra
 46cf4ec04309		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.4) (Aftermarket) (Unl)	lr
 46d73bfc86b7		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.0) (Aftermarket) (Unl)	lr
+46e28af8f37e	AAWE	translation	Contra Advance - The Alien Wars EX (USA) (Pt) (OX Carnage)	ra
+47d9c4f0caf3		hack	Pokemon Emerald - Acko's Mach-Bike Race (v1.1) (ackolade)	ra
+47f9eeb51ffe		hack	Pokemon FireRed - DarkViolet Version (2019) (Chaos Rush)	ra
+4808c4cbf3f0		hack	FE8 - Pokemblem (v1.22.01) (Vesly)	ra
+484221c32a7f		cosmetic	Donkey Kong Country (Europe) (Palette Restoration) (v1.1) (marc_	ra
 485740f0f003	AE7E	hack	Last Promise, The	lr
+485b91bb623d		hack	Pokemon Emerald - Final (Legacy, New Wilds) (v7.41) (dearman4)	ra
+4865b4b69fcb		hack	Pokemon Emerald - Pokemon Hyper Emerald - Lost Artifacts (En) (v	ra
+48a851befb72		hack	Pokemon FireRed - Pokemon Puffy Pink (v1.3) (TheUltraNerd)	ra
+48f5c9500f40		hack	Pokemon - FireRed Version - Ultra Violet (v1.22) (LocksmithArmy)	ra
+49515946d6e4	AXPE	fix	Pokemon - Sapphire Version (USA, Europe) (Rev 2) (Fix)	ra
 4a991060c2c3	BE8E	hack	Void's Blitzarre Adventure	lr
+4aa7fbd4f1fc		hack	Pokemon Emerald - Trick-or-Treat House (v3.0.7) (tustin2121)	ra
+4aad591dc923		hack	Pokemon FireRed - Let's Go Pikachu (v2024-11-01)	ra
+4aeaac661028		hack	Pokemon Emerald - Smogon Emerald (Yak Attack)	ra
+4b4928fd4c2c		translation	Army Men Advance (USA, Europe) (Pt) (Evil Darkness)	ra
+4b5232047466		hack	Pokemon - The Last Fire Red Version (v4.0.3) (RomsPrid)	ra
+4b866d832fbc		hack	Pokemon - FireRed Version - Pokemon Adventure - Red Chapter (Bet	ra
+4c5b199af5bd		translation	Shaman King - Master of Spirits (Europe) (It) (v1.0a) (Mentz)	ra
+4c879e5cee17		hack	Final Fantasy Tactics Advance Battle (v1.3.1) (LeonarthCG)	ra
 4cbe14d525a5		homebrew	Goodboy Galaxy (World) (v1.2) (Aftermarket) (Unl)	lr
+4cf38083c0e6		hack	Pokemon Emerald - Touhoumon - World Link Revised (v1.8.2) (Aichi	ra
+4d05834b0e72		hack	Pokemon FireRed - Pokemon Odyssey (v4.0.3) (Yggdrasil Project)	ra
+4d128d44cb93		homebrew	Gold Miner (World) (v20230410) (Aftermarket) (FlashPig)	ra
+4d2c51b02e8b		hack	Pokemon Emerald - Legacy (v1.0.0) (TheSmithPlays)	ra
+4d4a87b1db44	BZ3E	hack	Mega Man Zero 3 (USA) (Restoration) (Final) (SCD)	ra
+4e1c73e5c586		hack	Pokemon FireRed - Touhoumon - Another World Revised (v1.9) (Aich	ra
+4ea484ca13a8		hack	Castlevania AoS - Libert(aria)nism (v1.0) (Luminatron)	ra
+4ebd37d4c97a		homebrew	Jump Kid (World) (GBA Jam 2022) (Aftermarket) (Unl)	ra
+4ebdab3dfbbc		hack	Metroid ZM - Spooky Mission (v1.2) (Magconst)	ra
 4ef304a3503a		translation	Phoenix Wright: Ace Attorney – Trials and Tribulations [T-En]	lr
+4efc9b7195ce	AMTE	translation	Metroid Fusion (USA) (Pt) (v1.2) (Solid One)	ra
+4f1e7c60d4fe		translation	Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En)	ra
+4fbee56b6b46	BANE	translation	Van Helsing (USA) (Pt) (v1.2) (Kmikz, Trans-Center)	ra
+4fcc165aab4b		cosmetic	Pokemon - FireRed Version (USA) (Vanilla Moemon) (Unknown)	ra
 4fdb05cdb7bc		hack	Metroid Other ZM	lr
+50286f830336		homebrew	Loonies 8192 (World) (r66 - Sound Fix) (Aftermarket) (Unl)	ra
+5038fcb3ad23		homebrew	Lockjaw - The Overdose (World) (v20060722) (Unl)	ra
+509fc6a040d0		hack	Castlevania - Maria of Sorrow (Simple HUD) (v1.11) (Kyoski)	ra
+50e9dbc37313		prototype	Dark Eden (Unknown) (Prototype)	ra
+50f64d824859		homebrew	Joe Biden for the PS2 (GBA Port)	ra
+514a9520ec57		homebrew	Symbol Merged (World) (Demo) (Aftermarket) (Unl)	ra
+51709fdb15dd		hack	Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version	ra
+520623738456		hack	Pokemon FireRed - Sors (v1.3) (Emulator Fix) (#Vytron)	ra
+520b4396a503		hack	Pokemon - Unbound - Battle Frontier Demo (v2.0.0) (Skeli)	ra
+5222b96b7c95		fix	Mega Man - Battle Network 2 (Europe) (Purple Star) (v1.1) (Souzo	ra
+52ac652509d0		hack	Pokemon FireRed - Pokemon Black Dark (Beta 4) (Jo7a)	ra
+52e902cf2c12		hack	Pokemon Emerald - Run & Bun (v1.07) (dekzeh)	ra
+5300b8544806		hack	Pokemon Emerald - Inclement Emerald (v1.13) (Buffel Saft)	ra
+538511d215e1		hack	Golden Sun - The Lost Age Reloaded (USA, Europe) (v1.80a) (Caled	ra
+53cf77a1f328		hack	Pokemon FireRed - Pokemon LuigiGreen (v20250929) (DogPond4)	ra
+541c6e3e1b50	ATKJ	translation	Tekken Advance (Japan) (Pt) (v0.98) (Dark Blade)	ra
+543513d5b6c5		improvement	Sword of Mana (USA) (Quick Menu) (v1.1) (Bosn)	ra
+54429b3f013b		hack	Fire Emblem - Rekka no Ken - 7if	ra
+546762eec62f	A2UJ	translation	Mother 1+2 (Japan) (En) (v1.0) (Unknown)	ra
+55515ba21dab		translation	Shrek - Hassle at the Castle (USA) (Ru) (v1.0) (MagicGame)	ra
+555a56bd1612	BRRE	translation	Bratz - Rock Angelz (USA, Europe) (Ru) (Unknown)	ra
+5602946baa84		hack	FE8 - The Shadow of Dawn (v1.4) (Vorgus)	ra
+564728f95348		homebrew	Popeye The Sailor Meets Ali Baba's Forty Thieves (World) (Afterm	ra
+56a151cd2cfc		hack	Pokemon Ruby Destiny - Reign of Legends (destinedjagold)	ra
+56ceb82a9637		hack	FE8 - Touhou Emblem (v1.0.3) (Rye on Speed)	ra
+571e36cb91d4		hack	Pokemon Emerald - Pokemon Modern Emerald (v3.1b) (resetes12)	ra
+57272c196288		hack	Pokemon Emerald - Pokemon Turky Version (v20230313) (chowder908)	ra
+5849e6fc0197		hack	Pokemon FireRed - Chaos Black (Fixed) (No Bags) (v3.1) (Mewthree	ra
+587ecfd51dbe		hack	Pokemon LeafGreen - Garbage Green (v2024-01-25) (Spegasparce)	ra
+58a2315fc434		hack	Metroid ZM - Desolation (v1.3.1) (jasinchen)	ra
+58a5219c5e45		hack	FE8 - Fire Emblem - The Phantom King (v20240315) (RandomMercenar	ra
+58ba9fcfdfd6	BR4J	translation	Rockman EXE 4.5 - Real Operation (Japan) (En-Europe) (v1.1) (The	ra
+597517da6bdd		hack	Pokemon Emerald - Pokemon All In (v1.0) (Chris Piché)	ra
+59bcfa4952f2		homebrew	Chopper (World) (GBAX 2004 Coding Competition) (Unl)	ra
+5b5275c132cc	A62E	hack	Mega Man Zero 2 (USA) (Restoration) (Final) (SCD)	ra
+5ba0e7e779b8		hack	Pokemon Aquamarine - Amethyst (v2.0.2) (AquamarineVaporeon)	ra
+5c5c04fcc364		cosmetic	Pokemon - FireRed Version (USA) (Moemon Gen 3) (v2.0)	ra
+5c7ff62bc503		hack	FE8 - Fire Emblem - The Sacred Trilogy (v2.1) (blood)	ra
+5cae8873bbd4		hack	Pokemon Emerald - Final (Legacy, Vanilla Wilds Plus) (v7.41) (de	ra
+5cfd19f0fdd9	AAUJ	translation	Shin Megami Tensei (Japan) (En) (v1.3b) (Gymzatan)	ra
+5d544d3c034b		hack	FE8 - Westrian War (v11) (oatmealman)	ra
+5d5cfebb9175		hack	Sonic Advance 3 - SP (v1.03) (Tracker_TD)	ra
+5db729231af8		hack	Pokemon FireRed - Chaos Black (Fixed) (v3.1) (Mewthree Inc.)	ra
+5db9d07fc987		homebrew	Thinking With Boxes (World) (GMTK Game Jam 2021) (Aftermarket) (	ra
+5e3a0491f905		hack	Golden Sun TLA - Alex Path (v1.16) (bidoof3836)	ra
+5e405116bf9d		hack	Castlevania - Maria of Sorrow (Minimal HUD) (v1.11) (Kyoski)	ra
+5e47fbe473f0		hack	FE8 - Fire Emblem - Bound Destiny (v1.06) (iamw05)	ra
+5e745fd1932d	B24E	translation	Pokemon Mystery Dungeon - Red Rescue Team (USA, Australia) (Pt)	ra
+5ea8ba8e1311		hack	FE8 - Ava Turr - Ace Attorney (v1.1) (knabepicer)	ra
 5ec303e93601		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.4) (Aftermarket) (Unl)	lr
+5edcf2af8c46		hack	Pokemon Emerald - Rogue EX (v1.3.2a) (Pokabbie)	ra
+5eeaceab1687		hack	Pokemon FireRed - Animon (v1.11) (TwoSharp)	ra
 5f45d090c335		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.4) (Aftermarket) (Unl)	lr
+5f78da393160		hack	Pokemon Sapphire - Royal Sapphire (v1.7) (ShockinglyGongas)	ra
+5f91214a7b56	BPEE	translation	Pokemon - Emerald Version (USA, Europe) (Pt) (Zambrakas)	ra
+5ff749b6f198		homebrew	Touhou Kaisekiki - Arabasiri (World) (Aftermarket) (Unl)	ra
+604b960e6241		hack	Castlevania - HoD - Maxim Story Mode (v1.0) (caminopreacher)	ra
+6074f5ee69d1		hack	Pokemon FireRed - Pokemon Odyssey (v4.0.0) (Yggdrasil Project)	ra
+609b56cf77e1		homebrew	Funny Bird Game 2 (World) (Aftermarket) (Unl)	ra
+6100f7272502	AE2J	fix	Battle Network - Rockman EXE 2 (Japan) (Purple Star) (v1.1) (Sou	ra
+6128822121ed		hack	Metroid Zero Mission - Juicy Mission (v1.0.3) (Frydi)	ra
+613250ab206b		hack	Pokemon Aquamarine - Turquoise (v2.0.2) (AquamarineVaporeon)	ra
+617a3839430f		hack	Pokemon - Ruby Version - Snakewood (Cutlerine)	ra
+6198e2ff8b6c		translation	Sonic Advance (USA) (Ru) (v1.0) (Pirate)	ra
+61e6f1e1222c		hack	FE8 - Cerulean Crescent (v1.12) (Rivian)	ra
+626a6f113445		fix	Legend of Zelda, The - The Minish Cap (European Backport Edition	ra
+6279166857ce		hack	Pokemon - Emerald Version - Glazed (v7.0) (Lucbui)	ra
+62cbaa12eab1		hack	Pokemon Emerald - Final (Deluxe, Gen VI Exp Share) (v7.41) (dear	ra
+62fd0fb640c7	A2UJ	translation	Mother 1+2 (Japan) (Es) (v0.5.1) (Z3R0)	ra
+6307707a2d89		hack	Pokemon - Jupiter Version	ra
+63092ec9a767		hack	Pokemon FireRed - FireRed Extended (v3.0.3) (DjTarma)	ra
+6349d2daa520		hack	FE8 - Crowns and Thrones (v3) (RandomMercenary)	ra
+6361230f25bb		hack	Pokemon - Fat Kid (Le Pug)	ra
+63940c626d3b		hack	Pokemon FireRed - Sword and Shield Ultimate Plus (En) (v1.2.1.2)	ra
+639eee046629		hack	Pokemon FireRed - Smashmons - Spirit Red (v1.02) (Manekimoney)	ra
+63af39f8aca4		hack	Pokemon Emerald - Pit of 100 Trials (v1.8.0 - No Debug) (Archie)	ra
 63b867b8c958		homebrew	Goodboy Galaxy (Demo) (Pt) (v1.0.3) (Aftermarket) (Unl)	lr
+64ea794b3a59		hack	Pokemon FireRed - Yu-Gi-Oh Pokeduel (v4.0.6) (ortz3)	ra
+65080cc9ae25		homebrew	Portal Advance (World) (v20161112) (Aftermarket) (Ashley Samuels	ra
 651f074ec9c4		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.7) (Aftermarket) (Unl)	lr
+65581ef54ca8		hack	Pokemon Emerald - Pokemon Lazarus (v2.0) (Nemo622)	ra
 659e6b097a54	AE7E	hack	Fire Emblem - Requiem	lr
 65c1ce925796	BZ6P	hack	Final Fantasy VI - Sound Restoration hack and few framerate drop	lr
+666527a5990e		translation	Pokemon - Sapphire Version (USA) (Ru) (v1.0) (Gektor)	ra
+672754e592a5		hack	FE8 - Fire Emblem - Twisted Heart - Rise of the Demon King (v1.1	ra
+675c0a971803	A5NE	translation	Donkey Kong Country (USA) (Pt) (Nenhum)	ra
 68031ae06087		translation	Mother 3 (Japan) [T-En by Chewy, Jeffman and Tomato 1.3+fix)	lr
 68806f7e40e1	A2UJ	translation	Mother 1+2 (Japan) [T-En]	lr
+68b60723eb7a		hack	Pokemon FireRed - Sweet 2th (Ephraim225) (hackrepairman fix)	ra
+691103ca84c8		hack	Pokemon Emerald - Pokemon Black Pearl Emerald (v1.0.1) (CD0)	ra
+69e6d8829b7b		homebrew	Metal Gear Solid 2D - Sensible (World) (v0.31) (Demo) (Unl)	ra
+69ea9b894e5f		cosmetic	Pokemon - FireRed Version (USA) (Moemon-Revival Project)	ra
+6a99e07b9baf		hack	Pokemon Emerald - Cave Escape (v20250109) (Ketchupplant)	ra
+6b00baff6959	BR4J	translation	Rockman EXE 4.5 - Real Operation (Japan) (Upgrade patch) (v1.1a)	ra
+6b83016bbf8e		hack	Pokemon FireRed - Uncanny Version (v1.0) (RetroNC)	ra
+6c7f18dd3d31		hack	FE8 - Duty Calls (v1.2.4) (Jack_G)	ra
+6c9979dc4888	U33J	translation	Shin Bokura no Taiyou - Gyakushuu no Sabata (Japan) (En) (v0.7b)	ra
+6cacd13da200	A3AE	cosmetic	Super Mario Advance 3 - Yoshi's Island (USA) (Color Restoration)	ra
 6caff32286c7	B6JJ	translation	Super Robot Taisen J (Japan) [T-En]	lr
+6d2a68e6c751		homebrew	Knight Owls (World) (Alpha v1.3) (GBA Jam 2021) (Aftermarket) (U	ra
+6da65b9770fb		homebrew	Scrolls of Fire (World) (GBA Winter Jam '21) (Aftermarket) (Unl)	ra
+6dc50eda0c53		hack	Pokemon FireRed - Unbound (v2.1.0) (Skeli)	ra
+6de0e616546f		hack	MZM - Spring Break (v2.0) (Jiffy, Frydi)	ra
+6dee3968bb00		homebrew	Hololive Jump! (v2021-07-22) (NishIRL)	ra
+6ea329996dc6		hack	FE8 - The Hag in White (v2.4) (SaintRubenio)	ra
+6eb8b1301385	BSME	translation	Metal Slug Advance (USA) (Pl) (v1.0) (Unknown)	ra
+6f3ba8fece16		hack	FE8 - The Heroes We Deserve (v1.3) (anon98251803)	ra
+6f6536584bcb		hack	FE8 - Andaron Saga (v20250228) (Mangs & Team)	ra
+7088f5789736		translation	Pokemon - Ruby Version (USA) (Pt) (v1.0) (Unknown)	ra
 70dd13d5d0cb	BHRJ	translation	Hagane no Renkinjutsushi - Meisou no Rondo (Japan) [T-En]	lr
+7124c4ba52df		homebrew	Crypt Sweeper (World) (v20251214) (Aftermarket) (Pocket Pulp)	ra
 717539ebe241		homebrew	Goodboy Galaxy (Demo) (Pt) (v1.0.7) (Aftermarket) (Unl)	lr
+7210e467a9e1		hack	FE8 - Fire Emblem - Doubled or Nothing (v1.5.0.0.0.0.0.1) (Arche	ra
+7316b1c897af		hack	Pokemon FireRed - SkyBlue (En) (Beta 3) (MAIDEN)	ra
+7318829b1db7		hack	Metroid - Zero Mission - So Little Bubble (v1.0) (Conner)	ra
+73354c7111d2		hack	FE8 - Fire Emblem - The Dark Amulet (v1.6) (Vorgus)	ra
+734d1cc470ce	BR5J	translation	Rockman EXE 6 - Dennoujuu Gregar (Japan) (En) (v1.1) (exeguy11)	ra
+73cf2958cdb8		fix	Super Mario Advance (Color Restoration, Style Player Palettes) (	ra
+73dd04c37c71		hack	Pokemon FireRed - Pokemon Stigma (Beta 1.6) (Scarlet D.)	ra
+73f4ffdbc667		homebrew	Ballistic (World) (v1.0) (Public Domain) (Unl)	ra
+7543ad7a40fe		hack	Doom II - The Way ID Did (Bazooka_Face)	ra
+75738fa28ba4		homebrew	Spindown (World) (GBA Jam 2026) (Aftermarket) (sfiera)	ra
+75c8f460d0bd		prototype	Uridium Advance and Paradroid 2-in-1 (World) (v20030430) (Afterm	ra
+75da50789d60		hack	Pokemon FireRed - Kanlara Ultimate (v1.0) (Sakakii)	ra
+763ba9a7e7f3		hack	Castlevania - Aria of Sorrow - Persephone (v1.0) (caminopreacher	ra
+766094925834		prototype	Mario Kart XXL (Europe) (Demo)	ra
+76a3ca72300d	AE2E	fix	Mega Man - Battle Network 2 (USA) (Purple Star) (v1.1) (Souzooka	ra
+76b3b3df5a69		hack	Wario Land 4 - Parallel World (v1.03) (beco)	ra
+77038d7f833e	BRIJ	translation	Rhythm Tengoku (Japan) (En) (Demo 8)	ra
 778cbe0cd0d2	FSRJ	translation	Famicom Mini - Dai-2-ji Super Robot Taisen (Japan) (Promo [T-En]	lr
+77c0aa6a7331		improvement	Mario and Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It) (Cart	ra
+77c7b8e0e051		homebrew	Super Smash Land for GBA (World) (v20261022) (Aftermarket) (EmCa	ra
+77cc76298807		hack	Pokemon FireRed - Pokemon Aesthetic Red (v1.1 GBC Font & Battle	ra
+77f7b4bd63b1		hack	FE8 - Hetja's Quest (v0.8.03.000) (d_h)	ra
 78852690de6e		translation	Mother 3 (Japan) [T-En by Chewy, Jeffman and Tomato 1.3)	lr
+78c2342e7b33		hack	Castlevania - Aria of Sorrow - Long Hallway Mod (v1.0) (AhaRom)	ra
+78ea18b7f5d5	BRGE	translation	Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe) (P	ra
+78f5cc71299f		homebrew	Pixel Pup (World) (v1.1.5) (Aftermarket) (Unl)	ra
+794ca5e19d54		hack	Pokemon FireRed - Weird Type Fun (v1.93) (enwaitea)	ra
+795478d588bf		hack	Pokemon FireRed - No Center Challenge (v2.2) (Cnat)	ra
+79b646cfe0c2		hack	Pokemon Emerald - Pokemon Investigations - Turnabout at Sea (v1.	ra
 79f1d3a26ebd		hack	Pokemon Quetzal	lr
+7a856c8add82	AZWJ	demo	Made in Wario (Japan) (Trial)	ra
 7a866795d43a	BPRE	hack	Pokemon rijonAdventures	lr
+7a98d4e8bcdd	BSME	translation	Metal Slug Advance (USA) (Ru) (v1.0) (MagicGame)	ra
+7aef5e455423		hack	Pokémon FireRed - Pokémon Amethyst (v1.1.5) (duck_caper)	ra
+7b5f62775f7c	A5BJ	translation	Chocobo Land - A Game of Dice (Japan) (En) (v1.0) (Nezz)	ra
 7bc82e72f6b9	AMVJ	translation	Magical Vacation (Japan) [T-En]	lr
+7c025e9175c0	BT2E	translation	Teenage Mutant Ninja Turtles 2 - Battle Nexus (USA) (Pt) (v1.0)	ra
+7c4bd16ae2e9		homebrew	Super Bug Advance (World) (v1.3) (Aftermarket) (Unl)	ra
 7c5c06345e69	A2CE	hack	Castlevania Aria of Sorrow Alfred Hack	lr
+7ca4962646a3		hack	Fire Emblem - The Sacred Stones (USA) - Gacha Hack (v1.0) (Leona	ra
+7cacc737e404		homebrew	Mario Pissing Advance (U)	ra
+7cc3f804be35		hack	Pokemon FireRed - Pokemon Verde Musgo (Hard Version) (v2021-05-0	ra
+7ce264c77858		homebrew	Balatro (Jokers Complete v1.0) (GBALATRO)	ra
+7d27519962ff	BRIJ	translation	Rhythm Tengoku (Japan) (En) (Beta 13a)	ra
+7da4e8a85ece		hack	Pokemon Emerald - Pokemon Hodgepodge Platoon (v1.5) (The Pebbler	ra
+7e319f61dc68		hack	Pokemon - Emerald Version - Party Randomizer (v1.1) (Googleben)	ra
+7e61c0196025		hack	FE8 - Archanea Reimagined (v1.2) (darkjaden825698)	ra
+7f6cc86de572		hack	Pokemon Emerald - National History Museum (v1.0.4) (wiz1989)	ra
+7fcce60c248b	B4ZE	translation	Mega Man Zero 4 (USA) (Pt) (v1.0) (Trans-Center)	ra
+7fd9140d1985	AWAE	translation	Wario Land 4 (USA, Europe) (Fr) (v1.0) (Pocket Traduction)	ra
+804f1ddf46f0		hack	Pokemon Ruby - Pokemon Mystical (Ulquiorra)	ra
 8060cbf18b8e	BPEE	hack	Pokemon Glazed	lr
+809378adf0ce		homebrew	Simonchu (World) (gbadev.org Compo 2002) (Unl)	ra
+80c9b3220f3f		hack	FE8 - Trainee Emblem (v1.3) (ArcherBias)	ra
 8184b1b4f6f6		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.0) (Aftermarket) (Unl)	lr
+82d3cfb3da9f		hack	Pokemon FireRed - Operation Digipedia (Proto) (Epitaph93)	ra
 82f5391a2d5f		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.4) (Aftermarket) (Unl)	lr
+83733e0e2d49		hack	Pokemon FireRed - Team Rocket Jessie & James (v1.1) (MrNightolog	ra
+83ecbe0d2587		hack	Pokemon Emerald - Moemon Star Emerald (v1.1c) (Moemon Project)	ra
+8443bb79427e		hack	Pokemon FireRed - Pokemon Verde Musgo (Easy Version) (v2021-05-0	ra
+84e1cdcda94f		hack	FE8 - Lords of the Seas (v2.23) (captainfisting)	ra
+8529f3a45d32		hack	Pokemon - FireRed Version - Radical Red (v4.1) (soupercell)	ra
+853451d18a38		hack	Pokemon FireRed - My Ass (Complete) (Lucas Urso e Bobby)	ra
+861a0c1d7c5c		hack	FE6 - Project Ember (HM) (v1.85) (Brunhilda)	ra
+861d080a4f5a	A2CE	translation	Castlevania - Aria of Sorrow (USA) (Pt) (v20040704) (Castlevania	ra
+868b7b2d07b0		hack	Pokemon Emerald - PokeClassic (v1.3) (danenders)	ra
+86f309bfa93a		hack	Pokemon Emerald - Pokemon Exiled Emerald (Alpha) (QueenOfTheFrea	ra
+87773f973f9a		hack	Pokemon FireRed - Chileno (v6.2.0) (Claudiomon)	ra
+87dbb4e8403f		hack	Pokemon FireRed - Sors (v1.3) (#Vytron)	ra
+87dd1aa6c9e7		hack	Pokemon Emerald - Legacy (v1.1.4) (TheSmithPlays)	ra
+87fd66e82673		hack	Pokemon FireRed - Pokemon Dark Rising - Order Destroyed (DarkRis	ra
+883a1fe8a91d		hack	Gradius Generation - BLACK LABEL (v1.0) (allanrps)	ra
+88586e95f445		hack	Pokemon FireRed - Throwback (v211001) (RichterSnipes)	ra
+885afa637668		homebrew	Apotris (World) (v4.0.2) Ultimate Remix Soundpack (v1.1) (Afterm	ra
+88f766fa2a21	AFEJ	translation	Fire Emblem - Fuuin no Tsurugi (Japan) (En) (v1.1br7) (Gringe)	ra
+89822253cd88		hack	Pokemon Aquamarine - Onyx (v2.0.2) (AquamarineVaporeon)	ra
+89b32ddb0877		hack	FE8 - Fire Emblem - Barry's Bandits (v20190608) (DotDotDot)	ra
+8a03684226dd		hack	Metroid - Zero Mission - Subzero (v1.2) (Conner)	ra
+8a15ba174f69		hack	Pokemon Aquamarine - Garnet (v2.0.2) (AquamarineVaporeon)	ra
+8a8a3dfa3f1b		hack	Metroid - Zero Mission - Salt Mission (v1.0) (alexman25)	ra
+8a9239138f40		hack	Pokemon FireRed - Omega Plus Plus (v3.8)	ra
+8b161729a4c2		hack	Pokemon FireRed - Sun and Moon	ra
 8b2bb42cb8ff		hack	Pokemon Clover	lr
+8b61fa8ab00c		hack	Pokemon Emerald - Pokemon Trade & 'Stache (v1.1) (CSQ)	ra
+8b9af29414d9		hack	F-Zero MV - Vintage Velocity (v1.1) (PowerPanda)	ra
+8ba1cb14a28e		hack	FE8 - Illusory Dungeon (v1.4) (Flouxni)	ra
+8c65de24412e		hack	Yu-Gi-Oh! Ultimate Masters - Invincible Edition (v1.0) (Scrub Bu	ra
+8cd2a5aaee48		cosmetic	Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.2	ra
+8ce34bf20e68		homebrew	3D SnowTank (World) (Demo) (Aftermarket) (Unl)	ra
+8ce9a0b8f033		homebrew	Dragon Tiles (World) (GBAX 2003 Coding Competition) (Unl)	ra
+8d05a2844f02		hack	Pokemon FireRed - Neon Blue (v2.5X) (mcferaligatr)	ra
+8d4ca206cbfe		improvement	Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (v1.3) (itch	ra
 8d626294c442		homebrew	Goodboy Galaxy (Demo) (Ar) (v1.0.7) (Aftermarket) (Unl)	lr
+8daa19fb099c		hack	FE8 - Andaron Saga (v20240803) (Mangs & Team)	ra
+8dc43b5a17a3		hack	FE8 - A Vestrian Tale (v1.2.1) (Roze)	ra
 8df41935661e	A2CE	hack	Castlevania Aria of Sorrow Gebel Hack	lr
+8e186ba96a55		hack	Pokemon Emerald - Super Mariomon (v1.4.2) (Too Many Productions)	ra
+8e501d5abf55		prototype	Fire Eaters - Zero Bandits (Europe) (Demo)	ra
+8ed2444a32de		improvement	Megaman - Battle Network 3 - White Version (USA) (BN3 Plus) (v1.	ra
+9029326a45e0		translation	Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (En)	ra
+902a47ab1b65		hack	Pokemon Emerald - Blazing Emerald (v1.0.4) (struedelmuffin1)	ra
+902d7519ae19		homebrew	Mortal Konsole - Pong Edition (World) (v20040928) (Unl)	ra
+90490aa75c28		hack	Pokemon Emerald - Super Mariomon (v1.4.1) (Too Many Productions)	ra
+9077c93da11a		hack	Pokemon Aquamarine - Opal (v2.0.2) (AquamarineVaporeon)	ra
+90875e086a12	BN2E	translation	Naruto - Ninja Council 2 (USA) (Pt) (v1.1) (Tradu-Gamex)	ra
+9090e1e135ca		translation	Sims 2, The (USA, Europe) (Ru) (MagicGame)	ra
 90a92c962f81	A2CE	hack	Castlevania Akatsuki no Rhapsody - ikusatatsu's castle	lr
+912fc18dff2d		translation	Mega Man Zero 3 (Europe) (Pt) (v1.0) (Trans-Center)	ra
+915adbc01242		hack	Pokemon Emerald - Version Castform (Es) (2.0) (Samu)	ra
 92262059190c	BPRE	hack	Pokemon - AshGray Version	lr
+923609e3ff56		hack	Pokemon FireRed - Dark Rising Kaizo (DarkRisingGirl)	ra
+92943c659a56		homebrew	Luminous (World) (v20051122) (Unl)	ra
+92ea2a8e4ce8		hack	MKSC - Mario Kart R Advance (v1.1) (BlueYoshi)	ra
+93ac19b63fb0		homebrew	Super Wings (World) (NEO Spring Coding Compo 2008) (Aftermarket)	ra
+94586da02bd5		hack	Pokemon FireRed - Ash Kanto - Mewtwo Strikes Back (An_Kit)	ra
 946ddc5b52da		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.1) (Aftermarket) (Unl)	lr
+9489e4852e48		hack	Pokemon Emerald - Pokemon Dual-Type Emerald (v2025-03-09) (tommy	ra
+94a78186f0be		hack	Pokemon FireRed - RNG Strikes Back (Mechakhan)	ra
+94c2be0f2bac		homebrew	Downwell GBA (World) (Demake) (Aftermarket) (Unl)	ra
+957db279fa19		hack	Pokemon FireRed - Azure Horizons (v2023-03-22) (Frostbite, hacks	ra
+959c714ade40	AGLJ	translation	Tomato Adventure (Japan) (En) (v1.1.1) (Unknown W. Brackets)	ra
+9620f46719d7		hack	Pokemon Ruby - Omega Ruby Origins (v1.4.7.7) (Player Brendan)	ra
 9703b3d78d34	ANPF	translation	Aigle de Guerre, L' (France) [T-En]	lr
+97109a5bdfaf		translation	Spyro 2 - Season of Flame (Europe) (Ru) (v1.0) (Pirate)	ra
+97f2b87aab38		hack	Pokemon Journey v1.0	ra
+9821b826c906		hack	Pokemon Emerald - Digimon Emerald Project (v2.0) (Guzeinbuick)	ra
+989079c518c7		hack	Pokemon - Giratina Strikes Back (Sloo)	ra
+9893ecef0083		translation	Love Hina Advance - Shukufuku no Kane ha Naru Kana (Japan) (Fr)	ra
+98caf43aa18a		hack	Pokemon FireRed - Ghost Grey (v1.0.5) (JoeyZeed)	ra
 9936fe254d53		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.7) (Aftermarket) (Unl)	lr
+998551e09734		hack	Fire Emblem - The Sacred Stones - Bandit Emblem (v1.0) (RandomWi	ra
+9a2269e62d38	ASHJ	translation	Play Novel - Silent Hill (Japan) (En) (v0.1) (07151129)	ra
+9a44f0f3bd5b		homebrew	Vulkanon (World) (v2.1) (Unl)	ra
 9abe602980d9		homebrew	Goodboy Galaxy (Demo) (Pt) (v1.0.6) (Aftermarket) (Unl)	lr
+9accb8a1e8ce		hack	Pokemon Emerald - Pokemon Dreamstone Mysteries (Final) (dsmyst)	ra
+9ad0a9bb052c		hack	FE8 - The Sun God's Wrath (v1.63) (Blademaster)	ra
+9ae5eac2674a		homebrew	Canabalt (World) (v20170927) (Aftermarket) (Andrew D'Angelo)	ra
+9c7b11ea67d0		homebrew	Goodboy Galaxy (World) (v1.2) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (Afte	ra
 9cad8e771940		hack	Pokemon Unbound	lr
+9cea7cfaff20		hack	FE7 - Different Dimensions - The Ostian Princess (v1.2) (Mig64)	ra
+9d54170472e5		hack	Pokemon Emerald - Recharged Yellow (v1.8.0) (Jaizu)	ra
+9e252895e3e3	AN9J	translation	Tales of the World - Narikiri Dungeon 2 (Japan) (En) (v2.30) (Ka	ra
+9eaaa2135dfa	BSOE	translation	Shaman King - Master of Spirits (USA) (Pt) (v1.0) (Ninho)	ra
+9ed8f007c754		cosmetic	Pokemon - FireRed Version (USA) (Cosmetic) (Magikarp-tan)	ra
+9f193b08d584		hack	FE8 - Fire Emblem - Clash in Estria (v20240705) (DrGreen3339)	ra
+9f74b2ad1d33		testkit	AGS Aging Cartridge (World) (Rev 1) (v7.0) (Test Program)	ra
+9faa40c4be6a	BOCE	fix	Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl) (	ra
+9fb72b83c7b1		hack	FE8 - Iron Emblem - Gaiden (v1.1) (knabepicer)	ra
 9fc134a926a9	AFEJ	translation	Fire Emblem - Fuuin no Tsurugi (Japan) [T-En]	lr
+a0149ff775d8		homebrew	MeteoRain (World) (GBA Jam 2021) (Aftermarket) (Unl)	ra
+a06832522a7d		hack	Pokemon FireRed - 386 (v1.6) (Razormime)	ra
+a0992265d191		hack	Pokemon Emerald - Emerald Rogue (v2.0.1-EX) (Pokabbie)	ra
+a0b9fb19f397		hack	Golden Sun Reloaded (USA, Europe) (v1.80a) (Caledor)	ra
+a0f3b1a33c7a		hack	Pokemon FireRed - DarkViolet Version (v20220907) (ChaosRush)	ra
+a217568fa277		homebrew	GBACRAFT (World) (Aftermarket) (Unl)	ra
 a22d649a5b13		translation	Phoenix Wright: Ace Attorney [T-En]	lr
+a243fec6f7c8		hack	Pokemon Emerald - Recharged Emerald (v2.2.7) (Jaizu)	ra
 a28a44e58431		hack	Pokemon Monomyth	lr
+a38bdde0d59d	BSOE	translation	Shaman King - Master of Spirits (USA) (Pt) (v2.0) (Solid One)	ra
+a38c57463950		hack	Pokemon Emerald - Pokemon Transform (v1.4.2) (phantonomy)	ra
+a38f61ecaa22		hack	Pokemon Emerald - PokeScape (v2.0.0) (Demonheadge)	ra
+a3d709e8cfcf		hack	Pokemon Emerald - The Unown King (v1.1.0) (Clessidra)	ra
+a455005a850c	BFTJ	translation	F-Zero - Climax (Japan) (En) (v1.0) (Normmatt)	ra
+a49548abd29c		hack	Pokemon Ruby - Touhoumon Cirno Version (v1.1) (Cirnokuun)	ra
+a4f19d249ab1		hack	Pokemon Ultra Quartz - Lets Go! Blobbos (v2.0) (Cam)	ra
+a5295f4ca161		hack	FE8 - Fire Emblem - Curse of Lagdou (v2.0.2) (DoinThangs)	ra
+a52d3556ae60		hack	Yu-Gi-Oh! Ultimate Masters - Scrub Edition (v1.0) (Scrub Busta)	ra
 a57a5ea8c439	A9HJ	translation	Dragon Quest Monsters - Caravan Heart (Japan) [T-En]	lr
+a6d7a4dcdb97		hack	Metroid - Zero Mission - GRAVITY - Sylux's Crusade (v1.01) (Roeb	ra
+a6ec2db8299b	ABSE	translation	Bomberman Tournament (USA, Europe) (Pt) (v1.2) (Unknown)	ra
+a75cc0c8d8c8		hack	Pokemon - FireRed Version - Dragon Ball Z Team Training (v7.0) (	ra
+a7a2f4205e29		hack	Pokemon FireRed - Outlaw (v2015-07-08) (Crizzle)	ra
+a9335c0c1a61		cosmetic	Pokemon - LeafGreen Version (USA) (Moemon Gen3) (v2.0)	ra
+a943a52c790b		cosmetic	Pokemon - Ruby Version (USA) (Moemon) (v2018-04-21)	ra
+a98f56943139		homebrew	TroGBA (World) (v2.1) (Aftermarket) (Unl)	ra
 a9ab32e8aa66		hack	Pokemon Orange Islands	lr
+aa1d9dd2a932		homebrew	Luminesweeper (World) (v20051210 - Custom Skins) (Unl)	ra
+aa1e384bd43b		homebrew	Picross Advance (World) (RC2) (Aftermarket) (Unl)	ra
 aa75364f817e	BZ5P	hack	Final Fantasy V - Sound restoration and no framerate drop (orche	lr
+ac45fda19218		hack	Pokemon Sapphire - Sippy Cup Sapphire (v1.2.1) (pinkyj98)	ra
+acc02c922ab9		hack	Pokemon - FireRed Version - VR Missions (v1.0) (Ephraim225)	ra
+ad77704e57f0		translation	Hagane no Renkinjutsushi - Omoide no Soumeikyoku (Japan) (En) (v	ra
+adb4f902cf70	A6RE	improvement	Shifting Gears - Road Trip (USA) (Link Extras Enabled) (v1.0) (S	ra
+ae28a549a110		hack	Pokemon Emerald - R.O.W.E. (v1.8.3) (rioluwott)	ra
+ae299305ca8f		hack	FE8 - HoloEmblem - The Search for Seiso (v1.8.2) (Hatsuru)	ra
+ae340ff5e044		hack	Metroid - Zero Mission - Super Metroid GBA Edition (v3.0) (The B	ra
+aeaf0e7f8f11		hack	Metroid ZM - Deep Freeze (v1.4) (Cpt. Glitch)	ra
+af53b8cdd4a5		hack	FE8 - Fire Emblem - The Sacred Trilogy (v2.1.1) (blood)	ra
+afb458a7e601		hack	Zelda - Sacred Paradox (Pokemon FireRed Hack) (InnerMobius)	ra
+b0108e96c839	BT4E	fix	Dragon Ball GT - Transformation (USA) (Anti-Cheat) (manakoDE)	ra
+b133f753da90		translation	Scooby-Doo! 2 - Monsters Unleashed (Europe) (Pt) (v1.1) (Welblad	ra
+b16d27ee0053		hack	Pokemon FireRed - Pokemon Elysium (Part A) (v2.5) (BlackKaiser)	ra
+b1cf145a9c92		hack	Pokemon Emerald - Emerald Imperium (v1.3.1) (iriv24)	ra
+b247d7eb570d		homebrew	Luigi MasterMind (World) (v20060126) (Aftermarket) (N64Francois)	ra
+b24efbe78de9		hack	Pokemon FireRed - Pokemon Sors 2 (v2014-04-15 - Tech Demo - Evol	ra
+b284a36c70fd		hack	Harvest Moon - Friends of Mineral Town (True Love Edition) (v4.0	ra
+b32d08767cfa		hack	FE8 - Sacred Stones Reforged (v1.0.2) (Struedelmuffin)	ra
+b3924cc91ef5		translation	Mega Man Zero (USA) (Pt) (v1.0) (Trans-Center)	ra
+b48a5df9dfa8		hack	Pokemon - Emerald Kaizo (v2.1) (SinisterHoodedFigure)	ra
+b4f1e01727a0		demo	Three Tribes (World) (Demo) (Aftermarket) (Unl)	ra
+b4fc125570d9		hack	Pokemon FireRed - Nameless (v1.3) (azurile13)	ra
+b57dad7d0c02		hack	Pokemon Aquamarine - Quartz (v2.0.2) (AquamarineVaporeon)	ra
+b63b62b3aa0c		hack	Pokemon Emerald - Pokescape - A Pokemon Escape Room (v1.0.4) (wi	ra
+b648eee05468		hack	Pokemon Emerald - Pokemon Crippling Medical Debt Edition (v1.1)	ra
+b67bcb68fddd	A2CE	translation	Castlevania - Aria of Sorrow (USA) (Ru) (v1.0) (Shedevr)	ra
+b692e4691928		hack	Castlevania - Aria of Sorrow - Reprise (v1.0) (Xanthus)	ra
 b6c7eec9c4b0		translation	Kururin Paradise [T-En]	lr
+b6cf8c738f20		homebrew	GapMan (World) (DragonBASIC) (Unl)	ra
 b74ded55c266		homebrew	Goodboy Galaxy (Demo) (Ar) (v1.0.5) (Aftermarket) (Unl)	lr
+b761254d1956		hack	FE8 - Deity Device (Part 1) (Permafrost)	ra
+b77b443ca057		translation	Mega Man Zero (USA) (Pt) (v1.0) (Unknown)	ra
+b78526934956	AFEJ	translation	Fire Emblem - Fuuin no Tsurugi (Japan) (En) (v2.1) (Dark Twilkit	ra
+b80cc711be05		homebrew	Celeste (World) (v1.1 Beta) (Aftermarket) (Unl)	ra
+b80ecb6da85d		homebrew	piuGBA (v1.11.3) - 0 - Pump It Up! ([r]labs)	ra
+b83495cfac1f		translation	Metroid - Zero Mission (USA) (Pt) (v1.0) (Solid One)	ra
+b8456c470902		hack	Pokemon FireRed - Touhoumon Insane (Complete) (Draquaza)	ra
+b8658696cc91		hack	FE8 - Radiant Houses Awakening (v20251103160901) (Dennis el Azul	ra
+b880823924cb		hack	FE8 - Reborn Dimensions, Olethian Princess (Bugfix 1) (RandomWiz	ra
+b8b5a4167330		translation	Golden Sun (USA, Europe)) (Pl) (v1.0) (Rykuzushi)	ra
+b8f3af757403	A2IJ	translation	Magi Nation (Japan) (En) (v1.02) (Aplier)	ra
+b9913561001e		hack	Pokemon Emerald - Inkwell (v1.04) (Unfolding)	ra
+b9935441b6b5		hack	Pokemon Ruby - Quartz (v1.0) (Baro)	ra
+b9c137b83e18		hack	FE8 - Fire Emblem Illuminated (v1.0.3.3) (Sokaballa)	ra
 b9e34ed53b8c		homebrew	Goodboy Galaxy (Demo) (Ar) (v1.0.6) (Aftermarket) (Unl)	lr
+ba264f3f60fe		hack	FE8 - Fire Emblem - Code of the Black Knights  Decisive Edition	ra
+ba753b74237f		homebrew	Rinne Tooya - Box Edition (World) (v3.0) (Unl)	ra
+ba993aee48b1		hack	Metroid Fusion - Samus Goes to the Fridge to Get a Glass of Milk	ra
 bab90afbf514		translation	Phoenix Wright: Ace Attorney – Justice For All [T-En]	lr
+bb1c6e460919		hack	Pokemon - FireRed Version - Pokemon Dreams (v1.5.1) (MonopolyRub	ra
+bb220e53611d		hack	FE8 - Fire Emblem - The Cursed Corsair (v20260414) (TheHydea)	ra
 bb9368a99e87		homebrew	Goodboy Galaxy (World) (v1.3) (Aftermarket) (Unl)	lr
+bbc16a56a1c8		homebrew	CastleEvil (World) (v0.9) (Aftermarket) (Rhody Games)	ra
+bc406883c60e		hack	Pokemon FireRed - Sweet 2th (Ephraim225)	ra
+bc7ef5d26a45		hack	Pokemon - Gaia Version (Various)	ra
+bc92054bf11d		hack	FE8 - A Star Wars Story (v1.0) (Augenis)	ra
+bce3c6ded498		hack	Pokemon Emerald - Final (Deluxe, Gen VI Exp Share, Vanilla Wilds	ra
+bd0622449f6c		hack	FE7 - Fire Emblem Legacy (v1.0) (TheSmithPlays)	ra
+bd221b7e0c5b		hack	Pokemon FireRed - Celia's Stupid Romhack (v1.1.4) (celia_dawn)	ra
+bd7ce8d3f5a6		hack	Metroid - Zero Mission - Mintroid (v1.01) (Golden Warrior)	ra
+bdbaf3e63c04		hack	Pokemon Emerald - 386 (v1.4.5) (Razormime)	ra
+bdbc58eb3047		hack	FE8 - Eligor's Spear (v4.0) (Zarg)	ra
+bdf004b355d6		hack	Pokemon Emerald - Exceeded (v11.5) (Beniboy)	ra
+be4b25a8e1d8		homebrew	Chocobo World Deluxe (World) (v1.01) (NEO Spring Coding Compo 20	ra
+bf39cba845bb		hack	FE8 - Heavens Fall (v1.1) (captainfisting)	ra
+bf3f256f3edc		hack	Pokemon FireRed - Pokemon Aesthetic Red (v1.1 DS Font & Battle S	ra
+bf7b19aa2203		hack	Pokemon FireRed - Desert Bus	ra
 bfae51ea4b6c		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.3) (Aftermarket) (Unl)	lr
+bfc7ae79445c		hack	Pokemon - Dark Rising (DarkRisingGirl)	ra
+c05a8d19599f		hack	Pokemon Emerald - Perfect Emerald (Physical Special Split) (v5.5	ra
+c0fb5e8cf17f		hack	MZM - Crocomire's Last Stand (v1.0.0) (Roebloz)	ra
+c12e6b2633db		improvement	Tales of Phantasia (Europe) (Font Enhancement) (v0.9) (Dragonsbr	ra
+c16c756e60ec		hack	FE7 - Fire Emblem - Dark Lord and the Maiden of Light (v1.6.1) (	ra
+c16e129d51a8		hack	Pokemon Emerald - Pokemon Recordkeepers (v1.2.1.1) (Turtleye) (F	ra
+c17c11ca978c		hack	Fire Emblem - The Sacred Stones - Iron Emblem (Alt Menus) (v1.2)	ra
+c1a19efc331c		hack	Pokemon FireRed - Pokemon Odyssey (v4.1.1) (Yggdrasil Project)	ra
+c2015865a7cc		hack	Pokemon Mega Emerald - X and Y Edition	ra
+c2af8e6877bd		hack	Doom - Chex Quest GBA (v.09a) (Joseph Nesbella (Jinroh))	ra
+c2d2a66cda98	B6JJ	translation	Super Robot Taisen J (Japan) (Zh) (v1.0) (starteams)	ra
 c2d4eb09f51e		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.6) (Aftermarket) (Unl)	lr
+c2f1f0d5a165		hack	Pokemon FireRed - Pokemon Odyssey (v4.1.0) (Yggdrasil Project)	ra
+c322a67af5d3	BSRE	translation	Wade Hixton's Counter Punch (USA, Europe) (Es) (v1.1) (Max1323)	ra
+c37ad70c9f64		fix	Final Fantasy VI Advance (Europe) (Sound Restoration + Orchestra	ra
+c381103f45cb		hack	Pokemon - Emerald Version - Glazed (Beta 7b) (Lucbui)	ra
+c39a085bb919		hack	Castlevania - Aria of Sorrow Alter (v1.1) (kseptuple)	ra
+c3a58f49b19c		hack	Pokemon Emerald - Victory Fire (v2.72) (wind1158)	ra
+c3abde8ad8cc		hack	FE8 - Fire Emblem - Gheb Fe (v0.96) (FurryYunSeong)	ra
+c429588e6726		hack	FFTA - Final Fantasy Tactics Advance Maeson (v1.1.3) (Maeson)	ra
 c4694ed58fae		homebrew	Goodboy Galaxy (Demo) (Pt) (v1.0.4) (Aftermarket) (Unl)	lr
+c4921757a4b6		hack	Pokemon FireRed - Ultra Version (v1.0) (Axson Martins)	ra
+c4eddcb44167	B3YE	translation	Legend of Spyro, The - A New Beginning (USA) (Ru) (MagicGame)	ra
+c4f6c86b801e	AWAE	translation	Wario Land 4 (USA, Europe) (Pt) (v1.0) (Trans-Center)	ra
+c53225dfa80a		hack	Pokemon FireRed - Azure Horizons (v2022-02-17) (Frostbite)	ra
+c5dc62a43901	AD5J	translation	Mr. Driller A - Fushigi na Pacteria (Japan) (Ko) (v1.0) (HAN-GBA	ra
+c5f6d0b7f1c9		hack	FE8 - The Four Kings (v2021-11-04 Bugfix) (KrashBoomBang)	ra
+c726e8e7cdc8	BT2E	translation	Teenage Mutant Ninja Turtles 2 - Battle Nexus (USA) (Ru) (v1.3)	ra
+c749714b4438		hack	Pokemon FireRed - FRLG.IPS (v1.1) (novameow)	ra
+c75b3cefc0f0		hack	Pokemon Emerald - Blitz (v8.5) (FranklyNathan)	ra
+c8034b4e1558		hack	Pokemon FireRed - Touhoumon - Another World Revised (v2.1.1) (Ai	ra
+c8845c74ebe2		homebrew	Magic Floor (World) (Aftermarket) (Unl)	ra
+c9343ac799c6		hack	FE8 - Ancient God Awakening (v2.0) (dioRE)	ra
 c94f9c68bdda		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.6) (Aftermarket) (Unl)	lr
+c950a129519f		hack	Yu-Gi-Oh! The Eternal Duelist Soul - Yu-Gi-Oh! Yuggidrasil (v202	ra
+c9763395078c		hack	Pokemon FireRed - Digimon Nova Red (v3.2) (Guzeinbuick)	ra
+c99d310e0c56		hack	FE8 - The Lonely Mirror (v4.1) (Classic) (caladrius)	ra
+c9abe81fb871		hack	Pokemon FireRed - Pokemon MarioRed (v20250929) (DogPond4)	ra
+ca1d048ee77e	BT2E	translation	Teenage Mutant Ninja Turtles 2 - Battle Nexus (USA) (Ru) (v2.0)	ra
+ca9e7f4cd766		hack	FE8 - Szechuan Sword 2 (Legacy Version) (Kalastar)	ra
+cab137aca71a		hack	Yu-Gi-Oh! The Eternal Duelist Soul - Hack (v2024-09-11) (Kertra)	ra
 cab5a920f34e		translation	Mother 3 (Japan) [T-En]	lr
+cad336e85a9b		hack	Golden Sun - The Lost Age - Risen Star (v1.0009) (Vanish Mantle)	ra
+cae340b5a6a4		hack	Pokemon FireRed - Astral Red (v1.2) (Jeddak_Tor)	ra
+cb0d6c54f14c		hack	Pokemon Emerald - Sovereign of the Skies (En) (v2.1.2) (Dragonfl	ra
+cb0d9b6407cd		hack	Pokemon FireRed - Pokemon Genesis (v2019-08-23 - Final) (Thrace)	ra
+cb610fc3ead6	A9QJ	translation	Kururin Paradise (Japan) (En) (v1.1.0) (Dimedime)	ra
+cbeac65a8a95		hack	Castlevania - HoD - Revenge of the Findesiecle (Final) (PUNKEMNX	ra
+cc43504de76d		hack	FE8 - The Four Kings - Deposition (v2021-08-10) (KrashBoomBang)	ra
+cc45d22bb95e		hack	Pokemon FireRed - Moemon Bonds (v1.0.2b) (Fantaseed)	ra
+cc46367f280f	B3DJ	translation	Densetsu no Stafy 3 (Japan) (Rev 1) (En) (v1.0) (Dimedime)	ra
+cd00439e8666		hack	Pokemon FireRed - Pokemon Super Dark Worship (v1.4.3) (Andre Fre	ra
+cd8dbcf284ce		hack	FF1&2 DoS - Maeson (v1.3c) (Maeson)	ra
+cda3ebc84f1c		translation	Doom (USA) (Ru) (NewGame)	ra
+cde17fc4f3d4		homebrew	Blast Arena Advance (World) (Cartridge Version) (Unl)	ra
 ce432aaa822c		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.5) (Aftermarket) (Unl)	lr
 ce5c7ba6fbe6		translation	Mother 3 (Japan) [T-En by Chewy, Jeffman and Tomato 1.1)	lr
+cf5224ef504a		hack	Pokemon FireRed - ShinyGold Version X (Zel)	ra
+cfbecda514ae		cosmetic	Pokemon - FireRed Version (USA) (Moemon-Revival Project) (v2.6.0	ra
+cfe8c708e18f		hack	Pokemon Emerald - Pokemon Emerald Crest (v1.0.F) (Aaghat)	ra
+d000d1d0eb7f		hack	Pokemon Resolute Version (v2.93) (wind1158)	ra
+d004c8f14ace		hack	FE8 - Storge (v1.22) (knabepricer)	ra
+d0094eca42c3		homebrew	Cross Channel (World) (Fan Port) Unl)	ra
+d05e572f5e98		hack	Metroid - Zero Mission - Spooky Mission 2 (v1.3) (Spooky Team)	ra
 d05f387e6f6e		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.2) (Aftermarket) (Unl)	lr
+d0963714cbe5		hack	Mega Man Zero (USA) (Restoration) (Final) (SCD)	ra
+d15c0b9aa1d9		hack	Castlevania - Aria of Sorrow Alter (v1.11) (kseptuple)	ra
+d1c3abdec24a		hack	Pokemon Pinball - Ruby & Sapphire PLUS (v1.1.6) (callumsmile)	ra
+d1e174606ac4		hack	Pokemon FireRed - Sweet Version (v1.0) (Ephraim225)	ra
+d25a6db97810		hack	FE8 - Call of the Armor (v1.0) (Team Distant Roads)	ra
+d2709a713663		hack	Pokemon Emerald - Freezai's Mountain (Final) (Freezai)	ra
+d3515716f640		hack	FE8 - The Szechuan Sword -  A PostModern Strategy Game (v2023) (	ra
+d359974fa496		hack	GBADoom - Final Doom - Plutonia Experiment, The (Bazooka_Face)	ra
+d3fa079587d3		translation	Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Unk	ra
+d433c84e2a0d		hack	Pokemon Emerald - Emerald Rogue (v2.0-EX) (Pokabbie)	ra
+d43b930bedd6		hack	Rhythm Tengoku - Tempo Up! (v1.0) (Jornker)	ra
+d4a18392c43f		prototype	R3D Demo (Europe) (Demo)	ra
+d4b3474bc3ca		hack	Pokemon Emerald - Pokeluv Emerald (v20220825) (Akiak)	ra
+d4b5ce79864e		translation	Sonic Battle (USA) (Pt) (v2.0) (Sonic Battle Hacking Discord)	ra
+d4fdf47743af		hack	Pokemon FireRed - Pokemon Voyager (v0.3.6) (ghoulslash, klemniop	ra
+d55f31889d27		hack	FE8 - Fire Emblem - Drums of War (v2.85) (Parrhesia)	ra
+d591ab2bf221		translation	X2 - Wolverine's Revenge (USA) (Pt) (v1.0) (Ninho)	ra
+d5e1f57b025d		hack	Pokemon FireRed - Shiny Gold (Beta4 Bugfix) (Zel)	ra
+d5e6ffc50aa0		translation	Mega Man Zero (USA) (Es) (v0.99) (Stresslation)	ra
+d6204bcfc68a		hack	Fire Emblem - The Sacred Stones - Gilmore Girls (Marlowe Dobbe)	ra
+d62a474cc563		translation	Crash Bandicoot Fusion (Europe) (Ru) (v1.0) (Pirate)	ra
+d6b69c7d6861		homebrew	Super Mario - The Last GBA Quest (World) (v2.00) (Aftermarket) (	ra
+d6cef4cc50c1		translation	Klonoa Heroes - The Legendary Star Medal (Japan) (En) (v1.1.8) (	ra
+d6f114b4d88f	B2RE	translation	Super Robot Taisen - Original Generation 2 (USA) (Pt) (v1.0) (Pi	ra
+d73aeb4aa006		homebrew	Pikachu ga Pokeboru O Aishimasu (World) (Aftermarket) (Unl)	ra
+d791ac71aca5		fix	Shantae Advance - Risky Revolution (EEPROM & SRAM Save Fix) (v1.	ra
 d80b43e555ef	AB2P	hack	Breath of Fire II - Sound Restoration (Europe)	lr
+d81b60700150		hack	FE8 - War on Two Fronts (v1.3) (captainfisting)	ra
+d904485be937	AX4E	hack	Super Mario Advance 4 - Super Mario Bros. 3 (USA) (Rev 1) (Switc	ra
+d99db7e7764a		hack	FE7 - Sword of Heaven and Earth (v1.2) (38%) (En) (DeepL)	ra
+d9c72031b924		hack	Castlevania - AoS - Serenade Under the Moon (v1.65)	ra
+d9f7449ebd6b		hack	Pokemon FireRed - Smashmons - Spirit Red (v1.02) (Casual Mode) (	ra
+da350dda4e7c		hack	FE7 - Fallen King (v1.2) (MonopolyRubix)	ra
 da69a0bffbae		homebrew	Goodboy Galaxy (Demo) (Ar) (v1.0.4) (Aftermarket) (Unl)	lr
+dab9c501b5f2		hack	Pokemon FireRed - Pokemon Battle Ultimate (Final) (Oscar Brock,	ra
+dae21f7a64bd		hack	Pokemon FireRed - PokeEscape (v2023-10-06) (SmallAnt, Atsign)	ra
+db3978846599		hack	Super Mario Advance 2 - Super Mario World (Europe) (Color Restor	ra
 db4bf728421c		homebrew	Goodboy Galaxy (Demo) (Pt) (v1.0.5) (Aftermarket) (Unl)	lr
+db7e44a16af3		homebrew	piuGBA (v1.11.3) - 1 - 1st Dance Floor - 3rd Dance Floor SE (101	ra
+dba4a449646c		hack	Pokemon Emerald - Final (Deluxe, No Gen VI Exp Share) (v7.41) (d	ra
+dba58219faa9		hack	Castlevania AoS - Akatsuki no Rhapsody - Ikusatatsu's Castle (v1	ra
 dbcec25c923b		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.5) (Aftermarket) (Unl)	lr
+dbfc3a4a54d6	AXRE	fix	Super Street Fighter II Turbo - Revival (USA) (Akuma Glitch) (v1	ra
+dcd84f2cd26e	BZME	translation	Legend of Zelda, The - The Minish Cap (USA) (Pt) (ZMC) (v1.0)	ra
+dd2f33dc1160		hack	Pokemon Emerald - Pokemon SpinSpinSpin (v1.9) (PurrfectDoodle)	ra
+dd694bf96b08		translation	Pokemon Mystery Dungeon - Red Rescue Team (USA) (Ru) (v1.0) (Pir	ra
+ddfa04a34631		hack	Final Fantasy I & II - Mod of Balance (v3.5) (Jeff Ludwig)	ra
 dea118321c90		homebrew	Goodboy Galaxy (Demo) (Fr) (v1.0.1) (Aftermarket) (Unl)	lr
+df01d1857824		hack	SMA2 - The Return to Dinosaurland (v1.1) (Oquendo)	ra
+df52f58b944e		hack	Pokemon - Fire Red Version (Hack) - Pokemon WaterBlue Version (v	ra
+e01626b3c42e		translation	Disney's Aladdin (USA) (Ru) (MagicGame)	ra
+e033e788d1d7		hack	Golden Sun - Fallen Star (v1.0.1.S) (Vanish Mantle)	ra
+e03bfbba688c		hack	FE8 - Dream of Five - Definitive Edition (v1.7.5) (Parrhesia)	ra
+e0d629dd304e		hack	Metroid Zero Mission - Super Metroid - Revamp (v2.0) (The Brothe	ra
+e0e56708dfea		hack	Pokemon Emerald - Team Rocket Edition (v2024-04-22) (En) (Dragon	ra
+e1ffc6bf135b		hack	FE8 - Fire Emblem - Sacred Echoes (En) (v1.1.2) (HyperGammaSpace	ra
 e2cf93790111	BPRE	hack	Pokemon - Liquid Crystal Version	lr
+e31c36f4243e		hack	FE8 - Andaron Saga Randomizer (v20240916) (Mangs & Team)	ra
+e336cebcd53e	A2CE	translation	Castlevania - Aria of Sorrow (USA) (Es) (v1.0) (SpctrmXD)	ra
 e33de4139d69	A2HJ	translation	Hajime no Ippo - The Fighting! (Japan) [T-En]	lr
+e37020ecda16		hack	FE8 - Code of the Burger King (v20240205) (Retina)	ra
+e37e84a2fad1		hack	Pokemon Emerald - Pokemon Chaos Emerald (v2.4) (RisingShinx)	ra
+e4f9de53202e		homebrew	Snek GBA (World) (v1.1) (Aftermarket) (Unl)	ra
+e56da89876f4		prototype	Diddy Kong Pilot (Unknown) (Proto) (2003)	ra
+e58d5080fb57		hack	Pokemon - FireRed Version - Rocket Edition (v1.0.2) (colonelsalt	ra
 e5e47dc93685		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.6) (Aftermarket) (Unl)	lr
+e5f3bd0d81e1		homebrew	Snakes (World) (Aftermarket) (Unl)	ra
+e651a4c87410	BZ5E	translation	Final Fantasy V Advance (USA) (Ru) (ConsolGames)	ra
+e658d5ced3bb		homebrew	El Hazard - The Magnificent World (World) (v1.0) (Fan Port by Ji	ra
+e690f3b9595a		hack	Pokemon Emerald - Homestead (v1.0.1) (FaelingDraws)	ra
+e69f125e67ec		hack	Pokemon LeafGreen - Pokemon Evolved (v2025-03-25) (AtSign8877)	ra
+e6c5649cfdb9		hack	FE8 - Rebellion Saga (v20250420) (Mangs Empire Productions)	ra
+e6ffdcc40d80		hack	FE8 - Fire Emblem - Dark Stone (v1.21) (SaintRubenio)	ra
+e73e9b36a738		hack	Pokemon FireRed - Dark Rising 2 (Final) (DarkRisingGirl)	ra
+e7e95ab0d167		improvement	Pokemon - FireRed (USA) (QoL Enhancement)	ra
+e7ec28748911		hack	Pokemon Emerald - Too Many Types (v1.6) (Kobazco)	ra
+e8112dfcd528		hack	FE8 - Fire Emblem - 7 Siblings (v1.8) (warpath)	ra
 e8579590f981		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.5) (Aftermarket) (Unl)	lr
+e86b1d8e27c8	ACQE	translation	Crash Bandicoot - The Huge Adventure (USA) (Ru) (v1.0) (Unknown)	ra
+e881bbef0b14		hack	FE8 - The Morrow's Golden Country (v2025-04-21) (Retina)	ra
+e8ce5b31db9e		fix	Super Mario Advance (Color Restoration) (v1.2) (Mister Man)	ra
 e93a381e4b0b		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.4) (Aftermarket) (Unl)	lr
+e9c1a80ab36b		hack	Pokemon Emerald - Castform Mató a mi Padre (Es) (Samu)	ra
+e9d9cc609e48		hack	Pokemon Emerald - Pokemon Emerald Slide (v3.6) (Team Aqua's Hide	ra
 e9ec90407873		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.2) (Aftermarket) (Unl)	lr
+ea2f02239d29		hack	Pokemon FireRed - Mega Moemon FireRed (v1.4c) (Septentrion)	ra
+ea3694976176	A62E	translation	Mega Man Zero 2 (USA) (Ru) (Shedevr)	ra
 ea3a7363dc5f		homebrew	Goodboy Galaxy (Demo) (De) (v1.0.7) (Aftermarket) (Unl)	lr
+ea55b07d7af1		hack	Pokemon FireRed - Pokemon Oops! All Eevees! (v1.3.2 Alpha) (9999	ra
 eaccdf45a01a		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.0) (Aftermarket) (Unl)	lr
+eb063619870a		hack	Pokémon Emerald - Pokémon Epsilon Emerald (v1.0.6) (pokémerrp)	ra
+eb1b33f4b4d8		hack	Pokemon FireRed - Shiny Gold Sigma (v1.4) (Alex Sanchez)	ra
+eb498f1d86dc		homebrew	Kinoko (World) (Aftermarket) (Unl)	ra
+eb8331aad424		homebrew	MarioBreak (World) (v1.0) (Unl)	ra
+ebdb7ae4b1e5		hack	Pokemon Saiph (Es) (Vytron)	ra
+ec2d1418fb94		homebrew	Suika (World) (Aftermarket) (NugKnows)	ra
+ece8c562ebd7		homebrew	Rinne Tsukihime - Box Edition (World) (v5.0) (Aftermarket) (Unl)	ra
+eceaa049048a		hack	Pokemon Emerald - Recharged Emerald (v2.2.5) (Jaizu)	ra
+ecf337bdc42c		hack	Pokemon FIreRed - Fakemon FireRed (v1.0) (Pekin)	ra
+ed06b24fa47c		hack	Pokemon Ruby - Ruby Destiny - Broken Timeline (Beta 1) (destined	ra
+ed1b3af80ec6	ACHE	improvement	Castlevania - Harmony of Dissonance (USA) (Recolor Patch) (v1.0)	ra
+ed8463133ff4		hack	Pokemon Emerald - Final (Legacy, Vanilla Wilds) (v7.41) (dearman	ra
+edb886e57808		homebrew	Graveblood (World) (v0.0.1.1.5.2) (Demo) (Aftermarket) (Unl)	ra
 ede03aaa4245		hack	Metroid - SR387	lr
+edeb0f1da95d		hack	Castlevania - Aria of Sorrow - Magician Mode (v1.0) (AhaRom)	ra
+ee10642dbea5		hack	FE7 - Fire Emblem - Duo Geno Escapo (v1.0) (SageMatthis, CM9)	ra
+ee8da817dc8c		hack	PMD - Red Rescue Team Kaizo (v1.0) (Manekimoney)	ra
+eeabd3298809		fix	Super Mario Advance (Color Restoration, Original Enemy Colors) (	ra
+eecc817eaa0f	BSME	translation	Metal Slug Advance (USA) (Pt) (v1.0) (Central de Traducoes)	ra
+eeeab5dbdf31		hack	FE6 - The Road to Ruin (v3.0.3) (Primefusion)	ra
+ef3cb9217337		homebrew	Holy Hell (World) (NEO Retro Coding Compo 2012) (Aftermarket) (U	ra
+ef880909aefc		hack	Pokemon Ruby Destiny - Rescue Rangers (destinedjagold)	ra
+efefeb6c88b1		hack	Pokemon Emerald - Spirits of the Storm (v1.2) (Runawayturtle1)	ra
 f03575f44b51		homebrew	Goodboy Galaxy (Demo) (Zh) (v1.0.0) (Aftermarket) (Unl)	lr
+f07e766c5689	ACHP	translation	Castlevania - Harmony of Dissonance (Europe) (Pt) (v1.1) (Variou	ra
+f08d1b00fdd1		hack	Pokemon FireRed - Pokemon Odyssey (v4.0.1) (Yggdrasil Project)	ra
+f0a24a0588ed		hack	FE8 - FireScape (v20261009) (Totodile)	ra
+f19e1ffb9577		hack	Pokemon FireRed - Shiny Gold (Beta5 Fixed) (Zel, hacksrepairman)	ra
+f1ae630f2bc1		translation	Harry Potter and The Prisoner of Azkaban (USA, Europe) (Ru) (Uni	ra
+f217c3e11fca		homebrew	Trailblazer Advance (World) (v0.9b) (Unl)	ra
+f258589489cb		hack	Pokemon Emerald - Recharged Emerald (v2.2.6) (Jaizu)	ra
+f2975ecd2f43		hack	Pokemon Emerald - Horizons (v1.16) (BrandonXL)	ra
+f2c6cd5ee767		translation	Shonen Jump's - Shaman King - Master of Spirits 2 (USA) (Pt) (Tr	ra
+f35b4a6b6b0e		hack	FE8 - Fire Emblem - Myrmidons (v2.1) (Renoud)	ra
+f37d9e501e14	A2CE	cosmetic	Castlevania - Aria of Sorrow (USA) (Symphony of the Colors) (v1.	ra
+f3c4e198329f		translation	Mario & Luigi - Superstar Saga (Europe) (Pt) (v1.2) (SBraz Gamer	ra
+f40bde54880b		hack	Pokemon Emerald - Emerald ReSpirited PLUS (v1.0) (The Ultra Nerd	ra
+f421d0eafcb2		hack	Pokemon - FireRed Version - Grand Dad Version (SiIvaGunner)	ra
+f4644a49add6		hack	FE8 - Terror of the Forest (Zeldacrafter64)	ra
+f4fff1f4668e	BR4J	translation	Rockman EXE 4.5 - Real Operation (Japan) (En-North American) (v1	ra
+f51313142abb		hack	Pokemon Emerald - Pokemon Pisces (v1.5.4) (Pebbler Platoon)	ra
+f51a5bf40e07		hack	SMA2-SMW - Just What Do I Need (v1.2) (GbreezeSunset)	ra
+f56df89da1d5		homebrew	Gravity Ball Advance (World) (v2008) (Aftermarket) (Unl)	ra
+f595619a4920		hack	Pokemon Emerald - Emerald Rogue (v2.0.1a-EX) (Pokabbie)	ra
+f5b471248c05		hack	Pokemon Emerald - Blazed Glazed (v1.3) (toduo)	ra
+f602010e5769		hack	Pokemon Emerald - Pokemon Golden Glazed (v2.6) (redriders180)	ra
 f63546325376		homebrew	Goodboy Galaxy (Demo) (Es) (v1.0.2) (Aftermarket) (Unl)	lr
+f65eff86f02a		hack	Pokemon FireRed - Saiph 2 (v1.4.0) (Vytron)	ra
+f69e0380031a		hack	FE7 - Order of the Crimson Arm (v1.0) (TheMaskedRaider)	ra
+f6ec916da3da		translation	Planet of the Apes (USA) (Pt) (v1.0) (LortRade)	ra
+f76ccef7902b		hack	Pokemon Emerald - Ephemerald (v1.2) (Player_15)	ra
+f7af51cecd3e		hack	Pokemon Emerald - Scorched Silver (v1.3) (Sloo)	ra
+f7cf28c32f66		improvement	Mario and Luigi - Superstar Saga (USA) (Cart Rumble) (v1.0) (dje	ra
+f806d204d3fc	AD9E	translation	Duke Nukem Advance (USA) (Ru) (v1.0) (Pirate)	ra
+f82b2f98c0c3		hack	Pokemon Emerald - Recharged Yellow (v1.9.3) (Jaizu)	ra
+f880a36fb074		hack	Pokemon FireRed - Thirst Trap (v2.0) (Unfolding)	ra
+f891153d06a4		hack	Pokemon Ruby - Light Platinum (v1.1) (Wesley FG)	ra
+f8931a1a9a84		homebrew	Sudoku Micro (World) (Aftermarket) (Unl)	ra
+f979bcd1b4ce		hack	Pokemon Aquamarine - Zircon (v2.0.2) (AquamarineVaporeon)	ra
+f9e81e310092		homebrew	Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Squar	ra
 fa46be4babff		homebrew	Goodboy Galaxy (Demo) (Ja) (v1.0.3) (Aftermarket) (Unl)	lr
+fa4af79efd22		hack	SMA4 - Effects + Cape (v1.2) (hiro1112)	ra
+fba9751b89d9		homebrew	Neo Racing Genesis (World) (v0.21) (Aftermarket) (Unl)	ra
+fc0c82ca1723		hack	FE8 - Fire Emblem - Souls of the Forest (v9 Hotfix 32) (Scraiza)	ra
+fc101ad18bb5		hack	Pokemon FireRed - Lavender Tales (Es) (v2.0) (Jack Johnson)	ra
+fc264c058dae	A7AE	translation	Naruto - Ninja Council (USA) (Ru) (Magic Team)	ra
+fc3f0676031e		fix	Mega Man Battle Network 4 - Blue Moon (USA) (Bug Fix) (v1.1) (Ex	ra
+fcf8e6d1a575		homebrew	Hammer Smasher (World) (v20241223) (Aftermarket) (Bump Dev)	ra
 fd0fa411a7c7	A2CE	hack	Castlevania Aria of Sorrow Zangetsu Hack	lr
+fd170af71c81		hack	Metroid - Zero Mission - Juicy Mission Lite (v1.0) (Frydi)	ra
+fd94f92c7e5f	BZ3E	translation	Mega Man Zero 3 (USA) (Pt) (v1.1) (Trans-Center)	ra
+fda6da784e21		hack	Pokemon Emerald - Maxie's Island (v1.4) (wiz1989)	ra
+fdec9ab03f8c		hack	Pokemon FireRed - Pokemon Elysium (Part B) (v2.5) (BlackKaiser)	ra
+fe09bb40dbc6		hack	Pokemon Emerald - Hoenn Adventures (v08.19) (Brock)	ra
+fe5f3a1995ca		hack	Pokemon Emerald - Seaglass (v3.0) (Nemo622)	ra
+fe8650be1867		hack	PMD Red Rescue Team - Rogue Rescue Team (v.2.0.1) (FourBolt)	ra
+ff1419ab6c2a		homebrew	Luigi Puzzle (World) (v1.2) (Unl)	ra
+ffb3d74e4eb3		hack	Pokemon Saiph (Vytron)	ra
+ffdbb576a20d		hack	Pokemon Emerald - SoulGold (v1.1.1) (rahtak)	ra
 ffea41aae17c		homebrew	Goodboy Galaxy (Demo) (En) (v1.0.1) (Aftermarket) (Unl)	lr
