@@ -73,7 +73,7 @@ vc4000	Interton - VC 4000	-	VC 4000	-	-	-	-	3	none
 vsmile	VTech - V.Smile	VTech_-_V.Smile	V.Smile	-	-	-	-	3	none
 x68000	Sharp - X68000	Sharp_-_X68000	X68000	-	-	-	-	3	none
 zeebo	Mobile - Zeebo	-	Zeebo	-	-	-	-	3	none
-zxs3	Sinclair - ZX Spectrum +3	-	ZX Spectrum +3	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+zxs3	Sinclair - ZX Spectrum +3	-	ZX Spectrum +3	-	genre,publisher,releaseyear,maxusers	-	-	1	fuse
 mame2003	mame-split/MAME 2003	MAME	Arcade, MAME 2003 sets	-	-	-	-	1	mame2003, mame2003_plus
 mame2000	mame-split/MAME 2000	MAME	Arcade, MAME 2000 sets	-	-	-	-	1	mame2000
 fbneo	fbneo-split/FBNeo - Arcade Games	FBNeo_-_Arcade_Games	Arcade, FBNeo sets	-	-	-	-	1	fbneo, fbneo_cps12, fbneo_neogeo
