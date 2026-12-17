@@ -28,7 +28,7 @@ hack_digits=${HACK_DIGITS:-12}
 gametdb=${GAMETDB:-on}
 state=${RA_STATE:-$(dirname "$out")/ra-state}
 [ "$hack_digits" -le 12 ] || { echo "error: HACK_DIGITS cannot be more than 12" >&2; exit 1; }
-work=$(mktemp -d)
+work=$(mktemp -d "${TMPDIR:-/tmp}/build.XXXXXX")
 trap 'rm -rf "$work"' EXIT
 mkdir -p "$out" "$work/stage" "$work/stage-state"
 

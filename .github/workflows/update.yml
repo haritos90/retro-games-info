@@ -34,6 +34,7 @@ jobs:
           gzip --version | head -n 1
           jq --version
           openssl version
+          (awk --version || awk -W version) 2>&1 | head -n 1 || true
       - name: Build the tables from the public lists
         env:
           ALLOW_SHRINK: ${{ inputs.allow_shrink }}

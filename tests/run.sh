@@ -9,7 +9,7 @@ unset RA_API_KEY RA_STATE RA_MAX_CALLS RA_PAUSE GAMETDB
 root=$(cd "$(dirname "$0")/.." && pwd)
 tables=$root/tables
 fixtures=$root/tests/fixtures/in
-scratch=$(mktemp -d)
+scratch=$(mktemp -d "${TMPDIR:-/tmp}/tests.XXXXXX")
 trap 'rm -rf "$scratch"' EXIT
 
 passed=0

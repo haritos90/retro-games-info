@@ -38,7 +38,7 @@ list() {
 tree() {
   [ -s "$2" ] && return 0
   local clone
-  clone=$(mktemp -d)
+  clone=$(mktemp -d "${TMPDIR:-/tmp}/clone.XXXXXX")
   GIT_TERMINAL_PROMPT=0 git clone --quiet --bare --depth 1 --filter=blob:none --single-branch \
     "https://github.com/libretro-thumbnails/$1.git" "$clone/repo" || { echo "error: cannot clone $1" >&2; rm -rf "$clone"; exit 1; }
   git -C "$clone/repo" ls-tree -r -z --format='%(objectmode)%x09%(objectname)%x09%(path)' HEAD | tr '\0' '\n' \
@@ -54,7 +54,7 @@ tree() {
 ra_call() {
   [ -s "$2" ] && return 0
   local headers status wait
-  headers=$(mktemp)
+  headers=$(mktemp "${TMPDIR:-/tmp}/headers.XXXXXX")
   for attempt in 1 2; do
     status=$(printf 'url = "https://retroachievements.org/API/%s&y=%s"\n' "$1" "$RA_API_KEY" |
       curl -sS --max-time 300 --compressed -A "$client" -K - -D "$headers" -o "$2.part" -w '%{http_code}') || status=000
@@ -86,7 +86,7 @@ ra_games() {
   mkdir -p "$in/ra/$2"
   ra_call "API_GetGameList.php?i=$1&h=1" "$in/ra/$2.json" || return 1
   local known state id
-  known=$(mktemp)
+  known=$(mktemp "${TMPDIR:-/tmp}/known.XXXXXX")
   state=${RA_STATE:-$here/ra-state}/$2.tsv
   [ -f "$state" ] || state=/dev/null
   awk 'match($0, /md5 [0-9A-Fa-f]+/) { print tolower(substr($0, RSTART + 4, RLENGTH - 4)) }' "$in/$2/list.dat" | sort -u > "$known"
