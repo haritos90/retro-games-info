@@ -1,0 +1,79 @@
+key	list	thumbnails	title	ra	lists	only	from	ring	emulators
+a2600	Atari - 2600	Atari_-_2600	Atari 2600	-	genre,publisher,releaseyear,maxusers	-	-	1 2	stella, stella2014; StellaDS
+a5200	Atari - 5200	Atari_-_5200	Atari 5200	-	genre,publisher,releaseyear,maxusers	-	-	1 2	a5200, atari800; A5200DS
+a7800	Atari - 7800	Atari_-_7800	Atari 7800	-	genre,publisher,releaseyear,maxusers	-	-	1 2	prosystem; A7800DS
+a8	Atari - 8-bit Family	Atari_-_8-bit_Family	Atari 8-bit family	-	-	-	-	1 2	atari800; A8DS
+coleco	Coleco - ColecoVision	Coleco_-_ColecoVision	ColecoVision	-	genre,publisher,releaseyear,maxusers	-	-	1 2	gearcoleco, bluemsx; S8DS, ColecoDS
+fds	Nintendo - Family Computer Disk System	Nintendo_-_Family_Computer_Disk_System	Famicom Disk System	-	genre,publisher,releaseyear,maxusers	-	-	1 2	fceumm, nestopia; nesDS
+gb	Nintendo - Game Boy	Nintendo_-_Game_Boy	Game Boy	-	genre,publisher,releaseyear,maxusers,hacks,homebrew	-	-	1 2	gambatte, gearboy, mgba, tgbdual; GameYob
+gba	Nintendo - Game Boy Advance	Nintendo_-_Game_Boy_Advance	Game Boy Advance	5	genre,publisher,releaseyear,maxusers,hacks,homebrew	-	-	1 2	mgba, gpsp; TWiLight Menu++ GBARunner3
+gbc	Nintendo - Game Boy Color	Nintendo_-_Game_Boy_Color	Game Boy Color	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1 2	gambatte, gearboy, mgba, tgbdual; GameYob
+gg	Sega - Game Gear	Sega_-_Game_Gear	Game Gear	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1 2	genesis_plus_gx, gearsystem, smsplus; S8DS
+intv	Mattel - Intellivision	Mattel_-_Intellivision	Intellivision	-	genre,publisher,releaseyear,maxusers,homebrew	-	-	1 2	freeintv; NINTV-DS
+md	Sega - Mega Drive - Genesis	Sega_-_Mega_Drive_-_Genesis	Mega Drive / Genesis	-	genre,publisher,releaseyear,maxusers,hacks,homebrew	-	-	1 2	genesis_plus_gx, picodrive; jEnesisDSPlus, PicoDrive TWL
+msx	Microsoft - MSX	Microsoft_-_MSX	MSX	-	genre,publisher,releaseyear,maxusers	-	-	1 2	bluemsx, fmsx; ColecoDS
+nes	Nintendo - Nintendo Entertainment System	Nintendo_-_Nintendo_Entertainment_System	Nintendo Entertainment System	-	genre,publisher,releaseyear,maxusers,hacks,homebrew	!unh	-	1 2	fceumm, nestopia, quicknes; nesDS
+nes-headerless	Nintendo - Nintendo Entertainment System	Nintendo_-_Nintendo_Entertainment_System	Nintendo Entertainment System, files without the 16-byte header	-	genre,publisher,releaseyear,maxusers,hacks,homebrew	unh	nes	1 2	as nes
+ngp	SNK - Neo Geo Pocket	SNK_-_Neo_Geo_Pocket	Neo Geo Pocket	-	genre,publisher,releaseyear,maxusers	-	-	1 2	mednafen_ngp, race; NGPDS
+ngpc	SNK - Neo Geo Pocket Color	SNK_-_Neo_Geo_Pocket_Color	Neo Geo Pocket Color	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1 2	mednafen_ngp, race; NGPDS
+pce	NEC - PC Engine - TurboGrafx 16	NEC_-_PC_Engine_-_TurboGrafx_16	PC Engine / TurboGrafx-16	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1 2	mednafen_pce_fast; NitroGrafx
+pokemini	Nintendo - Pokemon Mini	Nintendo_-_Pokemon_Mini	Pokemon mini	-	homebrew	-	-	1 2	pokemini; PokeMini
+sg1000	Sega - SG-1000	Sega_-_SG-1000	SG-1000	-	genre,publisher,releaseyear,maxusers	-	-	1 2	gearsystem, genesis_plus_gx, bluemsx; S8DS, ColecoDS
+sms	Sega - Master System - Mark III	Sega_-_Master_System_-_Mark_III	Master System	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1 2	genesis_plus_gx, gearsystem, smsplus, picodrive; S8DS
+snes	Nintendo - Super Nintendo Entertainment System	Nintendo_-_Super_Nintendo_Entertainment_System	Super Nintendo Entertainment System	-	genre,publisher,releaseyear,maxusers,hacks,homebrew	-	-	1 2	snes9x and its older variants; SNEmulDS
+ws	Bandai - WonderSwan	Bandai_-_WonderSwan	WonderSwan	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1 2	mednafen_wswan; NitroSwan
+wsc	Bandai - WonderSwan Color	Bandai_-_WonderSwan_Color	WonderSwan Color	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1 2	mednafen_wswan; NitroSwan
+dsi	Nintendo - Nintendo DSi	Nintendo_-_Nintendo_DSi	Nintendo DSi (DSiWare)	-	-	-	-	2	TWiLight Menu++ runs DSiWare natively
+nds	Nintendo - Nintendo DS	Nintendo_-_Nintendo_DS	Nintendo DS	18	genre,publisher,releaseyear,hacks	-	-	2	TWiLight Menu++ and nds-bootstrap run .nds natively
+ndsdp	Nintendo - Nintendo DS (Download Play)	-	Nintendo DS Download Play	-	-	-	-	2	TWiLight Menu++ runs .nds natively
+32x	Sega - 32X	Sega_-_32X	Sega 32X	-	genre,publisher,releaseyear,maxusers	-	-	1	picodrive
+arduboy	Arduboy Inc - Arduboy	Arduboy_Inc_-_Arduboy	Arduboy	-	-	-	-	1	arduous, ardens
+atarist	Atari - ST	Atari_-_ST	Atari ST	-	-	-	-	1	hatari
+c64	Commodore - 64	Commodore_-_64	Commodore 64	-	-	-	-	1	frodo, vice_x64, vice_x64sc, vice_x128, vice_xscpu64
+channelf	Fairchild - Channel F	Fairchild_-_Channel_F	Fairchild Channel F	-	genre,publisher,releaseyear,maxusers	-	-	1	freechaf
+j2me	Mobile - J2ME	-	Java ME	-	-	-	-	1	squirreljme
+lynx	Atari - Lynx	Atari_-_Lynx	Atari Lynx	-	genre,publisher,releaseyear,maxusers	-	-	1	handy
+msx2	Microsoft - MSX2	Microsoft_-_MSX2	MSX2	-	genre,publisher,releaseyear,maxusers,hacks	-	-	1	bluemsx, fmsx
+o2	Magnavox - Odyssey2	Magnavox_-_Odyssey2	Magnavox Odyssey2	-	genre,publisher,releaseyear	-	-	1	o2em
+palmos	Mobile - Palm OS	-	Palm OS	-	-	-	-	1	mu
+pico	Sega - PICO	Sega_-_PICO	Sega PICO	-	-	-	-	1	picodrive, genesis_plus_gx
+plus4	Commodore - Plus-4	Commodore_-_Plus-4	Commodore Plus/4	-	-	-	-	1	vice_xplus4
+satellaview	Nintendo - Satellaview	Nintendo_-_Satellaview	Satellaview	-	genre,publisher,releaseyear,maxusers	-	-	1	snes9x and its older variants
+sufami	Nintendo - Sufami Turbo	Nintendo_-_Sufami_Turbo	Sufami Turbo	-	genre,publisher,releaseyear,maxusers	-	-	1	snes9x and its older variants
+supervision	Watara - Supervision	Watara_-_Supervision	Watara Supervision	-	genre,publisher,releaseyear,maxusers	-	-	1	potator
+vb	Nintendo - Virtual Boy	Nintendo_-_Virtual_Boy	Virtual Boy	-	genre,publisher,releaseyear,maxusers	-	-	1	mednafen_vb
+vectrex	GCE - Vectrex	GCE_-_Vectrex	Vectrex	-	genre,publisher,releaseyear,maxusers,homebrew	-	-	1	vecx
+vic20	Commodore - VIC-20	Commodore_-_VIC-20	Commodore VIC-20	-	-	-	-	1	vice_xvic
+videopac	Philips - Videopac+	-	Philips Videopac+	-	-	-	-	1	o2em
+x1	Sharp - X1	Sharp_-_X1	Sharp X1	-	-	-	-	1	x1
+advision	Entex - Adventure Vision	Entex_-_Adventure_Vision	Adventure Vision	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+amiga	Commodore - Amiga	Commodore_-_Amiga	Amiga	-	-	-	-	3	none
+arcadia	Emerson - Arcadia 2001	Emerson_-_Arcadia_2001	Arcadia 2001	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+beena	Sega - Beena	-	Beena	-	-	-	-	3	none
+creativision	VTech - CreatiVision	VTech_-_CreatiVision	CreatiVision	-	genre	-	-	3	none
+ereader	Nintendo - e-Reader	-	e-Reader	-	-	-	-	3	none
+gamecom	Tiger - Game.com	Tiger_-_Game.com	Game.com	-	genre,publisher,releaseyear	-	-	3	none
+gamemaster	Hartung - Game Master	Hartung_-_Game_Master	Game Master	-	-	-	-	3	none
+gp32	GamePark - GP32	GamePark_-_GP32	GP32	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+jaguar	Atari - Jaguar	Atari_-_Jaguar	Jaguar	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+leappad	LeapFrog - LeapPad	-	LeapPad	-	-	-	-	3	none
+leapster	LeapFrog - Leapster Learning Game System	LeapFrog_-_Leapster_Learning_Game_System	Leapster Learning Game System	-	-	-	-	3	none
+loopy	Casio - Loopy	Casio_-_Loopy	Loopy	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+n64	Nintendo - Nintendo 64	Nintendo_-_Nintendo_64	Nintendo 64	-	genre,publisher,releaseyear,maxusers,hacks	-	-	3	none
+n64dd	Nintendo - Nintendo 64DD	Nintendo_-_Nintendo_64DD	Nintendo 64DD	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+sgx	NEC - PC Engine SuperGrafx	NEC_-_PC_Engine_SuperGrafx	PC Engine SuperGrafx	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+picno	Konami - Picno	-	Picno	-	-	-	-	3	none
+pcv2	Benesse - Pocket Challenge V2	-	Pocket Challenge V2	-	-	-	-	3	none
+pv1000	Casio - PV-1000	Casio_-_PV-1000	PV-1000	-	-	-	-	3	none
+studioii	RCA - Studio II	RCA_-_Studio_II	Studio II	-	genre,publisher,releaseyear	-	-	3	none
+superacan	Funtech - Super Acan	Funtech_-_Super_Acan	Super Acan	-	-	-	-	3	none
+scv	Epoch - Super Cassette Vision	Epoch_-_Super_Cassette_Vision	Super Cassette Vision	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+symbian	Mobile - Symbian	-	Symbian	-	-	-	-	3	none
+vc4000	Interton - VC 4000	-	VC 4000	-	-	-	-	3	none
+vsmile	VTech - V.Smile	VTech_-_V.Smile	V.Smile	-	-	-	-	3	none
+x68000	Sharp - X68000	Sharp_-_X68000	X68000	-	-	-	-	3	none
+zeebo	Mobile - Zeebo	-	Zeebo	-	-	-	-	3	none
+zxs3	Sinclair - ZX Spectrum +3	-	ZX Spectrum +3	-	genre,publisher,releaseyear,maxusers	-	-	3	none
+mame2003	mame-split/MAME 2003	MAME	Arcade, MAME 2003 sets	-	-	-	-	1	mame2003, mame2003_plus
+mame2000	mame-split/MAME 2000	MAME	Arcade, MAME 2000 sets	-	-	-	-	1	mame2000
+fbneo	fbneo-split/FBNeo - Arcade Games	FBNeo_-_Arcade_Games	Arcade, FBNeo sets	-	-	-	-	1	fbneo, fbneo_cps12, fbneo_neogeo
