@@ -57,7 +57,7 @@ The rows from RetroAchievements are also kept, one line per row and with the gam
 
 ## Checking for updates
 
-The tables are rebuilt by a scheduled workflow ([`update.yml`](.github/workflows/update.yml)), which commits only when a table or a file of `ra-state/` has changed. While `index.tsv` matches the last comparison, nothing has changed. Only the unpacked text should be compared.
+The tables are rebuilt by a scheduled workflow ([`update.yml`](.github/workflows/update.yml)), which commits only when a table or a file of `ra-state/` has changed. While `index.tsv` matches the last comparison, nothing has changed. Only the unpacked text should be compared. The test suite runs on every push to `main`, every pull request and by hand, and the update workflow runs it before building.
 
 The signatures are made with the Ed25519 key whose public half is [`table.pub`](table.pub); checking them needs OpenSSL 3 or newer:
 

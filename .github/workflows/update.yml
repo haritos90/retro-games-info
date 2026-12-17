@@ -18,7 +18,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  test:
+    uses: ./.github/workflows/test.yml
   update:
+    needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:

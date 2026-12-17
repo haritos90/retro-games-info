@@ -282,8 +282,17 @@ grep -q 'GAMETDB:-on' "$root/build.sh" && grep -q 'GAMETDB:-on' "$root/fetch.sh"
 # --- The workflow and the scripts ---------------------------------------------------------------------------------------
 
 wf=$root/.github/workflows/update.yml
+test_wf=$root/.github/workflows/test.yml
 grep -q "cron:" "$wf" && grep -q "workflow_dispatch" "$wf" && grep -q "allow_shrink" "$wf" && grep -q "concurrency:" "$wf" \
   && ok "the workflow runs daily and by hand, one at a time" || bad "the workflow runs daily and by hand, one at a time"
+grep -q '^  push:$' "$test_wf" && grep -q '^      - main$' "$test_wf" && grep -q '^  pull_request:$' "$test_wf" \
+  && grep -q '^  workflow_dispatch:$' "$test_wf" && grep -q '^  workflow_call:$' "$test_wf" \
+  && ok "the tests run for main pushes, pull requests, manual runs and the update" || bad "the tests run for main pushes, pull requests, manual runs and the update"
+grep -q '^  contents: read$' "$test_wf" && grep -q '^    runs-on: ubuntu-24.04$' "$test_wf" && grep -q '^        run: bash tests/run.sh$' "$test_wf" \
+  && ! grep -q -e 'secrets\.' -e 'RA_API_KEY' -e 'TABLE_SIGNING_KEY' "$test_wf" \
+  && ok "the test job is read-only on the fixed runner and names no secret" || bad "the test job is read-only on the fixed runner and names no secret"
+grep -q '^  test:$' "$wf" && grep -q '^    uses: ./.github/workflows/test.yml$' "$wf" && grep -q '^    needs: test$' "$wf" \
+  && ok "the update job needs the tests of the same run" || bad "the update job needs the tests of the same run"
 grep -q 'git status --porcelain -- tables ra-state' "$wf" && grep -q "The tables are unchanged" "$wf" \
   && ok "the workflow commits only when a table or the state changed" || bad "the workflow commits only when a table or the state changed"
 ! grep -q -e 'actions/cache' -e 'ra-cache' -e 'RA_CACHE' "$wf" && grep -q 'git add tables ra-state' "$wf" && grep -q 'runs-on: ubuntu-24.04' "$wf" \
