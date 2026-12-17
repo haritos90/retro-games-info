@@ -4,6 +4,7 @@
 # usage: tests/run.sh      (exit 0 when every test passes)
 set -u
 export LC_ALL=C
+unset RA_API_KEY RA_STATE RA_MAX_CALLS RA_PAUSE GAMETDB
 
 root=$(cd "$(dirname "$0")/.." && pwd)
 tables=$root/tables
@@ -101,6 +102,28 @@ known "snes: a prototype" snes crc 02972591 region USA rev "" tags Proto
 known "gb: two regions in one" gb crc 0030e61f region "USA,Europe" tags ""
 known "mame2003: a set is found by its zip name" mame2003 romset 1941 name "1941 - Counter Attack (World)" year 1990 publisher Capcom
 known "nds hacks: a translation from libretro's list" nds-hacks md5 0cde783d226a kind translation name "Tales of Innocence (Japan) [T-En]" src lr
+known "gba hacks: a translation from RetroAchievements, with its base game's code" gba-hacks md5 00adbd6a694f kind translation code AAME src ra
+known "gba hacks: a patched file whose patch folder names its kind" gba-hacks md5 054b20eed28e kind fix code BPEE src ra
+known "nds hacks: a homebrew row from RetroAchievements" nds-hacks md5 002edaa30e61 kind homebrew src ra
+known "nds: year, publisher, genres and players from the GameTDB file" nds crc d47555be year 2007 publisher "Nintendo EAD" genres racing players 8
+
+# --- The rows of RetroAchievements and their state -----------------------------------------------------------------------
+
+state_ok=true
+detail=""
+for kept in "$root"/ra-state/*.tsv; do
+  key=$(basename "$kept" .tsv)
+  [ "$(awk -F '\t' 'NF != 7' "$kept" | wc -l | tr -d ' ')" = 0 ] || { state_ok=false; detail="$detail $key: a line without seven cells;"; }
+  [ -z "$(tail -n +2 "$kept" | cut -f 4 | awk 'length($0) != 0 && length($0) != 12')" ] || { state_ok=false; detail="$detail $key: a hash that is not cut to 12 digits;"; }
+  # Every row of RetroAchievements in the published table comes from the state.
+  missing=$(comm -23 <(awk -F '\t' 'NR > 1 && $5 == "ra" { print $1 }' "$tables/$key-hacks.tsv" | sort -u) <(tail -n +2 "$kept" | cut -f 4 | sort -u))
+  [ -z "$missing" ] || { state_ok=false; detail="$detail $key: rows that are not in the state;"; }
+  [ -z "$(awk -F '\t' 'NR > 1 && $2 == "?"' "$kept" | head -n 1)" ] || { state_ok=false; detail="$detail $key: a game still to be asked for;"; }
+done
+$state_ok && ok "ra-state: seven cells a line, hashes of 12 digits, every published row of RetroAchievements in it, no game left to ask for" \
+  || bad "ra-state: seven cells a line, hashes of 12 digits, every published row of RetroAchievements in it, no game left to ask for" "$detail"
+[ -n "$(ls "$root"/ra-state/*.tsv 2> /dev/null)" ] && [ "$(awk -F '\t' 'FNR > 1 && $5 != "lr" && $5 != "ra"' "$tables"/*-hacks.tsv | wc -l | tr -d ' ')" = 0 ] \
+  && ok "every hacks row comes from libretro's lists or RetroAchievements" || bad "every hacks row comes from libretro's lists or RetroAchievements"
 
 # --- The NES split loses no row -----------------------------------------------------------------------------------------
 
@@ -125,13 +148,22 @@ expect "$out/gba.tsv" region crc 11111114 "USA,Europe" && ok "fixture: slashes i
 expect "$out/gba.tsv" kinds crc 55555551 "t" && ok "fixture: a picture named with a replaced character is found" || bad "fixture: a picture named with a replaced character is found"
 expect "$out/gba.tsv" year crc 22222221 2004 && expect "$out/gba.tsv" players crc 22222221 4 && expect "$out/gba.tsv" genres crc 22222221 "action|racing" \
   && ok "fixture: year, players and genres are joined by CRC32" || bad "fixture: year, players and genres are joined by CRC32"
-[ "$(tail -n +2 "$out/gba-hacks.tsv" | cut -f 5 | sort | uniq -c | tr -s ' ' | tr '\n' ';')" = " 3 lr; 2 ra;" ] \
+[ "$(tail -n +2 "$out/gba-hacks.tsv" | cut -f 5 | sort | uniq -c | tr -s ' ' | tr '\n' ';')" = " 3 lr; 3 ra;" ] \
   && ok "fixture: the hacks table holds libretro's rows and RetroAchievements'" || bad "fixture: the hacks table holds libretro's rows and RetroAchievements'" "$(cut -f 5 "$out/gba-hacks.tsv" | sort | uniq -c | tr '\n' ';')"
 expect "$out/gba-hacks.tsv" kind md5 bbbbbbbbbbbb translation && expect "$out/gba-hacks.tsv" kind md5 dddddddddddd homebrew \
   && expect "$out/gba-hacks.tsv" kind md5 ffffffffffff hack && ok "fixture: a hack's kind comes from its name or its title tag" || bad "fixture: a hack's kind comes from its name or its title tag"
 expect "$out/gba-hacks.tsv" code md5 bbbbbbbbbbbb AAQE && ok "fixture: a hack names the code of the game it is made from" || bad "fixture: a hack names the code of the game it is made from"
 [ -z "$(tail -n +2 "$out/gba-hacks.tsv" | cut -f 1 | awk 'length($0) != 12')" ] && ok "fixture: a hack's MD5 is cut to twelve digits" || bad "fixture: a hack's MD5 is cut to twelve digits"
 [ "$(cat "$out/gba.sha256")" = "$(openssl dgst -sha256 -r "$out/gba.tsv" | cut -d ' ' -f 1)" ] && ok "fixture: the hash file is the SHA-256 of the table" || bad "fixture: the hash file is the SHA-256 of the table"
+expect "$out/gba-hacks.tsv" kind md5 717171717171 hack && ok "fixture: a patch under refs/heads/main gives its folder as the kind" || bad "fixture: a patch under refs/heads/main gives its folder as the kind"
+expect "$out/gba-hacks.tsv" kind md5 eeeeeeeeeeee translation && expect "$out/gba-hacks.tsv" name md5 eeeeeeeeeeee "Alpha Quest (USA) (Ru) (NewGame)" \
+  && ok "fixture: a RetroAchievements row takes the file's name and its patch folder's kind" || bad "fixture: a RetroAchievements row takes the file's name and its patch folder's kind"
+[ -z "$(cell "$out/gba-hacks.tsv" kind md5 727272727272)$(cell "$out/gba-hacks.tsv" kind md5 737373737373)" ] \
+  && ok "fixture: a deprecated hash and a hash with neither patch nor title tag are no rows" || bad "fixture: a deprecated hash and a hash with neither patch nor title tag are no rows"
+state=$scratch/ra-state
+[ "$(head -n 1 "$state/gba.tsv")" = "$(printf 'game\tmodified\thashes\tmd5\tcode\tkind\tname')" ] && [ "$(cut -f 1 "$state/gba.tsv" | tail -n +2 | sort -u | tr '\n' ' ')" = "101 102 103 106 107 " ] \
+  && ok "fixture: the state file holds the games that were asked for, with their dates and their rows" || bad "fixture: the state file holds the games that were asked for"
+! grep -q -e '[0-9a-f]\{32\}' "$state/gba.tsv" && ok "fixture: the state file holds no whole hash" || bad "fixture: the state file holds no whole hash"
 
 before=$(cd "$out" && find . -type f -exec openssl dgst -sha256 -r {} + | sort)
 touch "$scratch/stamp"
@@ -160,13 +192,104 @@ if OUT="$scratch/dupout" SYSTEMS=gba "$root/build.sh" "$dup" > "$scratch/dup.log
   grep -q "share a key" "$scratch/dup.log" && ok "two rows with one key stop the build" || bad "two rows with one key stop the build" "$(tail -n 2 "$scratch/dup.log")"
 fi
 
+# A table packed by another tool is not packed again while its text is unchanged.
+out2=$scratch/out2
+state=$scratch/state2
+mkdir -p "$out2"
+OUT=$out2 RA_STATE=$state SYSTEMS=gba "$root/build.sh" "$fixtures" > /dev/null 2>&1
+other=$scratch/other
+mkdir -p "$other"
+cp "$out2"/* "$other/"
+gzip -1 -n -c "$other/gba.tsv" > "$other/gba.tsv.gz"
+packed_before=$(openssl dgst -sha256 -r "$other/gba.tsv.gz")
+touch "$scratch/stamp-other"
+sleep 1
+OUT=$other RA_STATE=$state SYSTEMS=gba "$root/build.sh" "$fixtures" > /dev/null 2>&1
+[ "$(openssl dgst -sha256 -r "$other/gba.tsv.gz")" = "$packed_before" ] && [ -z "$(find "$other" -type f -newer "$scratch/stamp-other" ! -name index.tsv)" ] \
+  && [ "$(awk -F '\t' '$1 == "gba" { print $5 }' "$other/index.tsv")" = "$(wc -c < "$other/gba.tsv.gz" | tr -d ' ')" ] \
+  && ok "a table whose packed file came from another tool is left alone while its text is the same, and the index follows the file" \
+  || bad "a table whose packed file came from another tool is left alone while its text is the same, and the index follows the file"
+
+# --- RetroAchievements: the state, the calls and the missing key ------------------------------------------------------
+
+# With no list from RetroAchievements and no key, the tables and the state stay byte for byte as the last run made them.
+nolist=$scratch/nolist
+cp -R "$fixtures" "$nolist"
+rm -rf "$nolist/ra"
+cp -R "$out2" "$scratch/out-before"
+cp -R "$state" "$scratch/state-before"
+touch "$scratch/stamp-nolist"
+sleep 1
+env -u RA_API_KEY OUT=$out2 RA_STATE=$state SYSTEMS=gba "$root/build.sh" "$nolist" > "$scratch/nolist.log" 2>&1
+[ "$(grep -c '^RetroAchievements: no list in this run' "$scratch/nolist.log")" = 1 ] \
+  && ok "without a list from RetroAchievements the build says so in one line" || bad "without a list from RetroAchievements the build says so in one line" "$(cat "$scratch/nolist.log")"
+diff -r "$scratch/out-before" "$out2" > /dev/null && diff -r "$scratch/state-before" "$state" > /dev/null && [ -z "$(find "$out2" "$state" -type f -newer "$scratch/stamp-nolist")" ] \
+  && ok "without a list the hacks table and the state stay as the last run left them, no file written" || bad "without a list the hacks table and the state stay as the last run left them, no file written"
+
+# A game whose date moved, with no new answer, keeps its rows and is marked to be asked for again.
+moved=$scratch/moved
+cp -R "$fixtures" "$moved"
+rm -rf "$moved/ra/gba"
+jq 'map(if .ID == 102 then .DateModified = "2027-01-01 00:00:00" else . end)' "$fixtures/ra/gba.json" > "$moved/ra/gba.json"
+env -u RA_API_KEY OUT=$out2 RA_STATE=$state SYSTEMS=gba "$root/build.sh" "$moved" > /dev/null 2>&1
+[ "$(awk -F '\t' '$1 == 102 { print $2 "/" $4 }' "$state/gba.tsv")" = "?/ffffffffffff" ] && expect "$out2/gba-hacks.tsv" kind md5 ffffffffffff hack \
+  && ok "a changed game with no new answer keeps its rows and is marked to be asked for again" || bad "a changed game with no new answer keeps its rows and is marked to be asked for again" "$(cat "$state/gba.tsv")"
+# The same lists and answers as before put everything back.
+env -u RA_API_KEY OUT=$out2 RA_STATE=$state SYSTEMS=gba "$root/build.sh" "$fixtures" > /dev/null 2>&1
+[ -z "$(awk -F '\t' '$2 == "?"' "$state/gba.tsv")" ] && ok "the answers of a later run make the games fresh again" || bad "the answers of a later run make the games fresh again"
+
+# The calls: with the stand-in curl, a run asks for the list once, and for a game only when it is new or changed.
+stub=$root/tests/fixtures/bin
+key=made-up-key-0123
+calls() { # folder, state folder, extra settings...: runs fetch.sh against the stand-in, prints the calls it made
+  local folder=$1 kept=$2; shift 2
+  rm -rf "$folder" "$scratch/stub"
+  mkdir -p "$scratch/stub"
+  cp -R "$fixtures" "$folder"
+  rm -rf "$folder/ra"
+  env PATH="$stub:$PATH" STUB_ROOT="$fixtures/ra" STUB_TMP="$scratch/stub" STUB_KEY=$key RA_API_KEY=$key RA_PAUSE=0 GAMETDB=off \
+    SYSTEMS=gba RA_STATE="$kept" "$@" "$root/fetch.sh" "$folder" > "$scratch/calls.log" 2>&1
+  cat "$scratch/stub/calls" 2> /dev/null | tr '\n' ' '
+}
+[ "$(calls "$scratch/fetch1" "$state")" = "API_GetGameList.php?i=5&h=1 " ] \
+  && ok "a run that has the state of a full build asks for the list and for no game" || bad "a run that has the state of a full build asks for the list and for no game" "$(calls "$scratch/fetch1" "$state")"
+! grep -q "$key" "$scratch/stub/arguments" && ok "the key is not in any argument of curl" || bad "the key is not in any argument of curl"
+[ "$(calls "$scratch/fetch2" "$scratch/no-state" | tr ' ' '\n' | grep -c 'GetGameHashes')" = 5 ] \
+  && ok "a run with no state asks for the five games that may hold a hack or a patched file" || bad "a run with no state asks for the five games that may hold a hack or a patched file"
+[ "$(calls "$scratch/fetch3" "$scratch/no-state" RA_MAX_CALLS=2 | tr ' ' '\n' | grep -c 'GetGameHashes')" = 2 ] && grep -q 'call limit' "$scratch/calls.log" \
+  && ok "RA_MAX_CALLS stops the calls for games, and says so" || bad "RA_MAX_CALLS stops the calls for games, and says so"
+jq 'map(if .ID == 104 then .DateModified = "2027-01-01 00:00:00" else . end) | map(if .ID == 101 then .Hashes += ["e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2"] else . end)' "$fixtures/ra/gba.json" > "$scratch/list-moved.json"
+mkdir -p "$scratch/ra-moved/gba"
+cp "$fixtures/ra/gba"/*.json "$scratch/ra-moved/gba/"
+cp "$scratch/list-moved.json" "$scratch/ra-moved/gba.json"
+[ "$(calls "$scratch/fetch4" "$state" STUB_ROOT="$scratch/ra-moved")" = "API_GetGameList.php?i=5&h=1 API_GetGameHashes.php?i=101 " ] \
+  && ok "a game with one more hash is asked for again, and a changed game that cannot hold a hack is not" || bad "a game with one more hash is asked for again, and a changed game that cannot hold a hack is not" "$(calls "$scratch/fetch4" "$state" STUB_ROOT="$scratch/ra-moved")"
+[ -s "$scratch/fetch1/ra/gba.json" ] && [ ! -e "$scratch/fetch1/ra/gba/101.json" ] && ok "the answers of a run are in its own folder only" || bad "the answers of a run are in its own folder only"
+calls "$scratch/fetch5" "$scratch/no-state" STUB_429=once > /dev/null
+[ -s "$scratch/fetch5/ra/gba.json" ] && grep -q 'asked for a pause' "$scratch/calls.log" && ok "a 429 is waited out and the call is made again" || bad "a 429 is waited out and the call is made again" "$(cat "$scratch/calls.log")"
+calls "$scratch/fetch6" "$scratch/no-state" RA_API_KEY=another-made-up-key > /dev/null
+[ ! -e "$scratch/fetch6/ra/gba.json" ] && grep -q 'RetroAchievements gave no list for gba' "$scratch/calls.log" \
+  && ok "a key that is refused ends the step with a warning, not the run" || bad "a key that is refused ends the step with a warning, not the run" "$(cat "$scratch/calls.log")"
+unset RA_API_KEY
+calls "$scratch/fetch7" "$scratch/no-state" RA_API_KEY= > /dev/null
+[ ! -e "$scratch/fetch7/ra" ] && grep -q '^RA_API_KEY is empty' "$scratch/calls.log" && [ ! -s "$scratch/stub/calls" ] \
+  && ok "with no key no call is made and one line says so" || bad "with no key no call is made and one line says so" "$(cat "$scratch/calls.log")"
+
+# GameTDB's data is part of the build unless GAMETDB=off.
+grep -q 'GAMETDB:-on' "$root/build.sh" && grep -q 'GAMETDB:-on' "$root/fetch.sh" \
+  && ok "libretro's DS file made from GameTDB is used unless GAMETDB=off" || bad "libretro's DS file made from GameTDB is used unless GAMETDB=off"
+
 # --- The workflow and the scripts ---------------------------------------------------------------------------------------
 
 wf=$root/.github/workflows/update.yml
 grep -q "cron:" "$wf" && grep -q "workflow_dispatch" "$wf" && grep -q "allow_shrink" "$wf" && grep -q "concurrency:" "$wf" \
   && ok "the workflow runs daily and by hand, one at a time" || bad "the workflow runs daily and by hand, one at a time"
-grep -q 'git status --porcelain -- tables' "$wf" && grep -q "The tables are unchanged" "$wf" \
-  && ok "the workflow commits only when a table changed" || bad "the workflow commits only when a table changed"
+grep -q 'git status --porcelain -- tables ra-state' "$wf" && grep -q "The tables are unchanged" "$wf" \
+  && ok "the workflow commits only when a table or the state changed" || bad "the workflow commits only when a table or the state changed"
+! grep -q -e 'actions/cache' -e 'ra-cache' -e 'RA_CACHE' "$wf" && grep -q 'git add tables ra-state' "$wf" && grep -q 'runs-on: ubuntu-24.04' "$wf" \
+  && ok "the workflow keeps RetroAchievements' rows in the repository and no answer anywhere, on a fixed runner image" || bad "the workflow keeps RetroAchievements' rows in the repository and no answer anywhere, on a fixed runner image"
+[ -z "$(git -C "$root" grep -l -e '"Patch''Url"' -e '"Hash''es"' -- . ':!tests/fixtures' 2> /dev/null)" ] \
+  && ok "no raw RetroAchievements answer is tracked outside the made-up ones of the tests" || bad "no raw RetroAchievements answer is tracked outside the made-up ones of the tests"
 secrets=$(grep -o 'secrets\.[A-Z_]*' "$wf" | sort -u | tr '\n' ' ')
 [ "$secrets" = "secrets.RA_API_KEY secrets.TABLE_SIGNING_KEY " ] && ok "the workflow reads only the two keys of its design from secrets" || bad "the workflow reads only the two keys of its design from secrets" "$secrets"
 ! grep -q -i -w -e 'GITHUB_TOKEN' -e 'github\.token' -e 'PAT' "$wf" && ok "the workflow uses no token of its own" || bad "the workflow uses no token of its own"
@@ -174,6 +297,14 @@ for script in build.sh fetch.sh tests/run.sh; do
   bash -n "$root/$script" 2> /dev/null && ok "$script is valid bash" || bad "$script is valid bash"
 done
 [ "$(wc -c < "$root/LICENSE" | tr -d ' ')" = 35149 ] && ok "LICENSE is the GPL-3.0 text" || bad "LICENSE is the GPL-3.0 text"
+credits=$(awk '/^## Credits/ { on = 1; next } /^## / { on = 0 } on' "$root/README.md")
+missing=""
+for source in 'libretro-database' 'No-Intro' 'GameTDB' 'RetroAchievements' 'libretro-thumbnails'; do
+  grep -q "^- \*\*$source\*\*.*https*://" <<< "$credits" || missing="$missing $source"
+done
+[ -z "$missing" ] && grep -q 'https://www.gametdb.com>' <<< "$credits" && ok "the README credits each source with its address, and links GameTDB" || bad "the README credits each source with its address, and links GameTDB" "$missing"
+! grep -q -e 'retro-info' -e 'RA_CACHE' "$root"/README.md "$root"/*.sh "$root"/*.jq "$root/.github/workflows/update.yml" \
+  && grep -q '^# retro-games-info' "$root/README.md" && ok "the repository is named retro-games-info and nothing still uses the old name" || bad "the repository is named retro-games-info and nothing still uses the old name"
 # The words are split here so that this file does not name itself.
 private=$(grep -R -l -E '/Us''ers/|hub''3d|k''gb' "$root" --include='*.sh' --include='*.jq' --include='*.awk' --include='*.md' --include='*.yml' --include='*.tsv' 2> /dev/null)
 [ -z "$private" ] && ok "nothing private is in the repository's text files" || bad "nothing private is in the repository's text files" "$private"
