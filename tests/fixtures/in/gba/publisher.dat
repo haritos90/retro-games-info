@@ -1,0 +1,9 @@
+clrmamepro (
+	name "publisher"
+)
+
+game (
+	comment "Alpha Quest (USA)"
+	publisher "Example Games"
+	rom ( crc 11111111 )
+)

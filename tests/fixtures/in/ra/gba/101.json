@@ -1,0 +1,20 @@
+{
+ "Results": [
+  {
+   "MD5": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+   "Name": "Alpha Quest (USA).gba",
+   "Labels": [
+    "nointro"
+   ],
+   "PatchUrl": null
+  },
+  {
+   "MD5": "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE",
+   "Name": "Alpha Quest (USA) (Ru) (NewGame).gba",
+   "Labels": [
+    "rapatches"
+   ],
+   "PatchUrl": "https://github.com/RetroAchievements/RAPatches/raw/main/GBA/Translation/Russian/1-Alpha-Russian.zip"
+  }
+ ]
+}

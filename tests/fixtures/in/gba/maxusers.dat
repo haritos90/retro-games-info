@@ -1,0 +1,9 @@
+clrmamepro (
+	name "maxusers"
+)
+
+game (
+	comment "Beta Racer (Japan)"
+	users 4
+	rom ( crc 22222221 )
+)

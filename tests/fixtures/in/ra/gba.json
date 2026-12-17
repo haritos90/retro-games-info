@@ -1,0 +1,51 @@
+[
+ {
+  "Title": "Alpha Quest",
+  "ID": 101,
+  "ConsoleID": 5,
+  "Hashes": [
+   "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+   "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  ]
+ },
+ {
+  "Title": "~Hack~ Alpha Quest Plus",
+  "ID": 102,
+  "ConsoleID": 5,
+  "Hashes": [
+   "ffffffffffffffffffffffffffffffff"
+  ]
+ },
+ {
+  "Title": "~Homebrew~ Zeta Toy",
+  "ID": 103,
+  "ConsoleID": 5,
+  "Hashes": [
+   "dddddddddddddddddddddddddddddddd"
+  ]
+ },
+ {
+  "Title": "Beta Racer",
+  "ID": 104,
+  "ConsoleID": 5,
+  "Hashes": [
+   "b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1"
+  ]
+ },
+ {
+  "Title": "~Hack~ Kappa Run [Subset - Bonus]",
+  "ID": 105,
+  "ConsoleID": 5,
+  "Hashes": [
+   "99999999999999999999999999999999"
+  ]
+ },
+ {
+  "Title": "~Prototype~ Delta Shooter",
+  "ID": 106,
+  "ConsoleID": 5,
+  "Hashes": [
+   "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+clrmamepro (
+    name "Game Boy Advance homebrew"
+)
+game (
+    name "Zeta Toy (World)"
+    description ""
+    rom ( name "Zeta Toy (World).gba" size 65536 crc AB000003 md5 dddddddddddddddddddddddddddddddd sha1 0000000000000000000000000000000000000000 )
+    patch "http://example.invalid/patch"
+)
+game (
+    name "Alpha Quest (USA) copy"
+    description ""
+    rom ( name "Alpha Quest (USA).gba" size 8388608 crc 11111111 md5 a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 sha1 0000000000000000000000000000000000000000 )
+    patch "http://example.invalid/patch"
+)

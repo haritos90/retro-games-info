@@ -1,0 +1,15 @@
+clrmamepro (
+	name "genre"
+)
+
+game (
+	comment "Alpha Quest (USA)"
+	genre "Role-playing (RPG)"
+	rom ( crc 11111111 )
+)
+
+game (
+	comment "Beta Racer (Japan)"
+	genre "Racing / Action"
+	rom ( crc 22222221 )
+)

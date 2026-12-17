@@ -1,0 +1,15 @@
+clrmamepro (
+    name "Game Boy Advance hacks"
+)
+game (
+    name "Alpha Quest (USA) [T-De by Example Person]"
+    description "German translation by Example Person version (1.0)"
+    rom ( name "Alpha Quest (USA).gba" size 8388608 crc AB000001 md5 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb sha1 0000000000000000000000000000000000000000 )
+    patch "http://example.invalid/patch"
+)
+game (
+    name "Alpha Quest Plus (USA) [Hack by Example Person]"
+    description "A hack"
+    rom ( name "Alpha Quest (USA) (Rev 1).gba" size 8388608 crc AB000002 md5 cccccccccccccccccccccccccccccccc sha1 0000000000000000000000000000000000000000 )
+    patch "http://example.invalid/patch"
+)

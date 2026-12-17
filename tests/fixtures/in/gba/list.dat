@@ -1,0 +1,53 @@
+clrmamepro (
+	name "Nintendo - Game Boy Advance"
+	description "Nintendo - Game Boy Advance"
+	version "2000.01.01"
+	extensions "gba"
+)
+
+game (
+	name "Alpha Quest (USA)"
+	region "USA"
+	serial "AAQE"
+	rom ( name "Alpha Quest (USA).gba" size 8388608 crc 11111111 md5 a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1 sha1 0000000000000000000000000000000000000000 serial "AAQE" )
+)
+game (
+	name "Alpha Quest (USA) (Rev 1)"
+	region "USA"
+	serial "AAQE"
+	rom ( name "Alpha Quest (USA) (Rev 1).gba" size 8388608 crc 11111112 md5 a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2 sha1 0000000000000000000000000000000000000000 serial "AAQE" )
+)
+game (
+	name "Alpha Quest (Europe) (En,Fr,De)"
+	region "Europe"
+	serial "AAQP"
+	rom ( name "Alpha Quest (Europe) (En,Fr,De).gba" size 16777216 crc 11111113 md5 a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3 sha1 0000000000000000000000000000000000000000 serial "AAQP" )
+)
+game (
+	name "Alpha Quest (USA, Europe) (v1.1) (Virtual Console)"
+	region "USA / Europe"
+	serial "AAQX"
+	rom ( name "Alpha Quest (USA, Europe) (v1.1) (Virtual Console).gba" size 8388608 crc 11111114 md5 a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4 sha1 0000000000000000000000000000000000000000 serial "AAQX" )
+)
+game (
+	name "Beta Racer (Japan)"
+	region "Japan"
+	serial "ABRJ"
+	rom ( name "Beta Racer (Japan).gba" size 4194304 crc 22222221 md5 b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1 sha1 0000000000000000000000000000000000000000 serial "ABRJ" )
+)
+game (
+	name "Gamma Puzzle (World) (Demo 1)"
+	region "World"
+	rom ( name "Gamma Puzzle (World) (Demo 1).gba" size 131072 crc 33333331 md5 c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1 sha1 0000000000000000000000000000000000000000 )
+)
+game (
+	name "Delta Shooter (USA) (Proto)"
+	region "USA"
+	rom ( name "Delta Shooter (USA) (Proto).gba" size 2097152 crc 44444441 md5 d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1 sha1 0000000000000000000000000000000000000000 )
+)
+game (
+	name "Epsilon Cup & Saucer: The Game (Europe)"
+	region "Europe"
+	serial "AECP"
+	rom ( name "Epsilon Cup & Saucer: The Game (Europe).gba" size 8388608 crc 55555551 md5 e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1 sha1 0000000000000000000000000000000000000000 serial "AECP" )
+)

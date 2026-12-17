@@ -1,0 +1,8 @@
+clrmamepro (
+	name "releaseyear"
+)
+
+game (
+	releaseyear "2004"
+	rom ( crc 22222221 )
+)
