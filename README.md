@@ -1,6 +1,6 @@
-# retro-info
+# retro-games-info - a concise collection about retro games
 
-Small tables of retro games, one per system, made every day from the public lists of [libretro](https://github.com/libretro/libretro-database): what a program needs to name a game from its file. A program that has a ROM file looks it up by the file's CRC32 and size and finds its name, region, revision, year, publisher, genres, players and which pictures libretro has for it. The tables hold **names, hashes and facts. They hold no picture and no ROM.**
+This repository holds information about retro-games, collected and updated from several sources regularly. A ROM file data can be found by the file's CRC32 and size. Collected info includes name, region, revision, year, publisher, genres, players and which pictures exist for it. A second table per system lists hacks, translations and homebrew by the file's hash. This repo only has metadata, you won't find ROMs here. See [Credits](#credits) for data sources.
 
 ## The tables
 
@@ -13,15 +13,21 @@ Everything is in the folder `tables/`. `index.tsv` lists every table with its nu
 
 `<key>` is a line of `systems.tsv`, the list of systems; the keys are in the table at the end. A system with hack, translation or homebrew lists also has `<key>-hacks`.
 
+## How a row is keyed
+
+- A game table is keyed by `crc` and `size` together: the CRC32 of the whole file (8 hex digits, lower case) and its size in bytes. The three arcade tables are keyed by `romset`, the name of the set's zip file without `.zip`, because the same set is in many different zips.
+- A hacks table is keyed by `md5`: the first 12 hex digits of the file's MD5, lower case (the exception for DS rows from RetroAchievements is below). No `md5` appears twice in a table.
+- A Nintendo Entertainment System file comes in two forms in libretro's list, with its 16-byte header (`nes`) and without (`nes-headerless`); a file's header decides which table to look in.
+
 ## The columns of a game table
 
 - `code`: the four-letter game code from the list's serial, when it names one game; empty when more than twenty entries share it.
-- `crc`: the CRC32 of the whole file, 8 hex digits, lower case. `size`: the size of the file in bytes. A row is found by these two together.
+- `crc`, `size`: see above.
 - `name`: the name as the list spells it.
 - `region`: the list's region with its slashes written as commas, for example `USA,Europe`.
 - `rev`: the revision, when the name has one in the form `Rev 1`, `Rev A`, `v1.1` or `v2.0`; empty otherwise.
 - `tags`: every other bracketed word of the name that is not the region, a language list or the revision, joined with `|`, for example `Virtual Console`, `Proto`, `Demo 1`; empty when there is none.
-- `year`, `publisher`, `genres`, `players`: libretro's own lists; genres are fixed keys joined with `|`. Empty when libretro has none.
+- `year`, `publisher`, `genres`, `players`: from libretro's lists; genres are fixed keys joined with `|`. Empty when libretro has none. In the Nintendo DS table most of these come from GameTDB through libretro, see [Credits](#credits).
 - `kinds`: the pictures libretro has for the game, as letters in the order `b`, `t`, `s`: box art, title screen, in-game shot.
 
 The languages of a name such as `(En,Fr,De)` are not stored. Three rows of `gba.tsv`, read from the names `Super Mario Advance 4 - Super Mario Bros. 3 (USA, Australia) (Rev 1)`, `Super Mario Advance 4 - Super Mario Bros. 3 (USA) (Rev 1) (Virtual Console)` and `Minicraft (World) (v1.1)`:
@@ -33,30 +39,43 @@ AX4E	d4c13ac3	8388608	Super Mario Advance 4 - Super Mario Bros. 3 (USA) (Rev 1) 
 	07595773	131072	Minicraft (World) (v1.1)	World	v1.1
 ```
 
-Region, revision and tags together add 2,841 packed bytes to the Game Boy Advance table (75,370 to 78,211, 3.8 %) and 5,245 to the DS table (178,389 to 183,634, 2.9 %).
+Region, revision and tags together add 3,061 packed bytes to the Game Boy Advance table (87,144 to 90,205, 3.5 %) and 5,176 to the DS table (202,264 to 207,440, 2.5 %).
 
-The arcade tables (`mame2000`, `mame2003`, `fbneo`) have the columns `romset`, `name`, `year`, `publisher` and `kinds`: a set is found by the name of its zip file without `.zip`, not by a hash, as the same set is in many different zips. A Nintendo Entertainment System file comes in two forms in libretro's list, with its 16-byte header (`nes`) and without (`nes-headerless`); a file's header decides which table to look in.
+The arcade tables (`mame2000`, `mame2003`, `fbneo`) have the columns `romset`, `name`, `year`, `publisher` and `kinds`.
 
 ## The hacks tables
 
 `<key>-hacks.tsv` has one row per file that is not an official dump:
 
-- `md5`: the first 12 hex digits of the MD5 of the whole file, lower case. (A DS file from RetroAchievements is hashed by its own method: see `src`.)
+- `md5`: the first 12 hex digits of the MD5 of the whole file, lower case. The exception is a Nintendo DS row from RetroAchievements (`src` of `ra` in `nds-hacks`): RetroAchievements hashes a DS file by a method of its own, over the header, the code of the two processors and the icon block, and the 12 digits are those of that hash, not of the whole file.
 - `code`: the game code of the official game it is made from when its name leads to one; empty otherwise.
-- `kind`: `hack`, `translation`, `homebrew`, `prototype`, `unlicensed`, `demo`, `testkit`, or the folder of RetroAchievements' patches for a patched file.
-- `name`: at most 64 characters, without the author's tag; a translation ends in `[T-En]` or the like.
-- `src`: where the row came from: `lr` for libretro's lists, `ra` for RetroAchievements.
+- `kind`: what the file is. From libretro's lists: `hack`, `translation`, `homebrew`. From RetroAchievements: `hack`, `translation`, `homebrew`, `prototype`, `unlicensed`, `demo`, `testkit`, or, for a patched file of RetroAchievements' patch collection, the folder the patch is in: `cosmetic`, `fix`, `improvement`.
+- `name`: at most 64 characters; for libretro's rows without the author's tag, and a translation ends in `[T-En]` or the like; for RetroAchievements' rows the file's name without its extension.
+- `src`: where the row came from: `lr` for libretro's lists, `ra` for RetroAchievements. Where both list the same file, the libretro row is kept.
 
-Rows with `src` of `ra` are built only when the key of RetroAchievements is given (see below); the tables published here hold the `lr` rows.
+The rows from RetroAchievements are also kept, one line per row and with the game's number, date and count of hashes, in `ra-state/<key>.tsv`; this is the file the daily build reads to know which games it has already seen. It holds no RetroAchievements answer, only these rows.
 
 ## Checking for updates
 
-Read the files from `https://raw.githubusercontent.com/OWNER/REPOSITORY/main/tables/`, with this repository's owner and name. While `index.tsv` is the same as last time, nothing has changed; when a line differs, fetch that table's `.tsv.gz` and check it against its line. The signatures are made with the Ed25519 key whose public half is `table.pub`:
+The tables are rebuilt by a scheduled workflow ([`update.yml`](.github/workflows/update.yml)), which commits only when a table or a file of `ra-state/` has changed. While `index.tsv` matches the last comparison, nothing has changed. Only the unpacked text should be compared.
+
+The signatures are made with the Ed25519 key whose public half is `table.pub`:
 
 ```sh
 openssl pkeyutl -verify -pubin -inkey table.pub -rawin -in index.tsv -sigfile index.tsv.sig
 gunzip -c gba.tsv.gz | openssl dgst -sha256 -r | cut -d ' ' -f 1    # the line's sha256
 ```
+
+## Credits
+
+Every row is made from public lists kept by others:
+
+- **libretro-database** by libretro and its contributors, <https://github.com/libretro/libretro-database>, under CC BY-SA 4.0: the names, regions, serial numbers, CRC32, MD5 and sizes of the dumps, the genre, publisher, year and player lists, the hack and homebrew lists, the arcade set lists and the Nintendo DS list.
+- **No-Intro**, <https://no-intro.org>: the dump lists behind libretro's `no-intro` lists.
+- **MAME**, <https://www.mamedev.org>, under GPL-2.0-or-later, and **FinalBurn Neo**, <https://github.com/finalburnneo/FBNeo>, under a licence of its own (`src/license.txt`): the arcade sets behind libretro's arcade lists.
+- **GameTDB**, <https://www.gametdb.com>: the year, publisher, genre and number of players of Nintendo DS games, through libretro's DS list. New games and corrections are added there.
+- **RetroAchievements**, <https://retroachievements.org>: the hashes and names of hacks, translations and homebrew for the Game Boy Advance and the Nintendo DS (the rows with `src` of `ra`), through its web API.
+- **libretro-thumbnails**, <https://github.com/libretro-thumbnails/libretro-thumbnails>: only the names of its picture files, to say which pictures exist for a game.
 
 ## The systems
 
