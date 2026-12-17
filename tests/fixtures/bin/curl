@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# A stand-in for curl in the tests of fetch.sh. It answers calls that carry a key on its standard input (-K -) from the
+# files of $STUB_ROOT (gba.json for console 5, <console>.json for the others, <folder>/<game>.json for a game), counts them
+# in $STUB_TMP/calls and writes the arguments of every call, never the standard input, to $STUB_TMP/arguments. It refuses
+# any other call.
+set -u
+echo "$*" >> "$STUB_TMP/arguments"
+out=""; headers=""; config=false
+args=("$@")
+for ((i = 0; i < ${#args[@]}; i++)); do
+  case ${args[i]} in
+    -o) out=${args[i + 1]} ;;
+    -D) headers=${args[i + 1]} ;;
+    -K) config=true ;;
+  esac
+done
+if ! $config; then echo "unexpected call: $*" >&2; exit 22; fi
+url=$(sed -e 's/^url = "//' -e 's/"$//')
+case $url in
+  *"&y=$STUB_KEY") ;;
+  *) : > "$headers"; printf '%s' '{"message":"no key"}' > "$out"; printf 401; exit 0 ;;
+esac
+path=${url%%&y=*}
+echo "${path#*/API/}" >> "$STUB_TMP/calls"
+if [ "${STUB_429:-}" = once ] && [ ! -f "$STUB_TMP/paused" ]; then
+  : > "$STUB_TMP/paused"; printf 'Retry-After: 1\r\n' > "$headers"; printf 429; exit 0
+fi
+: > "$headers"
+case $path in
+  *API_GetGameList.php\?i=5\&h=1) cp "$STUB_ROOT/gba.json" "$out" ;;
+  *API_GetGameHashes.php\?i=*)
+    id=${path#*i=}
+    found=$(ls "$STUB_ROOT"/gba/"$id".json 2> /dev/null | head -n 1)
+    if [ -n "$found" ]; then cp "$found" "$out"; else printf '%s' '{"Results":[]}' > "$out"; fi ;;
+  *) printf '%s' '[]' > "$out" ;;
+esac
+printf 200

@@ -1,51 +1,16 @@
 [
- {
-  "Title": "Alpha Quest",
-  "ID": 101,
-  "ConsoleID": 5,
-  "Hashes": [
-   "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
-   "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
-  ]
- },
- {
-  "Title": "~Hack~ Alpha Quest Plus",
-  "ID": 102,
-  "ConsoleID": 5,
-  "Hashes": [
-   "ffffffffffffffffffffffffffffffff"
-  ]
- },
- {
-  "Title": "~Homebrew~ Zeta Toy",
-  "ID": 103,
-  "ConsoleID": 5,
-  "Hashes": [
-   "dddddddddddddddddddddddddddddddd"
-  ]
- },
- {
-  "Title": "Beta Racer",
-  "ID": 104,
-  "ConsoleID": 5,
-  "Hashes": [
-   "b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1"
-  ]
- },
- {
-  "Title": "~Hack~ Kappa Run [Subset - Bonus]",
-  "ID": 105,
-  "ConsoleID": 5,
-  "Hashes": [
-   "99999999999999999999999999999999"
-  ]
- },
- {
-  "Title": "~Prototype~ Delta Shooter",
-  "ID": 106,
-  "ConsoleID": 5,
-  "Hashes": [
-   "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1"
-  ]
- }
+ {"Title": "Alpha Quest", "ID": 101, "ConsoleID": 5, "DateModified": "2026-01-02 03:04:05",
+  "Hashes": ["a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1", "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"]},
+ {"Title": "~Hack~ Alpha Quest Plus", "ID": 102, "ConsoleID": 5, "DateModified": "2026-02-03 04:05:06",
+  "Hashes": ["ffffffffffffffffffffffffffffffff"]},
+ {"Title": "~Homebrew~ Zeta Toy", "ID": 103, "ConsoleID": 5, "DateModified": null,
+  "Hashes": ["dddddddddddddddddddddddddddddddd"]},
+ {"Title": "Beta Racer", "ID": 104, "ConsoleID": 5, "DateModified": "2026-03-04 05:06:07",
+  "Hashes": ["b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1"]},
+ {"Title": "~Hack~ Kappa Run [Subset - Bonus]", "ID": 105, "ConsoleID": 5, "DateModified": "2026-03-04 05:06:07",
+  "Hashes": ["99999999999999999999999999999999"]},
+ {"Title": "~Prototype~ Delta Shooter", "ID": 106, "ConsoleID": 5, "DateModified": "2026-04-05 06:07:08",
+  "Hashes": ["d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1"]},
+ {"Title": "Eta Mixed Pack", "ID": 107, "ConsoleID": 5, "DateModified": "2026-05-06 07:08:09",
+  "Hashes": ["71717171717171717171717171717171", "72727272727272727272727272727272", "73737373737373737373737373737373"]}
 ]

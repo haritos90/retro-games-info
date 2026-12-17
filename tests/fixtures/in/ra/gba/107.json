@@ -1,0 +1,8 @@
+{
+ "Results": [
+  {"Name": "Eta Mixed Pack - Plus (World) (Mkol).gba", "MD5": "71717171717171717171717171717171", "Labels": ["nointro", "rapatches"],
+   "PatchUrl": "https://github.com/RetroAchievements/RAPatches/raw/refs/heads/main/GBA/Hacks/Eta/1-Eta-Plus.zip"},
+  {"Name": "Eta Mixed Pack (World) (Old).gba", "MD5": "72727272727272727272727272727272", "Labels": ["deprecated", "nointro"], "PatchUrl": null},
+  {"Name": "Eta Mixed Pack (World) (Other).gba", "MD5": "73737373737373737373737373737373", "Labels": [], "PatchUrl": null}
+ ]
+}

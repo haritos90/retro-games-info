@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # Writes the tables, their hashes and index.tsv from libretro's public lists: build.sh [FOLDER]
 # FOLDER holds the lists as fetch.sh leaves them; without it the lists are fetched into a temporary folder.
+# What RetroAchievements gave is kept as rows only, in RA_STATE/<key>.tsv, and the hacks tables are made from libretro's
+# lists and those rows; a run with no list from RetroAchievements leaves them as they are.
 # For each system of systems.tsv: <key>.tsv, <key>.tsv.gz (what a console fetches) and <key>.sha256 (the SHA-256 of the
 # table); for systems with hacks, <key>-hacks.* the same way; and index.tsv, one line per table. A table whose hash did not
 # change is left as it is, so nothing changes in the repository when nothing changed upstream.
@@ -9,11 +11,11 @@
 #   COLUMNS="code crc ..."  the columns of the games tables, default below
 #   MD5_DIGITS=12           how many digits the md5 column of a table keeps, when a table has one
 #   HACK_DIGITS=12          how many digits of the file's MD5 a hacks table keeps
-#   GAMETDB=off|on          on: DS year, publisher, genre and players from libretro's file made from GameTDB
+#   GAMETDB=on|off          on (the default): DS year, publisher, genre and players from libretro's file made from GameTDB
 #   ALLOW_SHRINK=true       accept a table that lost more than a tenth of its rows
 #   DROP_RA=true            accept a hacks table that loses its RetroAchievements rows
 #   RA_API_KEY              the RetroAchievements web key; without it no call is made (fetch.sh reads it)
-#   RA_CACHE=DIR            where RetroAchievements' answers are kept between runs; lists already there are used with no key
+#   RA_STATE=DIR            where the rows built from RetroAchievements are kept between runs, default ra-state next to the tables
 #   OUT=DIR                 where the tables go, default the tables folder
 set -euo pipefail
 export LC_ALL=C
@@ -23,21 +25,18 @@ out=${OUT:-$here/tables}
 cols=${COLUMNS:-code crc size name region rev tags year publisher genres players kinds}
 digits=${MD5_DIGITS:-12}
 hack_digits=${HACK_DIGITS:-12}
-gametdb=${GAMETDB:-off}
+gametdb=${GAMETDB:-on}
+state=${RA_STATE:-$(dirname "$out")/ra-state}
+[ "$hack_digits" -le 12 ] || { echo "error: HACK_DIGITS cannot be more than 12" >&2; exit 1; }
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
-mkdir -p "$out" "$work/stage"
+mkdir -p "$out" "$work/stage" "$work/stage-state"
 
 in=${1:-}
 if [ -z "$in" ]; then
   in=$work/in
   mkdir -p "$in"
-  # RetroAchievements' answers are kept between runs in this folder, so a run asks only for what it has not got.
-  if [ -n "${RA_CACHE:-}" ]; then mkdir -p "$RA_CACHE"; ln -s "$RA_CACHE" "$in/ra"; fi
-  GAMETDB=$gametdb "$here/fetch.sh" "$in" > /dev/null
-fi
-if ! compgen -G "$in/ra/*.json" > /dev/null; then
-  echo "note: no RetroAchievements list; the hacks tables hold libretro's rows only (RA_API_KEY is empty or unused here)"
+  GAMETDB=$gametdb RA_STATE=$state "$here/fetch.sh" "$in" > /dev/null
 fi
 list=$here/systems.tsv
 # The columns of a system come from where its main list is from: arcade sets are keyed by the name of the set, the rest
@@ -53,7 +52,9 @@ key_column() {
   echo "$1" | tr ' ' '\n' | grep -n -x -e crc -e md5 -e romset | head -n 1 | cut -d: -f1
 }
 systems=${SYSTEMS:-$(tail -n +2 "$list" | cut -f 1)}
-echo '{}' > "$work/none.json"
+echo '{"games": null, "hashes": {}}' > "$work/none.json"
+printf 'game\tmodified\thashes\tmd5\tcode\tkind\tname\n' > "$work/no-state.tsv"
+unlisted=""
 echo '{"truncated":false,"tree":[]}' > "$work/empty-tree.json"
 
 # Stages the table $1 (key) from the lines in $2: its rows come sorted on stdin; $3 is the header line.
@@ -98,19 +99,30 @@ for key in $systems; do
     --slurpfile tree "$tree" -f "$here/table.jq" |
     stage "$key" "$(echo "$syscols" | tr ' ' '\t')" "$key" "$keycol"
 
-  # The hacks table: libretro's lists and RetroAchievements', for systems that have either.
-  if [ "$from" = - ] && { [[ ",$lists," == *,hacks,* ]] || [[ ",$lists," == *,homebrew,* ]] || [ -f "$in/ra/$key.json" ]; }; then
+  # The hacks table: libretro's lists and the rows built from RetroAchievements, for systems that have either.
+  if [ "$from" = - ] && { [[ ",$lists," == *,hacks,* ]] || [[ ",$lists," == *,homebrew,* ]] || [ "$ra" != - ]; }; then
     rafile=$work/none.json
-    if [ -f "$in/ra/$key.json" ]; then
+    if [ "$ra" != - ] && [ -f "$in/ra/$key.json" ]; then
       rafile=$work/ra-$key.json
       singles='{}'
       if compgen -G "$in/ra/$key/*.json" > /dev/null; then
         singles=$(jq -n 'reduce inputs as $r ({}; .[(input_filename | capture("(?<id>[0-9]+)\\.json$").id)] = $r)' "$in/ra/$key"/*.json)
       fi
       jq -n --slurpfile games "$in/ra/$key.json" --argjson hashes "$singles" '{games: $games[0], hashes: $hashes}' > "$rafile"
+    elif [ "$ra" != - ]; then
+      unlisted="$unlisted $key"
     fi
-    jq -n -r --argjson digits "$hack_digits" --rawfile dats "$work/$key.lines" --slurpfile ra "$rafile" -f "$here/hacks.jq" |
+    kept=$state/$key.tsv
+    [ -f "$kept" ] || kept=$work/no-state.tsv
+    jq -n -r --argjson digits "$hack_digits" --rawfile dats "$work/$key.lines" --slurpfile ra "$rafile" --rawfile state "$kept" \
+      -f "$here/hacks.jq" > "$work/$key.hacks"
+    awk -F '\t' '$1 == "R"' "$work/$key.hacks" | cut -f 2- |
       stage "$key-hacks" "$(printf 'md5\tcode\tkind\tname\tsrc')" "$key hacks" 1
+    # What RetroAchievements gave is kept as rows: the state file of the system, written with the tables.
+    if [ "$ra" != - ]; then
+      { printf 'game\tmodified\thashes\tmd5\tcode\tkind\tname\n'; awk -F '\t' '$1 == "S"' "$work/$key.hacks" | cut -f 2-; } \
+        > "$work/stage-state/$key.tsv"
+    fi
     # Rows from RetroAchievements do not vanish because this run had no key.
     if [ -f "$out/$key-hacks.tsv" ] && [ "${DROP_RA:-}" != true ] \
       && [ -n "$(awk -F '\t' '$5 == "ra"' "$out/$key-hacks.tsv" | head -n 1)" ] \
@@ -130,6 +142,16 @@ for table in "$work"/stage/*.tsv; do
   gzip -9n -c "$table" > "$out/$key.tsv.gz"
   echo "$sum" > "$out/$key.sha256"
 done
+
+# The state files of RetroAchievements' rows, where they changed.
+for kept in "$work"/stage-state/*.tsv; do
+  [ -f "$kept" ] || continue
+  mkdir -p "$state"
+  if ! cmp -s "$kept" "$state/$(basename "$kept")" 2> /dev/null; then cp "$kept" "$state/$(basename "$kept")"; fi
+done
+if [ -n "$unlisted" ]; then
+  echo "RetroAchievements: no list in this run for$unlisted, so its rows stay as the last run left them"
+fi
 
 # The index: each table with its rows, hash and sizes, for every table in place.
 index=$work/index.tsv
