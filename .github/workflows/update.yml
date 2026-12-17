@@ -1,0 +1,69 @@
+name: Update the tables
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+    inputs:
+      allow_shrink:
+        description: Accept a table that lost more than a tenth of its rows
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-tables
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore RetroAchievements' answers
+        uses: actions/cache@v4
+        with:
+          path: ra-cache
+          key: ra-${{ github.run_id }}
+          restore-keys: ra-
+      # No step here uses a personal token or the GitHub API: the lists come from raw.githubusercontent.com and the
+      # picture lists from anonymous git clones. The workflow's own token is only the one checkout keeps for `git push`.
+      # Without the RA_API_KEY secret the RetroAchievements calls are skipped with a line saying so. When a fetch fails
+      # the step fails before any table is written, so the last good tables stay.
+      - name: Build the tables from the public lists
+        env:
+          ALLOW_SHRINK: ${{ inputs.allow_shrink }}
+          RA_API_KEY: ${{ secrets.RA_API_KEY }}
+          RA_CACHE: ${{ github.workspace }}/ra-cache
+          GAMETDB: ${{ vars.GAMETDB || 'off' }}
+        run: ./build.sh
+      - name: Sign and commit when a table changed
+        env:
+          SIGNING_KEY: ${{ secrets.TABLE_SIGNING_KEY }}
+        run: |
+          if [ -z "$(git status --porcelain -- tables)" ]; then
+            echo "The tables are unchanged."
+            exit 0
+          fi
+          if [ -z "$SIGNING_KEY" ]; then
+            echo "::error::The TABLE_SIGNING_KEY secret is missing, and the tables are published only with their signatures."
+            exit 1
+          fi
+          key="$RUNNER_TEMP/signing.pem"
+          trap 'rm -f "$key"' EXIT
+          (umask 077 && printf '%s\n' "$SIGNING_KEY" > "$key")
+          sign() {
+            openssl pkeyutl -sign -inkey "$key" -rawin -in "$1" -out "$1.sig"
+            openssl pkeyutl -verify -inkey "$key" -rawin -in "$1" -sigfile "$1.sig"
+          }
+          for hash in tables/*.sha256; do
+            if [ ! -f "$hash.sig" ] || ! git diff --quiet -- "$hash"; then sign "$hash"; fi
+          done
+          if [ ! -f tables/index.tsv.sig ] || ! git diff --quiet -- tables/index.tsv; then sign tables/index.tsv; fi
+          git add tables
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m 'chore(data): update the tables from upstream lists'
+          git push
