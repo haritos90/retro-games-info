@@ -1,0 +1,675 @@
+code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
+	007aa4fd	131000	Kiki Kaikai - Dotou Hen (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Taito	action	2	bts
+	0082d965	131000	Tenshitachi no Houkago (Japan) (Disk 1)	Japan		Disk 1	1989	Hacker International		1	
+	00cad0ac	131072	Hao-kun no Fushigi na Tabi (Japan)	Japan							bts
+	00f6fac1	131072	Madou Senki - Deep Dungeon (Japan) (Rev 1)	Japan	Rev 1						bts
+	0160bb59	131000	Mahjong Kazoku (Japan)	Japan							bts
+	019d237f	131072	Doremikko (Japan)	Japan							bts
+	01e451b9	131000	Family Composer (Japan) (Disk Writer)	Japan		Disk Writer	1987	Tokyo Shoseki	music	1	bts
+	02334cf4	65536	Backgammon (Japan)	Japan							bts
+	023ba98f	131072	Gyruss (Japan)	Japan							bts
+	036a80dd	65500	Ice Climber (Japan) (En) (Disk Writer)	Japan		Disk Writer	1988	Nintendo	platformer	2	
+	03b59dde	131072	German Tanteidan MarinGumi - Maruhi Jigomar Sousa File (Japan)	Japan							bts
+	03d8cdb1	131000	Kinnikuman - Kinnikusei Oui Soudatsusen (Japan)	Japan			1987	Bandai Namco	sports	1	bts
+	042c902b	131000	Super Lode Runner II (Japan) (Disk Writer)	Japan		Disk Writer	1987	Irem	puzzle	2	bts
+	0490fc73	65536	Baseball (Japan)	Japan							bts
+	04bbd0fc	65500	Golf (Japan) (Rev 2) (Possible Proto)	Japan	Rev 2	Possible Proto					bts
+	0522c0c6	131072	Kattobi! Douji (Japan)	Japan							bts
+	05376233	131000	Tantei Jinguuji Saburou - Kiken na Futari - Zenpen (Japan)	Japan			1988	Data East	adventure	1	bts
+	05680f57	131072	Madou Senki - Deep Dungeon (Japan)	Japan							bts
+	058e49d6	131072	Tantei Jinguuji Saburou - Shinjuku Chuuou Kouen Satsujin Jiken (Japan)	Japan							bts
+	05afbd03	131000	Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan)	Japan			1986	Konami	shooter	3	bts
+	05e0a4be	131072	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan)	Japan							bts
+	060260d2	131072	Yuushi no Monshou - Deep Dungeon (Japan)	Japan							bts
+	0644cebe	131072	Yuushi no Monshou - Deep Dungeon (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer					bts
+	06d110be	131072	Wakusei Aton Gaiden (Japan) (National Tax Agency Demo)	Japan		National Tax Agency Demo					bts
+	07fe31f3	65536	Famimaga Disk Vol. 4 - Clocks (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	08028e43	131000	Final Command - Akai Yousai (Japan)	Japan			1988	Konami	shooter	2	bts
+	08344d4b	131000	Pulsar no Hikari - Space Wars Simulation (Japan)	Japan			1987	Soft Pro International	strategy	1	bts
+	0858aa6b	131000	Sunsoft Dev Disk Lot - 'K057G06' (Japan)	Japan							
+	08de3fed	131072	Yume Koujou - Doki Doki Panic (Japan) (DV 2)	Japan		DV 2					bts
+	08e60207	131072	Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Wii and Wii U Virtual Console)	Japan	Rev 1	Wii and Wii U Virtual Console					bts
+	09292f11	131000	Nazo no Kabe - Block Kuzushi (Japan)	Japan			1986	Konami		1	bts
+	09f95cb9	131000	Silviana - Ai Ippai no Little Angel (Japan)	Japan							bts
+	0b6ee8ca	131072	Kamen Rider Black - Taiketsu Shadow Moon (Japan)	Japan							bts
+	0bcb926f	131000	Section-Z (Japan)	Japan			1987	Capcom	shooter	1	bts
+	0c2f6600	131072	Nazo no Kabe - Block Kuzushi (Japan)	Japan							bts
+	0c3ebc28	131000	Link no Bouken - The Legend of Zelda 2 (Japan)	Japan							bts
+	0c54a19e	131000	Ishidou (Japan) (Disk Writer)	Japan		Disk Writer	1990	Hiro	puzzle	1	bts
+	0c5b12d6	131000	Namida no Soukoban Special (Japan)	Japan			1986	ASCII Corporation	puzzle	1	bts
+	0c697954	131000	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Wii Virtual Console)	Japan		Wii Virtual Console					bts
+	0dd82733	65500	Disk Hacker II - Copy Plus 3 (Japan)	Japan							
+	0e31b057	65536	Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi - Shinban Tsumeshougi - Tsugi no Itte (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	0fb00a60	131000	Zelda no Densetsu - The Hyrule Fantasy (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	10c78bb0	131072	Ultraman 2 - Shutsugeki Katokutai (Japan)	Japan							bts
+	111b46f4	131072	I Am a Teacher - Teami no Kiso (Japan)	Japan							bts
+	11511865	131072	Fuuun Shourin Ken (Japan)	Japan							bts
+	12892375	131000	Nankin no Adventure (Japan) (Disk Writer)	Japan		Disk Writer	1988	Sunsoft	adventure	1	bts
+	135831c4	65500	Famimaga Disk Vol. 4 - Clocks (Japan) (Disk Writer)	Japan		Disk Writer	1991	Tokuma Shoten	puzzle	1	bts
+	13b688b4	131000	Emi-chan no Moero Yakyuuken! (Japan)	Japan			1987	New System House Oh!		1	
+	15bda2bb	131072	Hikaru Genji - Roller Panic (Japan)	Japan							bts
+	15ed6d18	65536	Dig Dug (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	16c8cdd5	131000	Big Challenge! Juudou Senshuken (Japan)	Japan			1988	Jaleco	fighting	2	bts
+	171e5c04	131072	Famicom Tantei Club - Kieta Koukeisha - Kouhen (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	17d12900	131072	Halley Wars (Japan)	Japan							bts
+	187ec24c	131000	Kobayashi Hitomi Shocking Tennis (Japan)	Japan			1990	Hacker International	sports	2	
+	189f7a6b	131000	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	189fa707	65500	Ice Hockey (Japan)	Japan			1988	Nintendo	sports	2	bts
+	18e50ad4	65500	Pinball (Japan) (Disk Writer)	Japan		Disk Writer	1989	Nintendo	arcade	2	bts
+	1967673e	131000	Apple Town Monogatari - Little Computer People (Japan)	Japan			1987	Disk Original Group (DOG)	simulation	1	bts
+	19856665	131072	Egger Land - Souzou e no Tabidachi (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	1999addb	131000	Aspic - Majaou no Noroi (Japan)	Japan			1988	Bothtec	rpg	1	bts
+	19ae50dd	131000	Mahjong Goraku - Bishoujo Meijinsen (Japan)	Japan			1987	Hacker International		1	
+	19deace2	131000	Nazoler Land - Dainigou (Japan)	Japan			1987	Sunsoft	arcade	2	bts
+	1a414b20	65536	Bomberman (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	1ad64b0f	131000	Metroid (Japan) (Rev 2)	Japan	Rev 2		1986	Nintendo	adventure	1	bts
+	1ad84ef3	131072	Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan) (Rev 1)	Japan	Rev 1						bts
+	1bf5f454	131000	Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 1, 3)	Japan		DV 1, 3	1988	Nintendo	adventure	1	bts
+	1c185588	131000	Pachinko Grand Prix (Japan)	Japan			1988	Data East	board	1	bts
+	1cee986e	131000	Magma Project - Hacker (Japan)	Japan			1989	Tokuma Shoten	rpg	1	bts
+	1cfc87ec	131000	Bubble Bobble (Japan) (Wii and Wii U Virtual Console)	Japan		Wii and Wii U Virtual Console					bts
+	1d47c48f	131000	Tenshitachi no Houkago (Japan) (Disk 2)	Japan		Disk 2	1989	Hacker International		1	
+	1ddb8ef7	65500	Donkey Kong (Japan) (Disk Writer)	Japan		Disk Writer	1988	Nintendo	platformer	2	bts
+	1df004f6	131000	Nazo no Murasamejou (World) (Ja) (3DS Virtual Console)	World		3DS Virtual Console					bts
+	1f00a42a	131072	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Rev 1)	Japan	Rev 1						bts
+	1f0e3cbc	131000	Fruits Mahjong 3 - Disk 1 - Yonin no Tenshi Tachi (Japan)	Japan				Hacker International	board	1	
+	1f22ccb1	131000	Zelda no Densetsu - The Hyrule Fantasy (Japan)	Japan			1986	Nintendo	adventure	1	bts
+	1f88fd16	131072	Nazoler Land Special!! - Quiz Ou wo Sagase (Japan)	Japan							bts
+	1ffc2364	65536	Clu Clu Land (Japan) (En) (GameCube, Virtual Console)	Japan		GameCube, Virtual Console					bts
+	20bd1155	131072	Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1)	Japan	Rev 1						bts
+	20cc5678	65500	Quick Hunter - Parameter Disk Vol.1 (Japan)	Japan							
+	211cc78c	131000	Monty on the Run - Monty no Doki Doki Dai Dassou (Japan)	Japan			1987	Jaleco	platformer	1	bts
+	21690b6e	131072	Exciting Soccer - Konami Cup (Japan)	Japan							bts
+	21d1e522	131072	Karate Champ (Japan)	Japan							bts
+	2299e8b8	131072	Topple Zip (Japan)	Japan							bts
+	238d88e4	131000	Sunsoft Dev Disk Lot - 'E180L05' no. 2 and no. 3 (Japan)	Japan							
+	23a02531	131072	Esper Dream (Japan) (Rev 1) (3DS Virtual Console)	Japan	Rev 1	3DS Virtual Console					bts
+	23bd2653	65500	Baseball (Japan)	Japan			1986	Nintendo	sports	2	bts
+	24e3393f	131072	Metroid (Japan) (Rev 3) (Wii and Wii U Virtual Console)	Japan	Rev 3	Wii and Wii U Virtual Console					bts
+	25f0a30f	131000	Lipstick #1 - Lolita Hen (Japan)	Japan			1988	Hacker International		1	
+	26229052	65536	Clu Clu Land (Japan) (En) (Disk Writer)	Japan		Disk Writer					bts
+	26c78381	131000	Wardner no Mori (Japan)	Japan			1988	Taito	platformer	1	bts
+	26e56b6b	131000	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	2724ba9a	65500	Balloon Fight (Japan) (En) (Proto)	Japan		Proto					t
+	276c66c4	131072	Kiki Kaikai - Dotou Hen (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer					bts
+	27c4e12b	131072	Knight Lore - Majou no Ookami Otoko (Japan)	Japan							bts
+	2815d134	131000	Sunsoft Dev Disk Lot - 'D167B23' no. 2 (Japan)	Japan							
+	283d67ab	65500	Dig Dug II (Japan) (Disk Writer)	Japan		Disk Writer	1990	Namco	action	2	bts
+	286fbaeb	131000	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Rev 1) (Wii Virtual Console)	Japan	Rev 1	Wii Virtual Console					bts
+	29de8c55	131000	Famicom Mukashibanashi - Shin Onigashima - Kouhen (Japan)	Japan			1987	Nintendo	adventure	1	bts
+	2aef8cc2	65500	Kosodate Gokko (Japan)	Japan							
+	2b4e07bd	131072	Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi (Japan)	Japan							bts
+	2b779ee3	131000	Aliens - Alien 2 (Japan) (Proto)	Japan		Proto	1987	Square	shooter	1	
+	2bcb17ea	131072	Pro Golfer Saru - Kage no Tournament (Japan)	Japan							bts
+	2c1c6962	131072	Kinnikuman - Kinnikusei Oui Soudatsusen (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer					bts
+	2c4cb5c8	131072	Monitor Puzzle Kineko, The - Kinetic Connection II (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	2ca83dfb	131000	Electrician (Japan)	Japan			1986	Kemco	platformer	1	bts
+	2cf62aa9	131000	Gall Force - Eternal Story (Japan)	Japan			1986	HAL Laboratory	shooter	1	bts
+	2d90879b	65500	Zanac (AI) (Japan)	Japan		AI	1986	Pony Canyon	shooter	1	
+	2df36e9b	131072	Apple Town Monogatari - Little Computer People (Japan)	Japan							bts
+	2dffcf5e	131000	Sunsoft Dev Disk Lot - 'J226I22' no. 3 (Japan)	Japan							
+	2e1d63d6	131072	Zelda no Densetsu - The Hyrule Fantasy (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	2e1e75ae	131000	Igo - Kyuu Roban Taikyoku (Japan)	Japan			1987	Bullet Proof Software	board	2	bts
+	2e25f31b	131072	Kinnikuman - Kinnikusei Oui Soudatsusen (Japan)	Japan							bts
+	2e39d1d2	131072	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 2, 3) (Disk Writer)	Japan		DV 2, 3|Disk Writer					bts
+	2ef31f4d	131072	Tantei Jinguuji Saburou - Kiken na Futari - Zenpen (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	2f0d5d42	131000	Sunsoft Dev Disk Lot - 'G188D21N' no. 1 (Japan)	Japan							
+	2f41468b	65536	Tennis (Japan)	Japan							bts
+	2f4311fa	131072	Magma Project - Hacker (Japan)	Japan							bts
+	2f664113	131072	Igo - Kyuu Roban Taikyoku (Japan)	Japan							bts
+	3024cad5	131000	Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1)	Japan	Rev 1						bts
+	30472b1e	131000	Lipstick #5 - Stewardess Hen (Japan)	Japan			1988	Hacker International		1	
+	3056129d	65500	Quick Hunter (Japan)	Japan							
+	30a753be	131000	Kalin no Tsurugi (Japan)	Japan			1987	Disk Original Group (DOG)	rpg	1	bts
+	30b4fa8b	131000	Relics - Ankoku Yousai (Japan) (Project EGG)	Japan		Project EGG					
+	314a7352	65536	Pac-Man (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	3198a420	131072	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Kouhen (Japan) (DV 4) (3DS Virtual Console)	Japan		DV 4|3DS Virtual Console					bts
+	31c155d8	65500	Famimaga Disk Vol. 1 - Hong Kong (Japan)	Japan			1990	Tokuma Shoten	board	1	bts
+	325f38e3	65536	Soccer (Japan) (En)	Japan							
+	328d2518	131072	Reflect World (Japan)	Japan							bts
+	32e837e8	65536	Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.)	Japan		Game & Watch - Super Mario Bros.					bts
+	335efcc9	131000	Youkai Yashiki (Japan)	Japan			1987	Irem	platformer	1	bts
+	3367b923	131072	Esper Dream (Japan)	Japan							bts
+	33b5b551	131000	Fire Rock (Japan)	Japan			1988	Use Corporation	action	1	bts
+	3438794b	131000	Koneko Monogatari - The Adventures of Chatran (Japan) (Sample)	Japan		Sample	1986	Pony Canyon	platformer	1	
+	34688660	131000	Egger Land (Japan)	Japan			1987	HAL Laboratory	puzzle	1	bts
+	349b244b	65516	Zanac (AI) (Japan) (Project EGG)	Japan		AI|Project EGG					
+	34c3a29a	131072	Battle Battle League (Japan) (Proto) (Disk 2)	Japan		Proto|Disk 2					
+	34cde818	131072	Nazo no Murasamejou (Japan)	Japan							bts
+	35039547	65500	Disk Hacker - Version 1.2 (Japan)	Japan							
+	35838a29	131000	Kiki Kaikai - Dotou Hen (Japan)	Japan			1987	Taito	action	2	bts
+	35eb99de	131072	Metroid (Japan) (Rev 3)	Japan	Rev 3						bts
+	36b8b7c1	131072	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Rev 1) (3DS Virtual Console)	Japan	Rev 1	3DS Virtual Console					bts
+	378cb78c	65536	Super Mario Bros. 2 (World) (GameCube, Wii and Wii U Virtual Console)	World		GameCube, Wii and Wii U Virtual Console					bts
+	37ce763b	131000	Tama & Friends - Sanchoume Daibouken (Japan)	Japan			1989	Bandai Namco	platformer	1	bts
+	37de7bd4	131000	Famicom Tantei Club - Kieta Koukeisha - Kouhen (Japan)	Japan			1988	Nintendo	adventure	1	bts
+	38a67d37	131000	Professional Mahjong Gokuu (Japan)	Japan			1986	ASCII Corporation	board	1	bts
+	38d2e00f	131072	Santa Claus no Takarabako (Japan)	Japan							bts
+	39709bf6	65500	Othello (Japan) (DV 2)	Japan		DV 2					bts
+	39e05966	131000	Kinnikuman - Kinnikusei Oui Soudatsusen (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Bandai Namco	sports	1	bts
+	39f4fa48	65536	Super Mario Bros. (Japan) (En)	Japan							
+	3a0bb17b	131000	Dracula II - Noroi no Fuuin (Japan)	Japan			1987	Konami	adventure	1	bts
+	3b864e05	131072	Cleopatra no Mahou (Japan)	Japan							bts
+	3c5f6468	131000	Fuuun Shourin Ken - Ankoku no Maou (Japan) (Famicom 3D System)	Japan		Famicom 3D System	1988	Jaleco	fighting	1	bts
+	3c636ce0	131000	Lipstick #4 - Hakui no Tenshi Hen (Japan)	Japan			1988	Hacker International		1	
+	3d3352ab	65536	Othello (Japan) (DV 3, 5) (Disk Writer)	Japan		DV 3, 5|Disk Writer					bts
+	3e03ded0	131072	Bio Miracle Bokutte Upa (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	3e04014b	131072	Pachinko Grand Prix (Japan)	Japan							bts
+	3f9e421c	131000	Zelda no Densetsu - The Hyrule Fantasy (Japan) (GameCube)	Japan		GameCube					bts
+	3fb1bb37	131072	Kiki Kaikai - Dotou Hen (Japan)	Japan							bts
+	3fbdbe79	131000	Ai Senshi Nicol (Japan)	Japan			1987	Konami	shooter	1	bts
+	3fea310e	131000	Sunsoft Dev Disk Lot - 'G188D21N' no. 3 (Japan)	Japan							
+	3ff87852	131072	Puzzle Boys (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	406edd8d	65500	Clu Clu Land (Japan) (En) (GameCube, Virtual Console)	Japan		GameCube, Virtual Console					bts
+	4096f677	131000	Yume Koujou - Doki Doki Panic (Japan) (DV 2)	Japan		DV 2	1987	Fuji Television Network	platformer	1	bts
+	413e49da	131000	Sexy Invaders (Japan)	Japan			1990	Hacker International		1	
+	416315ec	131000	Lipstick #3 - OL Hen (Japan)	Japan			1988	Hacker International		1	
+	4207954b	131072	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 1)	Japan		DV 1					bts
+	4233bdf3	131000	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 3) (3DS Virtual Console)	Japan		DV 3|3DS Virtual Console					bts
+	42b63ca5	65500	Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.)	Japan		Game & Watch - Super Mario Bros.					bts
+	42c0c9a9	65536	Wrecking Crew (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	42fc78ae	131000	Gokuraku Yuugi - Game Tengoku (Japan)	Japan			1987	SOFEL Co., Ltd.	board	1	bts
+	43c73dfc	65536	Famimaga Disk Vol. 3 - All 1 (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	43e7fe95	65500	All Night Nippon Super Mario Bros. (Japan) (En) (Promo)	Japan		Promo	1986	Fuji Television Network	platformer	2	
+	43f70704	131000	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Rev 1)	Japan	Rev 1						bts
+	4436996a	65536	Knight Move (Japan)	Japan							bts
+	45d45f7f	65500	Dig Dug (Japan) (Disk Writer)	Japan		Disk Writer	1990	Namco	action	2	bts
+	45d4a8a7	131000	Sunsoft Dev Disk Lot - 'J226I22' no. 1 (Japan)	Japan							
+	4668711f	131072	Egger Land (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	4678045d	131072	Dracula II - Noroi no Fuuin (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	4686aa5b	131072	Dirty Pair - Project Eden (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer					bts
+	46b16b01	131000	Dot E Creator Contest (Japan)	Japan							ts
+	47531c2d	131000	Battle Battle League (Japan) (Proto) (Disk 2)	Japan		Proto|Disk 2					
+	478f36d6	131000	Bishoujo Hanafuda Club Vol.2 - Koikoi Bakappana Hen (Japan)	Japan			1989	Super Pig	board	1	
+	47b3babd	131000	Neunzehn - 19 (Japan)	Japan			1988	Soft Pro International	strategy	1	bts
+	48096702	65536	Smash Ping Pong (Japan)	Japan							bts
+	48b14617	131072	I Am a Teacher - Super Mario no Sweater (Japan)	Japan							bts
+	494cc75e	131000	Bio Miracle Bokutte Upa (Japan) (Wii and Wii U Virtual Console)	Japan		Wii and Wii U Virtual Console					bts
+	49b8d704	131072	Famicom Mukashibanashi - Yuuyuuki - Zenpen (Japan)	Japan							bts
+	4a42467d	131000	Fruits Mahjong 4 - Disk 2 - Daitan H na Hirusagari (Japan)	Japan				Hacker International	board	1	
+	4a5480e1	65500	TwinBee (Japan) (En) (Disk Writer)	Japan		Disk Writer	1988	Konami	shooter	2	
+	4a650886	131000	Sunsoft Dev Disk Lot - 'D167B23' no. 4 (Japan)	Japan							
+	4bf6e7bc	131000	Winter Games (Japan)	Japan			1987	Pony Canyon	sports	2	bts
+	4c5e542b	131000	Yuushi no Monshou - Deep Dungeon (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Disk Original Group (DOG)	rpg	1	bts
+	4d092907	131000	Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 3) (3DS Virtual Console)	Japan		DV 3|3DS Virtual Console					bts
+	4d44fc43	131000	Yume Koujou - Doki Doki Panic (Japan) (DV 1)	Japan		DV 1	1987	Fuji Television Network	platformer	1	bts
+	4d62de66	65500	Backgammon (Japan)	Japan							bts
+	4dc9445a	65536	Xevious (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	4de34546	131000	Halley Wars (Japan)	Japan			1989	Taito	shooter	1	bts
+	4e10423e	65500	Shanghai II (Japan) (Proto) (Scorpion Layout)	Japan		Proto|Scorpion Layout		Hack	board		ts
+	4e696a3e	131072	Vs. Excitebike (Japan) (En)	Japan							bts
+	4e92b68e	131000	Big Challenge! Dogfight Spirit (Japan)	Japan			1988	Jaleco	shooter	1	bts
+	4eaaea69	65500	Shanghai II (Japan) (Proto) (Dragon Layout)	Japan		Proto|Dragon Layout		Hack	board		ts
+	4ed64794	131072	Nazo no Murasamejou (Japan) (GameCube)	Japan		GameCube					bts
+	4ff0793d	131000	Sunsoft Dev Disk Lot - 'G188D21N' no. 2 (Japan)	Japan							
+	50b8e0a1	65500	Xevious (Japan) (Disk Writer)	Japan		Disk Writer	1990	Namco	shooter	2	bts
+	51205a67	131072	Famicom Mukashibanashi - Shin Onigashima - Kouhen (Japan)	Japan							bts
+	5284636f	131072	Famicom Mukashibanashi - Yuuyuuki - Kouhen (Japan)	Japan							bts
+	538936d3	131072	Bio Miracle Bokutte Upa (Japan)	Japan							bts
+	53a7a482	131000	Koneko Monogatari - The Adventures of Chatran (Japan)	Japan			1986	Pony Canyon	platformer	1	bts
+	53c62ee4	131072	Gokuraku Yuugi - Game Tengoku (Japan)	Japan							bts
+	542f5cb8	131072	Monitor Puzzle Kineko, The - Kinetic Connection (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	5442c889	131000	Falsion (Japan)	Japan			1987	Konami	shooter	1	bts
+	546e6954	131072	Youkai Yashiki (Japan)	Japan							bts
+	547de15e	131000	Sunsoft Dev Disk Lot - 'D167B23' no. 6 (Japan)	Japan							
+	5590a570	65536	Goonies (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	566c6ddf	131000	Kamen Rider Black - Taiketsu Shadow Moon (Japan)	Japan			1988	Bandai Namco	action	1	bts
+	569b82a4	131072	Egger Land (Japan)	Japan							bts
+	56b660f1	65536	Donkey Kong Jr. (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	56f522d8	131000	Madou Senki - Deep Dungeon (Japan)	Japan			1986	Disk Original Group (DOG)	rpg	1	bts
+	57327acf	131072	Pulsar no Hikari - Space Wars Simulation (Japan)	Japan							bts
+	5742bd49	131000	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 3) (Wii and Wii U Virtual Console)	Japan		DV 3|Wii and Wii U Virtual Console					bts
+	57cb559e	131000	FMC Disk Card Checker Ver 1.3 (Japan) (Rev 2) (Developer Card)	Japan	Rev 2	Developer Card					ts
+	5855ae09	131000	Tantei Jinguuji Saburou - Shinjuku Chuuou Kouen Satsujin Jiken (Japan)	Japan			1987	Data East	adventure	1	bts
+	58cf45f3	131000	Hikaru Genji - Roller Panic (Japan)	Japan			1989	Pony Canyon	adventure	1	bts
+	58d3a655	131000	Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (Disk Writer)	Japan		Disk Writer	1991	Tokuma Shoten	puzzle	2	bts
+	596bb072	65536	Volleyball (Japan)	Japan							bts
+	5abf0819	131072	Nazoler Land - Daisangou (Japan)	Japan							bts
+	5b3fb56d	131072	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	5b6985c1	131072	Green Beret (Japan)	Japan							bts
+	5ba05c82	65500	Goonies (Japan) (Disk Writer)	Japan		Disk Writer	1988	Konami	adventure	1	bts
+	5bd86b7b	131000	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 2, 3) (Disk Writer)	Japan		DV 2, 3|Disk Writer	1987	Nintendo	adventure	1	bts
+	5c419ee8	65500	Super Mario Bros. 2 (Japan) (En) (DV 2)	Japan		DV 2	1986	Nintendo	platformer	1	bts
+	5c7a14a7	131072	Professional Mahjong Gokuu (Japan)	Japan							bts
+	5cac8ba1	131000	Seiken Psychocalibur - Majuu no Mori Densetsu (Japan)	Japan			1987	Wave Jack	adventure	1	bts
+	5d08dd11	65500	Super Mario Bros. 2 (World) (GameCube, Wii and Wii U Virtual Console)	World		GameCube, Wii and Wii U Virtual Console					bts
+	5de87797	131000	Relics - Ankoku Yousai (Japan)	Japan			1987	Bothtec	adventure	1	bts
+	5e4f013d	131000	Metroid (Japan) (Rev 3)	Japan	Rev 3		1986	Nintendo	adventure	1	bts
+	5f0a149b	131000	Dirty Pair - Project Eden (Japan)	Japan			1987	Bandai		2	bts
+	5f1d39cb	131000	Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Wii and Wii U Virtual Console)	Japan	Rev 1	Wii and Wii U Virtual Console					bts
+	5ff683af	131000	Sailor Fuku Bishoujo Zukan Vol. 2 (Japan)	Japan			1989	Hacker International		1	
+	60d55cea	131000	Kieta Princess (Japan)	Japan			1986	Wave Jack	adventure	1	bts
+	61360da0	131000	Famicom Tantei Club - Kieta Koukeisha - Kouhen (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	616b9385	131000	Yakyuuken Part II - Gal's Dungeon (Japan)	Japan			1989	Hacker International		1	
+	617942a4	131000	Bakutoushi Patton-kun (Japan)	Japan			1988	Soft Pro International	action	4	bts
+	620e0d98	131000	Fuuun Shourin Ken (Japan)	Japan			1987	Jaleco	action	1	bts
+	62421007	131072	Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan)	Japan							bts
+	62f7ed59	65536	Gomoku Narabe (Japan) (Proto)	Japan		Proto					t
+	631d9fa8	131000	Ginga Denshou - Galaxy Odyssey (Japan)	Japan			1986	Imagineer	adventure	1	bts
+	638b6903	65500	Soccer (Japan) (En)	Japan			1986	Nintendo	sports	2	
+	63f06a01	131000	Time Twist - Rekishi no Katasumi de... - Zenpen (Japan)	Japan			1991	Nintendo	adventure	1	bts
+	645b2ec7	131000	Santa Claus no Takarabako (Japan)	Japan			1987	Data East	puzzle	1	bts
+	645b4c48	65500	Famimaga Disk Vol. 3 - All 1 (Japan) (Disk Writer)	Japan		Disk Writer	1991	Tokuma Shoten	puzzle	1	bts
+	645bb6c9	131072	Yuu Maze (Japan)	Japan							bts
+	649fa3ce	131072	Mahjong Kazoku (Japan)	Japan							bts
+	64bfd466	131072	Maerchen Veil (Japan)	Japan							bts
+	6532906e	131000	Comic Sakka Series Touma Senki #2 - Mermaid no Gyakushuu (Japan)	Japan			1990	Hacker International	shooter	1	
+	65709d3a	131072	Radical Bomber!! Jirai-kun (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	65c5aaec	131000	Kind Gal's (Japan) (Disk 2)	Japan		Disk 2	1987	Hacker International	adventure	1	
+	66686b06	131000	Kind Gal's (Japan) (Disk 1)	Japan		Disk 1	1987	Hacker International	adventure	1	
+	672b7f6c	131000	Aki to Tsukasa no Fushigi no Kabe (Japan)	Japan			1988	New System House Oh!	puzzle	1	
+	673b4713	131000	Otocky (Japan)	Japan			1987	ASCII Corporation	shooter	1	bts
+	67758d91	131072	Titanic Mystery - Ao no Senritsu (Japan)	Japan							bts
+	6781c413	131000	Golf, The - Bishoujo Classic (Japan)	Japan				Hacker International	sports	1	
+	6880b1f3	131000	Comic Sakka Series Touma Senki #3 - Ryuujin Sensei Kikiippatsu (Japan)	Japan			1990	Hacker International	shooter	1	
+	68b4764e	65536	Golf (Japan) (Rev 2) (Possible Proto)	Japan	Rev 2	Possible Proto					bts
+	68b88428	65500	Wrecking Crew (Japan) (Disk Writer)	Japan		Disk Writer	1989	Nintendo	puzzle	2	bts
+	69139e45	131000	Druid - Kyoufu no Tobira (Japan)	Japan			1988	Jaleco	action	1	bts
+	69b6afed	131000	Sailor Fuku Bishoujo Zukan Vol. 6 (Japan)	Japan			1989	Hacker International		1	
+	6aa1e4a2	131000	Metroid (Japan) (Rev 3) (Wii and Wii U Virtual Console)	Japan	Rev 3	Wii and Wii U Virtual Console					bts
+	6b0f343e	131000	Bishoujo Sexy Puzzle (Japan)	Japan			1988	Super Pig	puzzle	1	
+	6b56808b	131000	Suishou no Dragon (Japan)	Japan			1986	Disk Original Group (DOG)	adventure	1	bts
+	6bd3385c	131072	Zelda no Densetsu - The Hyrule Fantasy (Japan) (Rev 1)	Japan	Rev 1						bts
+	6cad684c	131000	Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi (Japan)	Japan			1987	Pony Canyon	board	2	bts
+	6d054479	131000	Nazo no Murasamejou (Japan) (Wii and Wii U Virtual Console)	Japan		Wii and Wii U Virtual Console					bts
+	6d365e2f	65500	Knight Move (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1990	Nintendo	puzzle	1	bts
+	6d9077a8	131072	Akumajou Dracula (Japan) (Rev 2) (Wii and Wii U Virtual Console)	Japan	Rev 2	Wii and Wii U Virtual Console					bts
+	6dbf2ffc	131000	Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 3) (Wii and Wii U Virtual Console)	Japan		DV 3|Wii and Wii U Virtual Console					bts
+	6e59ec4f	131000	Bodyconquest I - Abakareshi Musumetachi (Japan) (Disk 1)	Japan		Disk 1	1987	Hacker International	rpg	1	
+	6e930310	131072	Nazoler Land - Dainigou (Japan)	Japan							bts
+	6ea9af07	131000	Tantei Jinguuji Saburou - Shinjuku Chuuou Kouen Satsujin Jiken (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Data East	adventure	1	bts
+	6f298c83	131000	Comic Sakka Series Touma Senki #1 - Mashoujo Gakuen Evil (Japan)	Japan			1990	Hacker International		1	
+	6f81a8da	131000	Money Game, The (Japan) (Proto)	Japan		Proto					t
+	700627b9	131000	Dirty Pair - Project Eden (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Bandai		2	bts
+	701a5c49	131072	Konamic Ice Hockey (Japan)	Japan							bts
+	7054af28	131000	Sunsoft Dev Disk Lot - 'D167B23' no. 3 (Japan)	Japan							
+	70e55476	131000	Knight Lore - Majou no Ookami Otoko (Japan)	Japan			1986	Jaleco	action	1	bts
+	71fa4b00	131072	Super Lode Runner (Japan)	Japan							bts
+	722eca6d	131000	Fruits Mahjong 1 - Disk 1 - Mahjong Game Hontai (Japan)	Japan			1987	Hacker International	board	1	
+	72ad3e23	131000	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 1)	Japan		DV 1	1987	Nintendo	adventure	1	bts
+	72f6194b	131000	Super Boy Allan (Japan)	Japan			1987	Sunsoft	puzzle	1	bts
+	7448fb40	131000	Akumajou Dracula (Japan) (Rev 2) (Disk Writer)	Japan	Rev 2	Disk Writer	1986	Konami		1	bts
+	744cd2f8	131000	Fire Bam (Japan)	Japan			1988	HAL Laboratory	action	1	bts
+	74c0cd54	131000	Ultraman Club - Chikyuu Dakkan Sakusen (Japan) (Rev 1)	Japan	Rev 1						bts
+	74f0c830	131000	Wakusei Aton Gaiden (Japan) (National Tax Agency Demo)	Japan		National Tax Agency Demo	1990	Kokuzeichou	education	2	bts
+	7507b8a0	131072	Zelda no Densetsu - The Hyrule Fantasy (Japan) (GameCube)	Japan		GameCube					bts
+	7590f76c	131000	Sunsoft Dev Disk Lot - 'D167B23' no. 5 (Japan)	Japan							
+	76217563	131000	Hikari Shinwa - Palthena no Kagami (Japan)	Japan			1986	Nintendo	platformer	1	bts
+	76966a72	131000	Pro Golfer Saru - Kage no Tournament (Japan)	Japan			1987	Bandai	sports	2	bts
+	76abc70f	131072	Famimaga Disk Vol. 2 - Panic Space (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	772c2762	131072	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 3) (3DS Virtual Console)	Japan		DV 3|3DS Virtual Console					bts
+	7828517a	131000	Sunsoft Dev Disk Lot - 'E180L05' no. 4 (Japan)	Japan							
+	784ee9c5	131000	Lipstick #2 - Joshi Gakusei Hen (Japan)	Japan			1988	Hacker International		1	
+	78a12d0a	131000	Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan)	Japan			1987	Vap Inc.		1	bts
+	78a6a4ff	131072	Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)	Japan	Rev 1						bts
+	78f31548	131000	Puzzle Boys (Japan) (Disk Writer)	Japan		Disk Writer	1990	Atlus	puzzle	1	bts
+	7954bd8f	131000	Dr. Chaos - Jigoku no Tobira (Japan)	Japan			1987	Pony Canyon	platformer	1	bts
+	798bea42	131000	Bishoujo Hanafuda Club Vol.1 - Oichokabu Hen (Japan)	Japan			1989	Super Pig	board	1	
+	79a9eda3	131072	Hikari Shinwa - Palthena no Kagami (Japan)	Japan							bts
+	7a1250ed	131072	Tantei Jinguuji Saburou - Shinjuku Chuuou Kouen Satsujin Jiken (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer					bts
+	7a97204d	65536	Pachicom (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	7aecf9d8	131000	Esper Dream (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Konami	rpg	1	bts
+	7af926ab	131000	Famicom Mukashibanashi - Shin Onigashima - Kouhen (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	7c3ea6d0	131072	Ultraman - Kaijuu Teikoku no Gyakushuu (Japan)	Japan							bts
+	7ce54d7d	131072	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	7d853eec	131000	Fruits Mahjong 3 - Disk 2 - Tottemo H na Gogo (Japan)	Japan				Hacker International	board	1	
+	7db80e2b	131000	Yuu Maze (Japan)	Japan			1988	Taito		2	bts
+	7e4d20b4	131072	Bubble Bobble (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	7e901e0b	65500	Othello (Japan) (DV 3, 5) (Disk Writer)	Japan		DV 3, 5|Disk Writer					bts
+	7ede359e	131072	Bakutoushi Patton-kun (Japan)	Japan							bts
+	7f3d1f42	131072	Exciting Billiard (Japan)	Japan							bts
+	816e45d0	131000	Reflect World (Japan)	Japan			1987	East Cube	shooter	1	bts
+	819fdd82	131072	Ginga Denshou - Galaxy Odyssey (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	81b128f6	131072	Namida no Soukoban Special (Japan)	Japan							bts
+	8282351b	65536	Galaga (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	8369c18c	131072	Wardner no Mori (Japan)	Japan							bts
+	837a5d11	131000	Souseiki Fammy - ROM-QD for 256K+64K (Japan)	Japan							
+	842468a7	131072	Famimaga Disk Vol. 5 - Puyo Puyo (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	84591d73	131000	Topple Zip (Japan)	Japan			1987	Bothtec	shooter	1	bts
+	8505ab8f	131072	Lutter (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	853a611f	65500	Disk Hacker - Version 1.0 (Japan)	Japan							
+	85e771b9	65500	Clu Clu Land (Japan) (En) (Disk Writer)	Japan		Disk Writer	1992	Nintendo	puzzle	2	bts
+	8694b8a0	131072	Ginga Denshou - Galaxy Odyssey (Japan)	Japan							bts
+	872cd3cf	131000	Nazoler Land - Daisangou (Japan)	Japan			1988	Sunsoft	puzzle	2	bts
+	87bf449b	131072	Famicom Mukashibanashi - Shin Onigashima - Zenpen (Japan) (DV 3) (Wii and Wii U Virtual Console)	Japan		DV 3|Wii and Wii U Virtual Console					bts
+	8819e5bf	131072	Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 3) (Wii and Wii U Virtual Console)	Japan		DV 3|Wii and Wii U Virtual Console					bts
+	88234bdd	131072	Battle Battle League (Japan) (Proto) (Disk 1)	Japan		Proto|Disk 1					
+	88a3aa02	131072	Family Composer (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	88d716a7	131072	Famicom Tantei Club - Kieta Koukeisha - Kouhen (Japan)	Japan							bts
+	892f6d7b	131072	Exciting Baseball (Japan)	Japan							bts
+	897a6128	65536	Ice Climber (Japan) (En) (Disk Writer)	Japan		Disk Writer					
+	897cacdd	131072	Aspic - Majaou no Noroi (Japan)	Japan							bts
+	89d8487f	131072	Breeder (Japan)	Japan							bts
+	89ef45dd	131000	Lutter (Japan) (Disk Writer)	Japan		Disk Writer	1989	Athena	rpg	1	bts
+	8a286b73	131000	Kobayashi Hitomi no Hold Up (Japan)	Japan			1990	Hacker International		1	
+	8a54ce0b	131000	Kattobi! Douji (Japan)	Japan			1989	Pack In Video	sports	2	bts
+	8ab18a51	131072	Time Twist - Rekishi no Katasumi de... - Zenpen (Japan)	Japan							bts
+	8ad85107	131000	Sunsoft Dev Disk Lot - 'D167B23' no. 1 (Japan)	Japan							
+	8afe72fd	65536	Pinball (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	8b54d368	131000	Meikyuu Jiin Dababa (Japan)	Japan			1987	Konami		1	bts
+	8be4a0bc	131072	Samurai Sword (Japan)	Japan							bts
+	8c8d153e	131000	Bubble Bobble (Japan)	Japan			1987	Taito	platformer	2	bts
+	8d5e59c1	131072	Otocky (Japan)	Japan							bts
+	8da41a0d	131072	Monitor Puzzle Kineko, The - Kinetic Connection (Japan)	Japan							bts
+	8da5759b	131072	Fuuun Shourin Ken - Ankoku no Maou (Japan) (Famicom 3D System)	Japan		Famicom 3D System					bts
+	8db1881a	131000	Tarot Uranai (Japan)	Japan			1988	Scorpion Soft		1	bts
+	8ebd9741	131072	Ultraman Club - Chikyuu Dakkan Sakusen (Japan)	Japan							bts
+	8ed134a0	131072	SD Gundam World - Gachapon Senshi - Scramble Wars - Map Collection (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	8ee50dae	131000	Tooyama no Kinsan Space Chou - Mr. Gold (Japan)	Japan			1988	Toei Animation	adventure	1	bts
+	8f2202bf	131000	Zelda no Densetsu - The Hyrule Fantasy (Japan) (Rev 1)	Japan	Rev 1		1986	Nintendo	adventure	1	bts
+	8f4f91f4	131072	Metroid (Japan) (Rev 1)	Japan	Rev 1						bts
+	8f7f0352	131000	Ultraman 2 - Shutsugeki Katokutai (Japan)	Japan			1987	Bandai Namco	action	1	bts
+	8f9a2c41	131072	Tooyama no Kinsan Space Chou - Mr. Gold (Japan)	Japan							bts
+	90e16269	65500	Donkey Kong Jr. (Japan) (Disk Writer)	Japan		Disk Writer	1988	Nintendo	platformer	2	bts
+	90e99457	131000	Akumajou Dracula (Japan)	Japan			1986	Konami		1	bts
+	912cd8f8	65500	NESert Golfing (World)	World							
+	91bc6638	131000	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Kouhen (Japan) (DV 4) (3DS Virtual Console)	Japan		DV 4|3DS Virtual Console					bts
+	91bff1e3	131000	Sunsoft Dev Disk Lot - 'F266F13' (Japan)	Japan							
+	927fe8f7	131072	Section-Z (Japan)	Japan							bts
+	935c2a26	131072	Putt Putt Golf (Japan)	Japan							bts
+	94de6ccb	131000	Egger Land - Souzou e no Tabidachi (Japan) (Disk Writer)	Japan		Disk Writer	1988	HAL Laboratory	puzzle	1	bts
+	94ed2d89	65500	Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi - Shinban Tsumeshougi - Tsugi no Itte (Japan) (Disk Writer)	Japan		Disk Writer	1987	Pony Canyon	board	2	bts
+	954b4107	131072	Dracula II - Noroi no Fuuin (Japan)	Japan							bts
+	958201d8	131000	Famimaga Disk Vol. 6 - Janken Disk Jou (Japan) (Disk Writer)	Japan		Disk Writer	1992	Tokuma Shoten	puzzle	1	bts
+	960d68b0	131000	Ginga Denshou - Galaxy Odyssey (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	96536846	131072	Matou no Houkai - The Hero of Babel (Japan)	Japan							bts
+	9661e6a4	131000	Akumajou Dracula (Japan) (Rev 1)	Japan	Rev 1		1986	Konami		1	bts
+	9671ce0c	131000	Chitei Tairiku Ordola (Japan)	Japan			1987	Sunsoft	platformer	1	bts
+	96b5dcae	131000	Exciting Basket (Japan)	Japan			1987	Konami	sports	2	bts
+	973cf165	131000	Maerchen Veil (Japan)	Japan			1987	Sunsoft	rpg	1	bts
+	9810a7d0	131000	Sunsoft Dev Disk Lot - 'E180L05' no. 1 (Japan)	Japan							
+	98195a6a	131000	Putt Putt Golf (Japan)	Japan			1989	Pack In Video	sports	4	bts
+	9857aecc	131072	Fairytale (Japan)	Japan							bts
+	9869f553	131072	Silviana - Ai Ippai no Little Angel (Japan)	Japan							bts
+	9888cee0	65536	Mahjong (Japan)	Japan							bts
+	98cfb5d5	65536	TwinBee (Japan) (En) (Disk Writer)	Japan		Disk Writer					
+	98f12376	131000	SD Gundam World - Gachapon Senshi - Scramble Wars - Map Collection (Japan) (Disk Writer)	Japan		Disk Writer	1988	Bandai Namco	strategy	2	bts
+	9a2f16cf	131000	Ultraman - Kaijuu Teikoku no Gyakushuu (Japan) (Disk Writer)	Japan		Disk Writer	1987	Bandai		1	bts
+	9a523757	131000	Nazo no Murasamejou (Japan)	Japan			1986	Nintendo	adventure	1	bts
+	9a8a4dbf	65500	Mahjong (Japan)	Japan			1986	Nintendo	board	2	bts
+	9ab768f5	65500	Golf (Japan)	Japan			1986	Nintendo	sports	2	bts
+	9ac78f51	131000	Tantei Jinguuji Saburou - Kiken na Futari - Zenpen (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	9bdeda19	131000	Radical Bomber!! Jirai-kun (Japan) (Disk Writer)	Japan		Disk Writer	1988	Jaleco	strategy	1	bts
+	9be4d9f9	131072	Kick and Run (Japan)	Japan							bts
+	9c2e3999	65500	Solomon no Kagi (Japan) (Disk Writer)	Japan		Disk Writer	1991	Tecmo	puzzle	1	bts
+	9c3790d3	65500	Disk Hacker - Version 1.3 (Japan)	Japan							
+	9c8045df	131000	Metroid (Japan) (Rev 1)	Japan	Rev 1		1986	Nintendo	adventure	1	bts
+	9cfd349b	131000	Famicom Mukashibanashi - Yuuyuuki - Kouhen (Japan)	Japan			1989	Nintendo	adventure	1	bts
+	9dc78978	131072	Jikai Shounen Met Mag (Japan)	Japan							bts
+	9ed8d40f	131072	Link no Bouken - The Legend of Zelda 2 (Japan)	Japan							bts
+	9f116909	131072	Family Composer (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	9f87b85b	65500	Disk Keeper (Japan)	Japan							
+	a0bddd34	131072	Cocona World (Japan)	Japan							bts
+	a0d5b1a7	65536	Othello (Japan) (DV 2)	Japan		DV 2					bts
+	a115daf9	131072	Dandy - Zeuon no Fukkatsu (Japan)	Japan							bts
+	a1a824bf	131000	Vs. Excitebike (Japan, USA) (En) (Virtual Console)	Japan,USA		Virtual Console					bts
+	a1ce4038	131000	Big Challenge! Go! Go! Bowling (Japan)	Japan			1989	Jaleco	sports	4	bts
+	a23fc13a	131072	Electrician (Japan)	Japan							bts
+	a25a1001	131000	Jikai Shounen Met Mag (Japan)	Japan			1987	Disk Original Group (DOG)	puzzle	1	bts
+	a2ebbb2f	131000	Famimaga Disk Vol. 2 - Panic Space (Japan) (Disk Writer)	Japan		Disk Writer	1990	Tokuma Shoten	puzzle	1	bts
+	a3bd4e0b	131000	Comic Sakka Series Touma Senki #5 - Youjuu Rudo no Chousen (Japan)	Japan			1990	Hacker International	board	1	
+	a461bf9b	131000	Topple Zip (Japan) (Project EGG)	Japan		Project EGG					bts
+	a489fa5e	131072	Akumajou Dracula (Japan) (Rev 2) (Disk Writer)	Japan	Rev 2	Disk Writer					bts
+	a4fe33bf	131000	Sunsoft Dev Disk Lot - 'F087D22' (Japan)	Japan							
+	a6161ee3	131072	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Rev 1) (Wii Virtual Console)	Japan	Rev 1	Wii Virtual Console					bts
+	a65a4577	131072	Money Game, The (Japan) (Proto)	Japan		Proto					t
+	a6b85a58	131000	Sailor Fuku Bishoujo Zukan Vol. 1 (Japan)	Japan			1989	Hacker International		1	
+	a6d5e984	131000	Transformers - The Headmasters (Japan)	Japan			1987	Takara	shooter	1	bts
+	a76e0f29	131072	Exciting Basket (Japan)	Japan							bts
+	a7783dc0	131000	Roger Rabbit (Japan)	Japan			1989	Kemco	puzzle	1	bts
+	a7aae933	131072	Time Twist - Rekishi no Katasumi de... - Kouhen (Japan)	Japan							bts
+	a7d51bfa	131000	Time Twist - Rekishi no Katasumi de... - Kouhen (Japan)	Japan			1991	Nintendo	adventure	1	bts
+	a8516d48	131000	Monitor Puzzle Kineko, The - Kinetic Connection (Japan)	Japan			1986	Irem	puzzle	1	bts
+	a887bc15	131000	Sailor Fuku Bishoujo Zukan Vol. 4 (Japan)	Japan			1989	Hacker International		1	
+	a8ba14e2	131072	Chitei Tairiku Ordola (Japan)	Japan							bts
+	a92bc067	131000	Fairytale (Japan)	Japan			1989	Soft Pro International	strategy	1	bts
+	a9451981	65500	Golf (Japan) (Rev 1)	Japan	Rev 1		1986	Nintendo	sports	2	bts
+	a9683a19	65536	Famimaga Disk Vol. 1 - Hong Kong (Japan)	Japan							bts
+	a97e76aa	131072	Ultraman Club - Chikyuu Dakkan Sakusen (Japan) (Rev 1)	Japan	Rev 1						bts
+	a9cb454a	131072	Big Challenge! Juudou Senshuken (Japan)	Japan							bts
+	aa32272d	131072	Druid - Kyoufu no Tobira (Japan)	Japan							bts
+	aa7d77b3	131072	Vs. Excitebike (Japan, USA) (En) (Virtual Console)	Japan,USA		Virtual Console					bts
+	aad5bee4	131000	Moonball Magic (Japan) (Disk Writer)	Japan		Disk Writer	1988	Disk Original Group (DOG)	arcade	1	bts
+	ab413401	65500	Galaga (Japan) (Disk Writer)	Japan		Disk Writer	1990	Namco	shooter	2	bts
+	abaa904b	131072	Esper Dream (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer					bts
+	abd73438	131072	Suishou no Dragon (Japan)	Japan							bts
+	ac0615f9	131000	Matou no Houkai - The Hero of Babel (Japan)	Japan			1988	Pony Canyon	adventure	1	bts
+	ac0a615a	131072	Gun.Smoke (Japan)	Japan							bts
+	ac7ed005	131000	Fairy Pinball - Yousei Tachi no Pinball (Japan)	Japan			1987	Hacker International	arcade	1	
+	ad361f32	131000	Date de Blackjack (Japan)	Japan			1990	Hacker International	board	1	
+	ad5183db	131000	Ultraman Club - Chikyuu Dakkan Sakusen (Japan)	Japan			1988	Bandai Namco	rpg	1	bts
+	ae40ad26	131072	Transformers - The Headmasters (Japan)	Japan							bts
+	ae51ee83	131072	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Kouhen (Japan) (DV 3, 4)	Japan		DV 3, 4					bts
+	affcf0b3	131072	Winter Games (Japan)	Japan							bts
+	b0198534	131072	Tantei Jinguuji Saburou - Kiken na Futari - Zenpen (Japan)	Japan							bts
+	b08da123	131072	Big Challenge! Dogfight Spirit (Japan)	Japan							bts
+	b120b12f	131072	Omoikkiri Tanteidan HaadoGumi - Matenrou no Chousenjou (Japan)	Japan							bts
+	b141e325	65536	Zanac (AI) (Japan)	Japan		AI					
+	b1686472	65500	Pachicom (Japan) (Disk Writer)	Japan		Disk Writer	1988	Toshiba EMI	board	1	bts
+	b1ed9311	65500	Shanghai (Japan) (Proto)	Japan		Proto	1987	Hack	board	1	
+	b1fda4ec	131000	German Tanteidan MarinGumi - Maruhi Jigomar Sousa File (Japan)	Japan			1988	Bandai Namco	adventure	1	bts
+	b235b657	65500	Smash Ping Pong (Japan)	Japan			1987	Nintendo	sports	2	bts
+	b242a6d2	131072	Moonball Magic (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	b243e077	65536	Super Mario Bros. 2 (Japan) (En) (DV 2)	Japan		DV 2					bts
+	b24739c5	131072	Dead Zone (Japan)	Japan							bts
+	b2be8d12	131072	Tantei Jinguuji Saburou - Kiken na Futari - Kouhen (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	b3408798	131072	Tobidase Daisakusen (Japan) (Famicom 3D System)	Japan		Famicom 3D System					bts
+	b3d3d6e5	65500	BurgerTime (Japan) (Disk Writer)	Japan		Disk Writer	1988	Data East	action	2	bts
+	b42fd111	131000	Nazoler Land - Soukangou (Japan)	Japan			1987	Sunsoft	puzzle	2	bts
+	b52e2bcb	131072	Tama & Friends - Sanchoume Daibouken (Japan)	Japan							bts
+	b64b1456	131000	Zelda no Densetsu - The Hyrule Fantasy (Japan) (Collector's Edition)	Japan		Collector's Edition					bts
+	b66bb553	65536	Golf (Japan)	Japan							bts
+	b70ab589	131072	Michael English Daibouken (Japan)	Japan							bts
+	b81dcba3	65536	Donkey Kong (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	b84c2259	65500	Bomberman (Japan) (Disk Writer)	Japan		Disk Writer	1990	Hudson		1	bts
+	b88d9bc2	131000	Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console					bts
+	b9367eff	131072	Zelda no Densetsu - The Hyrule Fantasy (Japan) (Collector's Edition)	Japan		Collector's Edition					bts
+	b954c11a	131000	Esper Dream (Japan) (Rev 1) (Wii and Wii U Virtual Console)	Japan	Rev 1	Wii and Wii U Virtual Console					bts
+	ba3a5efe	131072	Super Boy Allan (Japan)	Japan							bts
+	ba4b6fa8	65500	Galaxian (Japan) (Disk Writer)	Japan		Disk Writer	1990	Namco	shooter	2	bts
+	bb42bd8d	131072	Ultraman - Kaijuu Teikoku no Gyakushuu (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	bb51c5d0	131000	I Am a Teacher - Super Mario no Sweater (Japan)	Japan			1986	Nintendo	simulation	1	bts
+	bc15b7f1	131000	Bishoujo Sexy Slot (Japan)	Japan			1988	Hacker International		1	
+	bdf795d5	131000	Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan) (Rev 1)	Japan	Rev 1		1986	Konami	shooter	3	bts
+	bea8b9a2	65500	Tonkachi Editor (Japan)	Japan							
+	beb6dd2a	131000	Bishoujo Sexy Derby (Japan)	Japan			1988	Hacker International			
+	bee7a47b	131000	Doremikko (Japan)	Japan			1987	Konami	music	1	bts
+	bfc505e0	131072	Esper Dream (Japan) (Rev 1) (Wii and Wii U Virtual Console)	Japan	Rev 1	Wii and Wii U Virtual Console					bts
+	bfc78f7d	131000	Gyruss (Japan)	Japan			1988	Konami	shooter	1	bts
+	bfcc8051	131000	Yuushi no Monshou - Deep Dungeon (Japan)	Japan			1987	Disk Original Group (DOG)	rpg	1	bts
+	c09721a9	131000	Sailor Fuku Bishoujo Zukan Vol. 5 (Japan)	Japan			1989	Hacker International		1	
+	c09e7044	131072	Nankin no Adventure (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	c0eef971	131072	Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan)	Japan							bts
+	c139f698	131000	Tantei Jinguuji Saburou - Kiken na Futari - Kouhen (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	c15a04de	131072	Akumajou Dracula (Japan) (Rev 1)	Japan	Rev 1						bts
+	c198ab00	131000	Cocona World (Japan)	Japan			1987	SOFEL Co., Ltd.	adventure	1	bts
+	c1ac33ff	131072	Falsion (Japan)	Japan							bts
+	c20b90bb	131072	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan)	Japan							bts
+	c3199237	131072	Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console					bts
+	c374c9ed	131000	Replicart (Japan)	Japan			1988	Taito	action	1	bts
+	c4590e50	131072	Koneko Monogatari - The Adventures of Chatran (Japan)	Japan							bts
+	c4be81e1	131000	Tantei Jinguuji Saburou - Shinjuku Chuuou Kouen Satsujin Jiken (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console					bts
+	c51fafb7	131000	Monitor Puzzle Kineko, The - Kinetic Connection (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	c54d80bf	131000	I Am a Teacher - Teami no Kiso (Japan)	Japan			1986	Nintendo	simulation	1	bts
+	c57b947f	131000	Bio Miracle Bokutte Upa (Japan)	Japan			1988	Konami	platformer	1	bts
+	c5a7e32c	131000	Super Lode Runner (Japan)	Japan			1987	Irem	puzzle	2	bts
+	c66826b8	131072	Tarot Uranai (Japan)	Japan							bts
+	c67710fd	131072	Zelda no Densetsu - The Hyrule Fantasy (Japan)	Japan							bts
+	c6d3968a	131000	Gun.Smoke (Japan)	Japan			1988	Capcom	shooter	1	bts
+	c6e5c00f	65536	Dig Dug II (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	c7191da8	131072	Seiken Psychocalibur - Majuu no Mori Densetsu (Japan)	Japan							bts
+	c73d8947	131072	Kieta Princess (Japan)	Japan							bts
+	c8ed8177	131072	Yume Koujou - Doki Doki Panic (Japan) (DV 1)	Japan		DV 1					bts
+	c8efb694	131072	Metroid (Japan) (Rev 2)	Japan	Rev 2						bts
+	c97cbb5e	131072	Gall Force - Eternal Story (Japan)	Japan							bts
+	ca2dd5c5	65536	All Night Nippon Super Mario Bros. (Japan) (En) (Promo)	Japan		Promo					
+	caa25a7f	131000	Tobidase Daisakusen (Japan) (Famicom 3D System)	Japan		Famicom 3D System					bts
+	cb8cf11c	131000	Famicom Mukashibanashi - Yuuyuuki - Zenpen (Japan)	Japan			1989	Nintendo	adventure	1	bts
+	cb9fdb94	131072	Nazoler Land - Soukangou (Japan)	Japan							bts
+	cbca97f5	131000	Omoikkiri Tanteidan HaadoGumi - Matenrou no Chousenjou (Japan)	Japan			1988	Bandai	adventure	1	bts
+	cbf5d71d	131072	Big Challenge! Go! Go! Bowling (Japan)	Japan							bts
+	cc64ba9b	131000	Ultraman - Kaijuu Teikoku no Gyakushuu (Japan)	Japan			1987	Bandai		1	bts
+	cd3b5b01	131072	Replicart (Japan)	Japan							bts
+	cd63d4ed	131072	Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 1, 3)	Japan		DV 1, 3					bts
+	cdf3ca4b	65500	Pac-Man (Japan) (Disk Writer)	Japan		Disk Writer	1990	Namco	puzzle	2	bts
+	ce25417b	131072	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Wii Virtual Console)	Japan		Wii Virtual Console					bts
+	cf2a8bf8	131000	Egger Land (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	cf63fe64	131072	Famicom Tantei Club - Kieta Koukeisha - Zenpen (Japan) (DV 3) (3DS Virtual Console)	Japan		DV 3|3DS Virtual Console					bts
+	d03cd1fc	131072	Nazo no Murasamejou (World) (Ja) (3DS Virtual Console)	World		3DS Virtual Console					bts
+	d065dfcf	131000	Fruits Mahjong 2 - Disk 1 - Tokimeki Gals (Japan)	Japan				Hacker International	board	1	
+	d080f23a	65500	Gomoku Narabe (Japan) (Proto)	Japan		Proto					t
+	d0916bb6	131000	Green Beret (Japan)	Japan			1987	Konami	shooter	2	bts
+	d12cd9d7	131072	Risa no Yousei Densetsu (Japan)	Japan							bts
+	d24a0af1	65536	Solomon no Kagi (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	d3a162b3	65536	Super Mario Bros. 2 (Japan) (En)	Japan							bts
+	d446fd96	131000	Michael English Daibouken (Japan)	Japan			1987	Scorpion Soft	education	1	bts
+	d578702f	131000	Battle Battle League (Japan) (Proto) (Disk 1)	Japan		Proto|Disk 1					
+	d5f14605	131000	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan)	Japan			1988	Bandai Namco	strategy	2	bts
+	d61cbaf2	65536	Golf (Japan) (Rev 1)	Japan	Rev 1						bts
+	d650f246	131072	Bubble Bobble (Japan)	Japan							bts
+	d6c838fe	131000	Exciting Soccer - Konami Cup (Japan)	Japan			1988	Konami	sports	2	bts
+	d6ce8ac6	65500	Pro Wres (Japan) (En)	Japan			1986	Nintendo	sports	2	bts
+	d6e57884	131000	Exciting Billiard (Japan)	Japan			1987	Konami	sports	4	bts
+	d7793e58	131072	Akumajou Dracula (Japan)	Japan							bts
+	d7943621	131000	Risa no Yousei Densetsu (Japan)	Japan			1988	Konami	adventure	1	bts
+	d899dc5e	131000	Super Yume Kojo (Japan) (Pirate)	Japan		Pirate					t
+	d9836fb3	131000	Big Challenge! Gun Fighter (Japan)	Japan			1989	Jaleco	shooter	1	bts
+	d9d14f90	131072	Metroid (Japan) (Rev 3) (3DS Virtual Console)	Japan	Rev 3	3DS Virtual Console					bts
+	d9d60599	131000	Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Collector's Edition)	Japan	Rev 1	Collector's Edition					bts
+	da1e66c9	131000	Game no Tatsujin - Money Wars (Japan)	Japan			1987	Hacker International		1	
+	da2d8561	131000	Samurai Sword (Japan)	Japan			1988	Capcom	adventure	1	bts
+	da347669	131000	Sailor Fuku Bishoujo Zukan Vol. 3 (Japan)	Japan			1989	Hacker International			
+	dae93dab	131072	Relics - Ankoku Yousai (Japan)	Japan							bts
+	db44b090	131072	Konamic Tennis (Japan)	Japan							bts
+	dcc7a8d6	131000	Adian no Tsue (Japan)	Japan			1986	Sunsoft	education	1	bts
+	dcdf799c	131072	Akuu Senki Raijin (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	dced2708	131000	Monitor Puzzle Kineko, The - Kinetic Connection II (Japan) (Disk Writer)	Japan		Disk Writer	1987	Irem	puzzle	1	bts
+	dd7551a2	65536	Balloon Fight (Japan) (En) (Proto)	Japan		Proto					t
+	dd80ea36	131000	Bodyconquest I - Abakareshi Musumetachi (Japan) (Disk 2)	Japan		Disk 2	1987	Hacker International	rpg	1	
+	de673254	131000	Dead Zone (Japan)	Japan			1986	Sunsoft	adventure	1	bts
+	de74418b	131000	Nazo no Murasamejou (Japan) (GameCube)	Japan		GameCube					bts
+	de8bb3af	131072	Nazo no Murasamejou (Japan) (Wii and Wii U Virtual Console)	Japan		Wii and Wii U Virtual Console					bts
+	deaef7e0	131000	Bishoujo Mahjong Club (Japan)	Japan			1988	Mimi-Pro	board	1	
+	df122ed1	131072	Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Collector's Edition)	Japan	Rev 1	Collector's Edition					bts
+	df9ed394	131072	Monty on the Run - Monty no Doki Doki Dai Dassou (Japan)	Japan							bts
+	dfd06601	131000	Karate Champ (Japan)	Japan			1988	Data East	fighting	2	bts
+	e0890cf2	65500	Super Mario Bros. (Japan) (En)	Japan			1986	Nintendo	platformer	2	
+	e188393f	131000	Akuu Senki Raijin (Japan) (Disk Writer)	Japan		Disk Writer	1988	Disk Original Group (DOG)	shooter	1	bts
+	e1b36472	131072	Roger Rabbit (Japan)	Japan							bts
+	e1bf6b02	131000	Michael English Daibouken (Japan) (Sample)	Japan		Sample	1987	Scorpion Soft	education	1	
+	e33c8305	131000	Esper Dream (Japan)	Japan			1987	Konami	rpg	1	bts
+	e3d0dcfc	131000	Kick and Run (Japan)	Japan			1988	Taito	sports	2	bts
+	e45ba8b2	65500	Tennis (Japan)	Japan			1986	Nintendo	sports	16	bts
+	e48f3ea6	131000	Bubble Bobble (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	e543a48b	65536	BurgerTime (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	e60be171	65536	Galaxian (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	e6801342	131000	Bio Miracle Bokutte Upa (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console					bts
+	e7d89d55	131072	Fire Rock (Japan)	Japan							bts
+	e7e6e77a	131000	Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1)	Japan	Rev 1		1986	Nintendo	platformer	1	bts
+	e89fed10	131000	Bishoujo Alien Battle (Japan)	Japan			1990	Hacker International	board	1	
+	e918a01a	131000	Hayama Reiko no Date de Blackjack (Japan)	Japan			1990	Hacker International	board	1	
+	e9e99977	65500	NESert Golfing (World) (v1.1)	World	v1.1						
+	ec6d5de3	131000	Armana no Kiseki (Japan)	Japan			1987	Konami		1	bts
+	ecc08db7	131072	Bubble Bobble (Japan) (Wii and Wii U Virtual Console)	Japan		Wii and Wii U Virtual Console					bts
+	ecf6aa15	131072	Ai Senshi Nicol (Japan)	Japan							bts
+	ed49ad19	131072	Neunzehn - 19 (Japan)	Japan							bts
+	edaf1a42	131000	Esper Dream (Japan) (Rev 1) (3DS Virtual Console)	Japan	Rev 1	3DS Virtual Console					bts
+	edbaee55	131000	Konamic Tennis (Japan)	Japan			1988	Konami	sports	2	bts
+	eddb3816	131000	Comic Sakka Series Touma Senki #4 - Tenkuu Ryuumaou Fukkatsu (Japan)	Japan			1990	Hacker International	board	1	
+	ee330fff	131072	Famicom Mukashibanashi - Shin Onigashima - Kouhen (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	ee9b2698	131072	Famimaga Disk Vol. 6 - Janken Disk Jou (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	eef4d7b4	131072	Super Lode Runner II (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	ef19de06	131072	Adian no Tsue (Japan)	Japan							bts
+	ef1b1895	131000	Patlabor - The Mobile Police - Daini Shoutai Shutsudou seyo! (Japan) (Disk Writer)	Japan		Disk Writer	1989	Bandai	shooter	1	bts
+	ef5fc6b8	131000	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Kouhen (Japan) (DV 3, 4)	Japan		DV 3, 4	1989	Nintendo	adventure	1	bts
+	eff1b027	131000	Fruits Mahjong 2 - Disk 2 - Yonin to Dai H Taikai (Japan)	Japan				Hacker International	board	1	
+	f027228e	131000	Dandy - Zeuon no Fukkatsu (Japan)	Japan			1988	Pony Canyon	action	1	bts
+	f04cd4cd	65500	Super Mario Bros. 2 (Japan) (En)	Japan			1986	Nintendo	platformer	1	bts
+	f1416035	131072	Ishidou (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	f2040d16	65500	Volleyball (Japan)	Japan			1986	Nintendo	sports	2	bts
+	f24355af	131000	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Rev 1) (3DS Virtual Console)	Japan	Rev 1	3DS Virtual Console					bts
+	f30e596b	131072	Bio Miracle Bokutte Upa (Japan) (Wii and Wii U Virtual Console)	Japan		Wii and Wii U Virtual Console					bts
+	f3f9fc2c	131072	Final Command - Akai Yousai (Japan)	Japan							bts
+	f40c30f6	131072	Dirty Pair - Project Eden (Japan)	Japan							bts
+	f4300462	131000	Fruits Mahjong 1 - Disk 2 - Dai H Taikai (Japan)	Japan			1987	Hacker International	board	1	
+	f449fc6c	131000	Nazoler Land Special!! - Quiz Ou wo Sagase (Japan)	Japan			1987	Sunsoft	puzzle	1	bts
+	f451269f	131000	Dracula II - Noroi no Fuuin (Japan) (Virtual Console)	Japan		Virtual Console					bts
+	f45a0636	131000	Metroid (Japan) (Rev 3) (3DS Virtual Console)	Japan	Rev 3	3DS Virtual Console					bts
+	f561518f	131072	Tantei Jinguuji Saburou - Shinjuku Chuuou Kouen Satsujin Jiken (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console					bts
+	f5de88b1	131000	Fruits Mahjong 4 - Disk 1 - Bishoujo Connection (Japan)	Japan				Hacker International	board	1	
+	f63c93bd	131000	Exciting Baseball (Japan)	Japan			1987	Konami	sports	2	bts
+	f70173fb	131000	Madou Senki - Deep Dungeon (Japan) (Rev 1)	Japan	Rev 1		1986	Disk Original Group (DOG)	rpg	1	bts
+	f7aa2492	131072	Fire Bam (Japan)	Japan							bts
+	f8fc6d6e	131000	Breeder (Japan)	Japan			1986	Soft Pro International	simulation	8	bts
+	fa073482	65536	Pro Wres (Japan) (En)	Japan							bts
+	fa0d31f7	65536	Ice Hockey (Japan)	Japan							bts
+	faa53b67	131000	Sexy Yakyuuken Adventure II - Gal's Dungeon Part II (Japan)	Japan			1989	Hacker International		1	
+	fad93c6f	131072	Patlabor - The Mobile Police - Daini Shoutai Shutsudou seyo! (Japan) (Disk Writer)	Japan		Disk Writer					bts
+	fb02afda	131072	Kalin no Tsurugi (Japan)	Japan							bts
+	fb36075c	131000	Titanic Mystery - Ao no Senritsu (Japan)	Japan			1987	Gakken	adventure	1	bts
+	fb9e5e31	131000	Tantei Jinguuji Saburou - Kiken na Futari - Kouhen (Japan)	Japan			1989	Data East	adventure	1	bts
+	fc08e654	65536	Knight Move (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer					bts
+	fc0c6c97	131072	Tantei Jinguuji Saburou - Kiken na Futari - Kouhen (Japan)	Japan							bts
+	fc72b953	131000	Akumajou Dracula (Japan) (Rev 2) (Wii and Wii U Virtual Console)	Japan	Rev 2	Wii and Wii U Virtual Console					bts
+	fcc52c64	131072	Armana no Kiseki (Japan)	Japan							bts
+	fd6bf87c	131000	Hao-kun no Fushigi na Tabi (Japan)	Japan			1987	Disk Original Group (DOG)	platformer	1	bts
+	fd6ef8d7	65500	Knight Move (Japan)	Japan			1990	Nintendo	puzzle	1	bts
+	fddbc00d	131000	Family Composer (Japan) (Rev 1) (Possible Proto)	Japan	Rev 1	Possible Proto					bts
+	fdeaa3d8	131000	Cleopatra no Mahou (Japan)	Japan			1987	Disk Original Group (DOG)	rpg	1	bts
+	fe908a02	131000	Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan)	Japan			1989	Nintendo	adventure	1	bts
+	fe9e4b33	131072	Meikyuu Jiin Dababa (Japan)	Japan							bts
+	febe1841	131000	Vs. Excitebike (Japan) (En)	Japan			1988	Nintendo	racing	2	bts
+	fedbbc47	131072	Dr. Chaos - Jigoku no Tobira (Japan)	Japan							bts
+	fef5125f	131000	Konamic Ice Hockey (Japan)	Japan			1988	Konami	sports	2	bts
+	ff06eb11	131000	Bishoujo Kachinuki Renju - Gomoku Narabe (Japan)	Japan			1989	Hacker International	board	1	
+	ffb3f709	131072	Big Challenge! Gun Fighter (Japan)	Japan							bts
+FRGE	0ce9573b	131000	Famicom Grand Prix - F1 Race (Japan)	Japan			1987	Nintendo	racing	4	bts
+FRGE	81fada11	131000	Famicom Grand Prix - F1 Race (Japan) (DV 1) (Disk Writer)	Japan		DV 1|Disk Writer					bts
+FRGE	a188dbc8	131072	Famicom Grand Prix - F1 Race (Japan)	Japan							bts
+FRGE	b8a0d1c7	131072	Famicom Grand Prix - F1 Race (Japan) (DV 1) (Disk Writer)	Japan		DV 1|Disk Writer					bts
+FTAJ	1018ab8b	65536	Nomura no Famicom Trade (Japan) (Proto) (FTAJ)	Japan		Proto|FTAJ					t
+FTAJ	9e8ce7a8	65500	Nomura no Famicom Trade (Japan) (Proto) (FTAJ)	Japan		Proto|FTAJ					t
+FTBJ	a8033d2f	65500	Nomura no Famicom Trade (Japan) (Proto) (FTBJ)	Japan		Proto|FTBJ					t
+FTBJ	e053a606	65536	Nomura no Famicom Trade (Japan) (Proto) (FTBJ)	Japan		Proto|FTBJ					t
+FTEJ	27297fd9	65536	Nomura no Famicom Trade (Japan) (Proto) (FTEJ)	Japan		Proto|FTEJ					t
+FTEJ	4d10b4f8	65500	Nomura no Famicom Trade (Japan) (Proto) (FTEJ)	Japan		Proto|FTEJ					t
+GFJE	b39050cf	131072	Golf - Japan Course (Japan)	Japan							bts
+GFJE	e4dcdf83	131072	Golf - Japan Course (Japan) (DV 2)	Japan		DV 2					bts
+GFJE	f49129f6	131000	Golf - Japan Course (Japan)	Japan			1987	Nintendo	sports	2	bts
+GFJE	fd5b83a1	131000	Golf - Japan Course (Japan) (DV 2)	Japan		DV 2	1987	Nintendo	sports	2	bts
+GFUE	0b60e2c3	131072	Golf - US Course (Japan)	Japan							bts
+GFUE	72915ea7	131072	Golf - US Course (Japan) (DV 2) (Disk Writer)	Japan		DV 2|Disk Writer					bts
+GFUE	b0938df5	131072	Golf - US Course (Japan) (DV 1)	Japan		DV 1					bts
+GFUE	b1879efd	131000	Golf - US Course (Japan) (DV 1)	Japan		DV 1	1987	Nintendo	sports	2	bts
+GFUE	bdeac502	131000	Golf - US Course (Japan)	Japan			1987	Nintendo	sports	2	bts
+GFUE	be6a0596	131000	Golf - US Course (Japan) (DV 2) (Disk Writer)	Japan		DV 2|Disk Writer	1987	Nintendo	sports	2	bts
+GSJE	0af11b6b	131072	Golf - Japan Course (Japan) (Prize Card)	Japan		Prize Card					bts
+GSJE	c1bd72f2	131000	Golf - Japan Course (Japan) (Prize Card)	Japan		Prize Card	1987	Nintendo	sports	2	bts
+GSUE	528da81f	131000	Golf - Special Course (Japan) (Prize Card)	Japan		Prize Card	1987	Nintendo	sports	2	bts
+GSUE	9e457c0a	131072	Golf - Special Course (Japan) (Prize Card)	Japan		Prize Card					bts
+KMAR	4d5bfd77	131000	Kaettekita Mario Bros. (Japan) (Disk Writer)	Japan		Disk Writer					bts
+KMAR	e3109ec1	131072	Kaettekita Mario Bros. (Japan) (Disk Writer)	Japan		Disk Writer					bts
+OUJI	1d234703	65500	Graphic Editor Hokusai - Ver 1.2 (Japan)	Japan							
+OUJI	72a0bd81	65500	Jingorou (Japan)	Japan			1988	I2 (Aitsu)		1	
+PHOE	a646f79e	131000	Zatsugaku Olympic Quiz - Watanabe Wataru Hen (Japan)	Japan			1988	Phoenix Games		1	
+PHOE	d69a4d87	131000	Zatsugaku Olympic Quiz Part II (Japan)	Japan			1988	Phoenix Games		1	
+RAMD	4928d322	131000	Air Fortress (Japan) (Proto)	Japan		Proto	1987	HAL Laboratory	shooter	1	
+SYA1	d761a49c	131000	Bishoujo Shashinkan - Studio Cut (Japan)	Japan			1988	Phoenix Games	simulation	1	
+SYA2	8e0bba37	131000	Bishoujo Shashinkan - Moving School (Japan)	Japan			1988	Phoenix Games		1	
+TDRE	0b2c84e9	131000	Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 8) (Disk Writer) (Famicom 3D System)	Japan		DV 8|Disk Writer|Famicom 3D System					bts
+TDRE	1f435c72	131072	Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 5) (Famicom 3D System)	Japan		DV 5|Famicom 3D System					bts
+TDRE	4b60c215	131072	Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 8) (Disk Writer) (Famicom 3D System)	Japan		DV 8|Disk Writer|Famicom 3D System					bts
+TDRE	59a1b57c	131072	Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 7) (Famicom 3D System)	Japan		DV 7|Famicom 3D System					bts
+TDRE	a0f93b27	131000	Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 5) (Famicom 3D System)	Japan		DV 5|Famicom 3D System	1988	Nintendo	racing	1	bts
+TDRE	a6a25143	131000	Famicom Grand Prix II - 3D Hot Rally (Japan) (DV 7) (Famicom 3D System)	Japan		DV 7|Famicom 3D System	1988	Nintendo	racing	1	bts
+THSE	10266cdd	131000	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 4)	Japan		DV 4					bts
+THSE	254ffe3b	131072	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 11) (Disk Writer)	Japan		DV 11|Disk Writer					bts
+THSE	29f5b93e	131072	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 6)	Japan		DV 6					bts
+THSE	316d7e72	131072	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 4)	Japan		DV 4					bts
+THSE	525c5bb1	131000	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 11) (Disk Writer)	Japan		DV 11|Disk Writer					bts
+THSE	9c9616b8	131000	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 10)	Japan		DV 10	1987	Nintendo	adventure	1	bts
+THSE	abddec53	131000	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 6)	Japan		DV 6					bts
+THSE	d53903ce	131072	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 10)	Japan		DV 10					bts
+THSE	ed26ab9f	131000	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 13) (Disk Writer)	Japan		DV 13|Disk Writer					bts
+THSE	f106af85	131072	Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 13) (Disk Writer)	Japan		DV 13|Disk Writer					bts
+WILD	058330fe	131000	Bishoujo Control (Japan)	Japan			1990	Wild	shooter	1	

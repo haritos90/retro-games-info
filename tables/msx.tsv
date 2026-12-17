@@ -1,0 +1,900 @@
+code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
+	004976d3	32768	Game Land (Japan)	Japan			1984	Casio			bts
+	00c5d5b5	524288	Hydlide 3 - The Space Memories (Japan)	Japan			1987	T&E Soft	rpg	1	bts
+	00d996ff	32768	Coaster Race (Japan)	Japan			1986	Sony	racing	2	bts
+	0103c767	32768	Champion Kendou (Japan)	Japan							bts
+	01043328	16384	Rise Out from Dungeons (Japan)	Japan			1983	ASCII Corporation	action	4	bts
+	01a24ca7	8192	Oyoide Tango (Japan)	Japan			1985	HAL Laboratory	education	2	bts
+	01a73292	32768	Zexas Limited (Japan)	Japan			1985	DB Soft	shooter	2	bts
+	01ddb68f	16384	Road Fighter (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1985	Konami	racing	1	bts
+	02ae3eda	32768	Nyan Nyan Pro Wrestling (Japan)	Japan			1986	Victor Entertainment			bts
+	02b17e2a	16384	Megalopolis SOS (Japan)	Japan			1983	Compile			bts
+	02dc77e8	8192	Scramble Eggs (Japan)	Japan			1983	Ample Software	action	1	bts
+	02f1997a	32768	Bosconian (Japan)	Japan			1984	Namcot	action	1	bts
+	0304cd28	16384	Flics, Les (France)	France				Microcabin			bts
+	030ddf11	16384	Soukoban (Japan)	Japan			1984	ASCII Corporation	puzzle	1	bts
+	037ba8b7	16384	Candoo Ninja (Japan)	Japan			1983	ASCII Corporation	action	1	bts
+	03dae53c	16384	Comic Bakery (Japan)	Japan			1984	Konami	action	2	bts
+	0427df83	32768	Moai no Hibou (Japan)	Japan			1986	Casio	puzzle	1	bts
+	042ad44d	32768	Bomberman Special (Japan)	Japan			1986	Hudson			bts
+	04b556ef	131072	Gradius (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					bts
+	04e454c5	32768	Heist, The (Japan)	Japan			1985	Comptiq			bts
+	04f7e0b1	16384	Chack'n Pop (Japan)	Japan			1984	Taito	action	1	bts
+	055254e0	16384	Alpha Squadron (Japan)	Japan			1985	Sony	simulation	1	bts
+	057d2790	16384	Cabbage Patch Kids (Japan)	Japan			1984	Konami	platformer	2	bts
+	0599617b	16384	Jump (Japan)	Japan			1985	ASCII Corporation	action	1	bts
+	06a64527	16384	Mouser (Japan)	Japan			1983	IBM	action	2	bts
+	07e85697	16384	Megalopolis SOS (Japan)	Japan			1983	Compile			bts
+	084c5803	131072	Game Master II (Japan)	Japan							bts
+	0859f662	32768	Rambo (Japan)	Japan			1985	Pack In Video		1	bts
+	08c7e406	16384	Konami's Golf (Japan)	Japan			1985	Konami	sports	2	bts
+	08f23b3e	16384	Kung Fu Master (Japan)	Japan			1984	ASCII Corporation	fighting	1	bts
+	09090135	16384	Mr. Do vs Unicorns (Japan)	Japan			1984	Sony	action	2	bts
+	091fe438	32768	Laptick 2 (Japan)	Japan			1986	DB Soft			bts
+	09206bfd	32768	Super Boy II (Korea)	Korea				Zemina	action	1	
+	097e4a7e	32768	Chugaku Hisshu Eibunpo 1 (Japan)	Japan				Stratford CCC	education		ts
+	097f4e4a	16384	Mopiranger (Japan)	Japan				Konami	action	1	bts
+	0a140b27	16384	Boomerang (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	0ad3707d	16384	Bee & Flower (Japan)	Japan				Think Soft	action	1	bts
+	0aec8ddb	8192	Pyramid Warp (Japan)	Japan			1983	T&E Soft	action	1	bts
+	0b3061fc	32768	Moai no Hibou (Korea)	Korea			1986	Casio	puzzle	1	bts
+	0b3ba595	32768	Zaxxon (Japan)	Japan			1985	Philips Export B.V.	shooter	2	bts
+	0b3d975d	32768	Star Soldier (Japan)	Japan			1986	Hudson	shooter	1	bts
+	0b5296f7	16384	Hyper Sports 1 (Japan)	Japan			1984	Konami	sports	1	bts
+	0b65fe4d	8192	Konami's Billiards (Europe)	Europe				Konami	sports	2	bts
+	0b69dd50	32768	Crusader (Japan)	Japan			1985	Pony Canyon			bts
+	0b6c146f	16384	Exerion II - Zorni (Japan)	Japan			1984	Jaleco			bts
+	0bc2c4ac	32768	Bubble Bobble (Korea)	Korea			1990	Clover	platformer	2	
+	0c2da50f	16384	Red Zone (Japan)	Japan			1985	ASCII Corporation	shooter	1	bts
+	0c36f5bd	32768	Super Tripper (Spain)	Spain			1985	Indescomp	platformer	1	bts
+	0c5957aa	16384	Hyper Rally (Japan)	Japan			1985	Konami	racing	1	bts
+	0c7fb621	16384	Exoide-Z (Japan)	Japan			1986	Casio	shooter	1	bts
+	0c989ad1	16384	3-D Golf Simulation (Japan)	Japan							bts
+	0cb78f0e	16384	MSX Baseball II National (Japan)	Japan			1986	Panasoft	sports		bts
+	0d94e7b2	32768	Konami's Boxing (Japan)	Japan			1985	Konami	sports	2	bts
+	0da11df8	32768	Kung Fu Acho (Japan)	Japan			1985	ASCII Corporation	fighting	2	bts
+	0db7132f	262144	Nemesis 3 - The Eve of Destruction (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	bts
+	0db84205	32768	Knightmare - Majou Densetsu (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1986	Konami	shooter	1	bts
+	0deacd48	8192	Mil Caras (Spain)	Spain			1985	Idealogic			bts
+	0e197b49	16384	Yie Ar Kung-Fu (Japan)	Japan			1985	Konami	fighting	1	ts
+	0e3380fe	16384	Konami's Golf (Japan)	Japan							bts
+	0e691c47	131072	Syougun (Japan)	Japan			1987	Nippon Dexter			bts
+	0e89433b	32768	Gyrodine (Japan)	Japan			1986	Taito	shooter	1	bts
+	0e988f0e	32768	Q-bert (Japan)	Japan			1986	Konami	puzzle	2	bts
+	0f22a553	32768	River Raid (Japan)	Japan			1984	Activision	shooter	2	bts
+	0f6418d3	131072	Penguin Adventure (Japan, Europe) (En)	Japan,Europe				Konami	action	1	bts
+	0f8699ba	16384	Jump Land (Japan)	Japan				Microbyte	platformer	1	bts
+	0f9d6f56	32768	Hydlide (Japan)	Japan			1985	T&E Soft	rpg	1	bts
+	0fad4984	32768	Courageous Perseus (Japan)	Japan			1985	Cosmos Computer	rpg	1	bts
+	0fb7df8f	16384	Stepper (Japan)	Japan			1985	ASCII Corporation	action	1	bts
+	0fff4d26	16384	Chack'n Pop (Japan)	Japan				Taito	action	1	bts
+	101db19c	131072	Deep Dungeon II (Japan)	Japan			1988	Scaptrust	rpg		bts
+	103724ad	16384	Kung Fu Master (Japan)	Japan			1984	ASCII Corporation	fighting	1	bts
+	10621440	262144	Sangokushi (Japan)	Japan			1987	Koei	strategy	1	bts
+	106230b8	32768	Guardic (Japan)	Japan				Compile	shooter	1	bts
+	10fc1118	16384	Kung Fu Master (Japan)	Japan			1984	ASCII Corporation	fighting	1	bts
+	112abf34	65536	Super Bioman 4 (Korea)	Korea				Zemina			
+	114198e5	32768	Konami's Mahjong (Japan)	Japan			1984	Konami	puzzle	1	bts
+	11502a96	8192	Hitsuji Yai - Preety Sheep (Japan)	Japan			1984	Hudson			bts
+	11bac0e6	16384	Athletic Ball (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	11de4dfd	32768	Demon Crystal, The (Japan)	Japan			1986	Radio Wave Newspaper Publisher	puzzle	1	bts
+	11e46700	8192	Heavy Boxing (Japan)	Japan			1983	HAL Laboratory	sports	2	bts
+	11eed1c7	16384	Chess (Japan)	Japan				Sony			bts
+	12552a1f	8192	Color Ball (Japan)	Japan			1983	Hudson	action	1	bts
+	126bc4cd	16384	Senjyo (Japan)	Japan			1984	Sony	action	2	bts
+	12be29fc	16384	Karamaru (Japan)	Japan			1984	HAL Laboratory			bts
+	12bfd3a9	131072	F-1 Spirit - The Way to Formula-1 (Japan)	Japan			1987	Konami	racing	1	bts
+	13014324	32768	Basic Lessons 2 (Japan)	Japan							ts
+	1313c0c7	32768	Puzzle Panic (Japan)	Japan			1986	System Soft	puzzle		ts
+	136bba04	16384	Hisya (Japan)	Japan			1985		board		ts
+	13b34548	32768	Super Boy I (Korea)	Korea				Zemina	platformer	1	
+	13b8243c	16384	MSX 21 (Japan)	Japan			1983	ASCII Corporation	board	1	bts
+	140a5965	32768	Arkanoid (Japan)	Japan			1986	Taito	action	1	bts
+	14156258	16384	Becky (Japan)	Japan			1983	MIA	action	1	bts
+	145bb27b	8192	Harapeko Pakkun (Japan)	Japan			1984	ASCII Corporation			bts
+	14811951	65536	Sofia (Japan)	Japan			1988	Dempa Shimbunsha			bts
+	14e2efcc	131072	Final Zone Wolf (Japan)	Japan			1986	Telenet	action	1	bts
+	152bebc2	16384	Trial Ski (Japan)	Japan			1984	ASCII Corporation			bts
+	15471ab9	8192	Jumping Rabbit (Japan)	Japan			1984	MIA			bts
+	1553e408	32768	Beam Rider (Japan)	Japan							bts
+	155768b0	32768	Choplifter (Japan)	Japan				Sony	shooter	1	bts
+	15a0f98a	131072	Animal Land (Japan)	Japan			1987	Enix	puzzle		bts
+	160cfbd2	16384	Game Master (Europe)	Europe				Konami			bts
+	165eae6d	32768	Pay Load (Japan)	Japan			1985	Sony	simulation	1	bts
+	166781b7	32768	Kinnikuman - Muscle Man (Japan)	Japan			1985	Bandai Namco			bts
+	16e7b4be	16384	Ice World (Japan)	Japan			1985	Casio	action	1	bts
+	174f409d	32768	Gunjin Shougi Mars (Japan)	Japan			1986	Toshiba EMI	adventure		bts
+	17683f42	16384	Turmoil (Japan)	Japan			1984	ASCII Corporation	action	1	
+	17b160cb	16384	Hafanuda Koi Koi - Gostop Godori (Japan)	Japan			1984	ASCII Corporation	board		ts
+	187964d3	32768	Mini Golf (Japan)	Japan			1985	Spectravideo	sports		bts
+	18866b57	16384	Kinasai (Japan)	Japan							
+	18ad3380	32768	Shougi Game (Japan)	Japan			1984	Sony	board		bts
+	18db4ff2	16384	Hyper Sports 1 (Japan)	Japan			1984	Konami	sports	1	bts
+	190f4ce5	32768	Topple Zip (Japan)	Japan				Bothtec	shooter	1	bts
+	1932baf6	16384	Space Maze Attack (Japan)	Japan			1983	HAL Laboratory	action	2	bts
+	19ad0167	32768	Mac Attack (Europe)	Europe				Eaglesoft		1	bts
+	19ccbce1	32768	Konami's Boxing (Japan)	Japan			1985	Konami	sports	2	bts
+	1ba6e461	32768	Monster's Fair (Japan)	Japan			1984	Toho Company			bts
+	1bd2c6b3	16384	Computer Pachinko (Japan)	Japan			1984	Sony			bts
+	1c952691	16384	Star Blazer (Japan)	Japan			1985	Sony	action	1	bts
+	1cdb462e	16384	Rotors (Japan)	Japan			1984	ASCII Corporation			bts
+	1d1ec602	131072	Meikyuu Shinwa (Japan)	Japan			1986	HAL Laboratory	action		bts
+	1d27d31f	16384	Mobile-Suit Gundam - Last Shooting (Japan)	Japan			1984	Bandai Namco			bts
+	1dd9b4d9	32768	American Truck (Japan)	Japan			1986	Telenet	racing	2	bts
+	1de36299	16384	Futbol (Spain)	Spain			1985	Philips Interactive Media	sports	2	bts
+	1e48edca	32768	Zexas Limited (Japan)	Japan			1985	DB Soft	shooter	2	bts
+	1e4e5da0	8192	Custar (Japan)	Japan							
+	1ec87e3a	32768	Fa Tetris (Korea)	Korea			1989	FA Soft	puzzle	1	
+	1eeba987	16384	King & Balloon (Japan)	Japan			1984	Namcot	action	1	bts
+	1f5eafc8	32768	Choplifter (Japan)	Japan				Sony	shooter	1	bts
+	1f9bbd9a	32768	Hang-On (Japan)	Japan			1986	Pony Canyon	racing	1	bts
+	1fc65e80	65536	Dawn Patrol (Japan)	Japan			1986	Eaglesoft	simulation		bts
+	1fd18174	16384	Sea Hunter (Europe)	Europe				Spectravideo	shooter	1	bts
+	20143ec7	16384	Angelo (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	201d7691	16384	King's Valley (Japan, Europe) (En)	Japan,Europe				Konami	adventure	1	bts
+	203ef741	32768	Ninja Princess (Japan)	Japan			1986	Pony Canyon			bts
+	213e623b	16384	Mopiranger (Japan)	Japan				Konami	action	1	bts
+	2149c32d	32768	Castle, The (Japan)	Japan			1986	ASCII Corporation	adventure	1	bts
+	21a0b009	16384	Warrior (Japan)	Japan				Telenet	puzzle	2	bts
+	2236ddf6	32768	Rambo (Japan)	Japan			1985	Pack In Video		1	bts
+	22e8b312	16384	Boggy '84 (Japan)	Japan					action	1	bts
+	22f5e82a	16384	Danger X4 (Japan)	Japan			1984	ASCII Corporation			bts
+	22fd4780	16384	Hustle! Chumy (Japan)	Japan			1983	NISSO Corporation	action	1	bts
+	23152fc3	16384	Time Pilot (Japan)	Japan			1983	Konami	shooter	2	bts
+	23260108	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	ts
+	232b1050	32768	Eggerland Mystery (Japan)	Japan			1985	HAL Laboratory	strategy	2	bts
+	236d2ab1	16384	Starship Simulator (Japan)	Japan			1984	ASCII Corporation			bts
+	24851440	16384	High Way Star (Japan)	Japan			1984	Conosis	racing	1	bts
+	24923bdb	16384	Marine Battle (Japan)	Japan			1983	ASCII Corporation	action	1	bts
+	24b3b811	16384	Exerion (Japan)	Japan			1984	Dempa Shimbunsha	shooter	2	bts
+	24b94274	32768	Honkball (Japan)	Japan			1984	Hudson	sports	2	bts
+	2526e568	131072	Dungeon Hunter (Japan)	Japan			1989	ASCII Corporation	action	1	bts
+	25708cfa	32768	Flash Point (Korea)	Korea			1990	Classic Consoles Center			
+	25b70773	32768	Lode Runner (Japan)	Japan			1984	Sony	puzzle	1	bts
+	25e675ea	16384	Battle Cross (Japan)	Japan			1984	Sony	shooter	2	bts
+	25fc11fa	131072	Digital Devil Monogatari Megami Tensei (Japan)	Japan			1987	Telenet			bts
+	25fe441c	8192	Real Tennis (Japan)	Japan			1983	Takara	sports		bts
+	2608c959	131072	A1 Spirit - The Way to Formula-1 (Japan)	Japan			1987	Konami	racing	2	bts
+	26119f0a	8192	Space Trouble (Japan)	Japan			1984	Panasoft	action	2	bts
+	268cc301	16384	MSX Derby (Japan)	Japan			1983	ASCII Corporation	sports	2	bts
+	269f079f	16384	Gomok Narabe - Omo Go (Japan)	Japan			1984	Toshiba EMI			bts
+	26e34f05	131072	Fairy Land Story, The (Japan)	Japan			1987	Hot-B			bts
+	27b78cb3	16384	Queen's Golf (Japan)	Japan			1984	ASCII Corporation	simulation	2	bts
+	27fd8f9a	131072	Deep Dungeon (Japan)	Japan			1988	Scaptrust	rpg		bts
+	28277362	32768	Chess Game, The (Europe)	Europe				Eaglesoft	board		bts
+	2829a061	16384	Konami's Ping-Pong (Japan)	Japan			1985	Konami	sports	2	bts
+	2836cd86	8192	Yab Yum (Netherlands)	Netherlands			1985	Gerritsen, Tom			ts
+	28a7cebc	32768	Twin Hammer (Europe)	Europe				Best	arcade	2	ts
+	29314400	16384	Telebunnie (Japan)	Japan			1983	ASCII Corporation			bts
+	2a285706	32768	Issunhoushi No Donnamondai (Japan)	Japan			1987	Casio			bts
+	2a28ff97	32768	Ninja Jajamaru-kun (Japan)	Japan			1986	Jaleco	action	2	bts
+	2a74e34c	49152	Westen House (World) (v1.2)	World	v1.2						
+	2a8bbb4d	131072	Magnum Prohibition 1931 (Japan)	Japan			1988	Toshiba EMI			bts
+	2aba2253	32768	King & Balloon (Japan)	Japan			1984	Namcot	action	1	bts
+	2afbf7d1	16384	Nessen Koushiyen (Japan)	Japan			1984	Casio	sports		bts
+	2b5cb04e	32768	Rally-X (Japan)	Japan			1984	Namco	racing	1	bts
+	2b6cc569	131072	Yume Tairiku Adventure (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					bts
+	2c2020a0	131072	Gate of Labyrinth (Japan)	Japan			1987	Dempa Shimbunsha	rpg	1	bts
+	2c2b8a0e	16384	Exchanger (Japan)	Japan			1983	ASCII Corporation			bts
+	2c2f5b6c	32768	Magical Kid Wiz (Japan)	Japan			1986	Sony	adventure	1	bts
+	2cb24473	16384	Pitfall! (Japan)	Japan			1984	Activision	platformer	1	bts
+	2d93f9cc	131072	Game Master II (Japan)	Japan			1988	Konami	sports	2	bts
+	2d97d2bd	16384	Exoide-Z (Japan)	Japan			1986	Casio	shooter	1	bts
+	2de725a3	16384	Battleship Clapton II (Japan)	Japan			1984	T&E Soft	shooter	1	bts
+	2e1b3dd4	16384	A.E. (Japan)	Japan			1983	Toshiba EMI	shooter	1	bts
+	2e1be8b6	16384	Tetra Horror (Japan)	Japan			1984	Spectravideo	platformer	1	bts
+	2eff15e7	16384	Pingball Maker (Japan)	Japan				Colpax	arcade	2	ts
+	2f72b1e3	16384	Alibaba and 40 Thieves (Japan)	Japan				Sony	action	2	bts
+	2f75e79c	32768	Championship Lode Runner (Japan)	Japan			1985	Sony Computer Entertainment	strategy	1	bts
+	2f8065eb	131072	Meikyuu Shinwa (Japan)	Japan			1986	HAL Laboratory	action		bts
+	2faf6e26	32768	Haunted Boynight (Japan)	Japan			1986	Casio	action	1	bts
+	2fc1d75b	16384	River Raid (Japan)	Japan			1984	Activision	shooter	2	bts
+	303187f5	16384	Car Fighter (Japan)	Japan			1985	Casio	racing	1	bts
+	309d996c	131072	Mugen Senshi Valis - The Fantasm Soldier (Japan)	Japan			1986	Telenet			bts
+	309f886b	32768	Mole Mole 2 (Japan)	Japan			1987	Cross Media Soft	puzzle	1	bts
+	314728c3	16384	Fairy (Japan)	Japan			1985	ASCII Corporation	action	1	bts
+	3254017e	16384	Super Drinker (Japan)	Japan			1983	Ample Software	action	1	bts
+	329987bc	262144	Nemesis 3 - The Eve of Destruction (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	bts
+	32ab8b20	32768	Lode Runner II (Japan)	Japan			1985	GT Interactive Software Corp.	platformer		bts
+	32aba4e3	131072	Nemesis 2 (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	
+	33056633	8192	Roger Rubbish (Europe)	Europe				Spectravideo	shooter	1	bts
+	3345caef	16384	Pillbox (Japan)	Japan			1983	Magic Software			bts
+	336fdcd9	8192	Balance (Japan)	Japan				HAL Laboratory	education	4	bts
+	33700744	32768	Dungeon Master (Japan)	Japan			1986	FTL Games			bts
+	338491f5	32768	Casio Worldopen (Japan)	Japan			1985	Casio			bts
+	33b9968c	32768	Panther (Japan)	Japan			1986	Irem	shooter	1	bts
+	3424a220	32768	Kick It (Japan)	Japan				HAL Laboratory	strategy	1	bts
+	350ae107	32768	Hole in One Professional (Japan)	Japan			1986	HAL Laboratory	sports	2	bts
+	353dd532	32768	Zaxxon (Japan)	Japan			1985	Philips Export B.V.	shooter	2	bts
+	367d385e	131072	Digital Devil Monogatari Megami Tensei (Japan)	Japan			1987	Telenet			bts
+	369cb84e	16417	Exerion (Japan)	Japan			1984	Dempa Shimbunsha	shooter	2	bts
+	36a08e0b	16384	Iriegas (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	36fc4792	16384	Bee & Flower (Japan)	Japan				Think Soft	action	1	bts
+	374b63c9	16384	Boogie Woogi Jungle (Japan)	Japan			1985	Ample Software			bts
+	377fefef	16384	Telebunnie (Japan)	Japan			1983	ASCII Corporation			bts
+	3794a648	32768	Castle Excellent (Japan)	Japan			1986	ASCII Corporation	adventure	1	bts
+	37b55d09	32768	Formation Z (Japan)	Japan			1985	Nippon Dexter	shooter	2	bts
+	37b5d39b	32768	Super Bubble Bobble (Korea)	Korea			1988	Zemina	platformer	2	
+	3827a473	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	ts
+	387c1de7	131072	Dragon Slayer Jr. - Romancia (Japan)	Japan			1987	Nihon Falcom	action	1	bts
+	38a00d1b	32768	Arkanoid (Japan)	Japan				Taito	action	1	bts
+	38cb690b	16384	Hyper Olympic 2 (Japan)	Japan			1984	Konami	sports	2	bts
+	38f04741	32768	Goonies, The (Japan)	Japan			1986	Konami	action	1	bts
+	39886593	32768	Elevator Action (Japan)	Japan			1985	Nidecom	platformer	1	bts
+	399fd445	32768	Coaster Race (Japan)	Japan			1986	Sony	racing	2	bts
+	39e6ff25	8192	Crazy Train (Japan)	Japan			1983	Sony	strategy	2	bts
+	3a442408	32768	Konami's Boxing (Japan)	Japan			1985	Konami	sports	2	bts
+	3a550788	16384	Indian no Bouken (Japan)	Japan			1984		action	1	bts
+	3aa33a30	262144	Nobunaga no Yabou - Zenkoku Ban (Japan)	Japan			1987	Koei	strategy	1	bts
+	3b4ed316	32768	Alien 8 (Japan)	Japan				Nippon Dexter	action	1	bts
+	3b702e9a	16384	Mappy (Japan)	Japan			1984	Bug-Byte Software	platformer	1	bts
+	3c749758	32768	Dig Dug (Japan)	Japan			1984	Namco	action	2	bts
+	3c7f3767	32768	Oil's Well (Japan)	Japan			1985	Sierra On-Line	action	2	bts
+	3ca757d0	32768	Brother Adventure (Korea)	Korea			1987	Zemina	action	2	
+	3cf16a16	16384	Danger X4 (Japan)	Japan			1984	ASCII Corporation			bts
+	3d78462c	32768	Tension (Spain)	Spain			1988	System 4	platformer	1	bts
+	3d8d0f4b	16384	Angelo (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	3ddcac18	16384	Monkey Academy (Japan)	Japan				Konami	education	2	bts
+	3ddcb524	131072	Aliens - Alien 2 (Japan)	Japan			1987	Square			bts
+	3e14b585	32768	Sparkie (Japan)	Japan			1983		action	2	bts
+	3e96d005	131072	Fantasy Zone (Japan)	Japan			1986	Pony Canyon	shooter	1	bts
+	3ee454b0	16384	Alcazar - The Forgotten Fortress (Japan)	Japan			1985	Activision	adventure		bts
+	3f042540	16384	Pairs (Japan)	Japan			1983	ASCII Corporation	puzzle	2	bts
+	3f0db564	8192	Car-Race (Japan)	Japan			1983	Ample Software	racing		bts
+	3f200491	16384	Konami's Ping-Pong (Japan)	Japan			1985	Konami	sports	2	bts
+	3f534824	32768	Cosmo-Explorer (Japan)	Japan			1985	Sony			bts
+	404a023c	16384	Space Walk (Europe)	Europe				Mastertronic	action	1	bts
+	4088efaa	16384	Casio Pachinko-U.F.O. (Japan)	Japan			1984	Casio			bts
+	4098d71d	8192	Mr. Do (Japan)	Japan				Colpax	action		bts
+	40afef74	32768	Crusader (Japan)	Japan			1985	Pony Canyon			bts
+	40d3889f	32768	Okami no Su (Japan)	Japan			1984	Pony Canyon	adventure	1	bts
+	40df2723	16384	Renju & Ojama Dogs (Japan)	Japan			1985	Pony Canyon			ts
+	40e2f32a	16384	Midway (Japan)	Japan			1983	Magic Software			bts
+	40eef5cd	16384	Queen's Golf (Japan)	Japan			1984	ASCII Corporation	simulation	2	bts
+	414d29bc	8192	Mr. Chin (Japan)	Japan			1984	HAL Laboratory	platformer	1	bts
+	41a86301	16384	Final Justice (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	42262bd4	32768	Batten Tanuki no Daibouken (Japan)	Japan				Tecno Soft	action	1	
+	425e0d34	32768	Zanac (Japan)	Japan			1986	Pony Canyon	shooter	1	bts
+	427b3f14	131072	Senjo no Ookami (Japan)	Japan			1987	ASCII Corporation	shooter	2	bts
+	430e5789	16384	Rock'n Bolt (Japan)	Japan			1985	Pony Canyon	platformer	1	bts
+	436c3f29	16384	Pillbox (Japan)	Japan			1983	Magic Software			bts
+	4474ca21	16384	Butam Pants (Japan)	Japan			1983	HAL Laboratory	action	2	bts
+	44aa5422	131072	Marchen Veil I (Japan)	Japan			1986	System Sacom			bts
+	45042115	49152	Westen House (World) (Pt) (v1.3.1)	World	v1.3.1						
+	452556ce	16384	Roger Rubbish (Europe)	Europe				Spectravideo	shooter	1	bts
+	453bcd36	32768	Zaider - Battle of Peguss (Japan)	Japan			1986	Cosmos Computer	shooter		bts
+	4579ce12	16384	Star Command (Japan)	Japan			1983	Strategic Simulations			bts
+	464e7594	16385	Boogie Woogi Jungle (Japan)	Japan			1985	Ample Software			bts
+	4651ffd0	16384	Crazy Bullet (Japan)	Japan			1983	ASCII Corporation			bts
+	46f5e571	32768	Green Beret (Europe)	Europe				Konami	shooter	1	bts
+	4725206f	32768	Mobile-Suit Gundam - Last Shooting (Japan)	Japan			1984	Bandai Namco			bts
+	47273220	65536	Cross Blaim (Japan)	Japan			1986	DB Soft	action	1	bts
+	47bef309	32768	Druaga no Tou (Japan)	Japan			1986	Namcot	rpg		bts
+	47ec57da	131072	Dynamite Bowl (Japan)	Japan			1987	Toshiba EMI	sports	5	bts
+	483eddcc	16384	Suparobo (Japan)	Japan			1984	Spectravideo	action	2	bts
+	48e7212c	32768	Hang-On (Japan)	Japan			1986	Pony Canyon	racing	1	bts
+	48e9d13b	8192	Mars II (Japan)	Japan				Nagi-P Soft	shooter	1	ts
+	491c6af0	8192	Super Snake (Japan)	Japan			1983	HAL Laboratory	action	1	bts
+	4980ffac	8192	Galaxian (Japan)	Japan			1984	Bug-Byte Software	shooter	1	bts
+	49f5478b	131072	Dragon Quest (Japan)	Japan			1986	Square Enix	rpg	1	bts
+	4a44bf23	32768	Snake It (Europe)	Europe				Aackosoft	action	1	bts
+	4a45cbc0	8192	Space Maze Attack (Japan)	Japan			1983	HAL Laboratory	action	2	bts
+	4a4f3084	16384	Flappy - Limited 85 (Japan)	Japan			1985	DB Soft	action	1	bts
+	4aa97644	32768	Iga Ninpouten 2 - Small Ninja 2 (Japan)	Japan			1986	Casio	action	1	bts
+	4b162065	65536	Flight Deck (Japan)	Japan			1986	Aackosoft			bts
+	4b2aa972	8192	Butam Pants (Japan)	Japan			1983	HAL Laboratory	action	2	bts
+	4b61ae91	262144	Nemesis 3 - The Eve of Destruction (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	bts
+	4c738b64	32768	Spelunker (Japan)	Japan				Brøderbund Software	action	1	bts
+	4d105f57	32768	Hades no Monsho (Japan)	Japan			1986	Casio	action	1	bts
+	4d44255f	131072	Nemesis (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	bts
+	4d884352	131072	King Knight (Japan)	Japan			1986	Square			bts
+	4dfcc009	131072	Nemesis (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	bts
+	4e20d256	32768	10-Yard Fight (Japan)	Japan			1986	Irem	sports	2	bts
+	4ead5098	262144	Genghis Khan (Japan)	Japan			1988	Koei	strategy	1	bts
+	4ef7c4e7	32768	Alpha Roid (Japan)	Japan			1986	Pony Canyon			bts
+	4faccae0	131072	Mitsumega Toohru - Three-Eyed One Comes Here, The (Japan)	Japan			1989	Natsume	adventure		bts
+	4fd4f778	32768	Arkanoid (Japan)	Japan			1986	Taito	action	1	bts
+	4ff88059	16384	Exa Innova (Japan)	Japan			1984	Sony	shooter	2	bts
+	500d112d	32768	Kinnikuman - Muscle Man (Japan)	Japan			1985	Bandai Namco			bts
+	50475a7c	32768	Blagger MSX (Europe) (Converted from Tape)	Europe		Converted from Tape	1986	Alligata Software	action	1	b
+	505acae7	32768	Pac-Man (Japan)	Japan			1984	Bug-Byte Software	action	2	bts
+	50bb1930	32768	Computer Nyuumon - Computer Lessons (Japan)	Japan							bts
+	5130c27b	32768	Wonder Boy (Japan)	Japan			1986	Hudson			bts
+	51445292	16385	Car-Race (Japan)	Japan			1983	Ample Software	racing		bts
+	51727e48	16384	Iga Ninpouten - Small Ninja (Japan)	Japan			1985	Casio	action	1	bts
+	519be53e	262144	Fandom Library #1 (Japan)	Japan							ts
+	5312db08	16384	Casio Daishogai Keiba - Exciting Jockey (Japan)	Japan			1984	Casio			
+	53236741	16384	Iriegas - Theseus (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	53b87deb	32768	Skooter (Japan)	Japan				Eaglesoft			bts
+	53c25b6b	262144	Fandom Library #2 (Japan)	Japan							ts
+	54a8bf3c	16384	Sweet Acorn (Japan)	Japan			1985	Nidecom	action	1	bts
+	54f84047	32768	Sky Galdo (Japan)	Japan			1986	Magical Zoo			bts
+	5506bf9b	16384	Choro Q (Japan)	Japan			1984	Taito	action	1	bts
+	558a09f6	16384	Pooyan (Japan)	Japan			1985	Hudson	shooter	2	bts
+	56200fef	16384	Roller Ball (Japan)	Japan			1984	HAL Laboratory	arcade	1	bts
+	56bd8018	16384	Ninjya Kage (Japan)	Japan			1984		action	1	bts
+	56ec7bbf	16384	Flappy (Japan)	Japan			1985	DB Soft	puzzle	1	bts
+	571f12fb	16384	Danger X4 (Japan)	Japan			1984	ASCII Corporation			bts
+	5747e69d	16384	Protector, The (Japan)	Japan			1985	Pony Canyon			bts
+	5780acfd	16384	Cosmo (Japan)	Japan			1984	ASCII Corporation			bts
+	57e1221c	32768	J.P. Winkle (Japan)	Japan			1986	ASCII Corporation			bts
+	57efca5a	32768	Bouken Roman - Dota (Japan)	Japan			1986	System Soft			bts
+	58670a22	16384	Sweet Acorn (Japan)	Japan			1985	Nidecom	action	1	bts
+	5876a372	32768	Knightmare - Majou Densetsu (Japan)	Japan			1986	Konami	shooter	1	ts
+	589ce03e	16384	Tawara-kun (Japan)	Japan			1984	ASCII Corporation			bts
+	58ea53b9	32768	Konami's Soccer (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1985	Konami	sports	2	bts
+	5958f98c	16384	Front Line (Japan)	Japan			1984	Electric Software	action	1	bts
+	599aa9ac	32768	Thexder (Japan)	Japan			1986	Game Arts	platformer	1	bts
+	5a009c55	16384	Pitfall! (Japan)	Japan			1984	Activision	platformer	1	bts
+	5a0b8739	32768	Koneko no Daibouken - Catboy (Japan)	Japan			1986	Casio			bts
+	5a141c44	16384	King's Valley (Japan, Europe) (En)	Japan,Europe				Konami	adventure	1	bts
+	5a23f1ee	16384	Glider (Japan)	Japan			1985	Soft Dorothy Software			bts
+	5aa63a76	16384	Dorodon (Japan)	Japan			1984	UPL	action	1	bts
+	5b33e583	16384	Scope On - Fight in Space (Japan)	Japan			1983	ASCII Corporation			bts
+	5baacb31	16384	Anty (Japan)	Japan			1984	Bothtec	action	1	bts
+	5bb30e2b	16384	Game Master (Europe)	Europe				Konami			bts
+	5bd60572	16384	Hole in One (Japan)	Japan			1984	HAL Laboratory	simulation	2	bts
+	5c187cf7	8192	Flash Splash (Japan)	Japan			1984	Toshiba EMI	action	3	bts
+	5c808e73	32768	Eagle Fighter (Japan)	Japan			1985	Casio	action	1	bts
+	5c9d8f62	131072	Wing Man 2 (Japan)	Japan			1987	Enix	adventure	1	bts
+	5cfc6700	16384	Comecocos (Spain)	Spain				Planeta DeAgostini Interactive	action		bts
+	5d284ea6	16384	D-Day (Japan)	Japan			1984	O3 Entertainment	action		bts
+	5d6655c5	32768	Hanafuta (Japan)	Japan			1984	Toshiba EMI	board		bts
+	5d88275f	16384	Golf Game (Japan)	Japan			1983	ASCII Corporation	sports		bts
+	5dc45624	262144	Super Laydock - Mission Striker (Japan)	Japan			1987	T&E Soft	shooter	2	bts
+	5eac55df	131072	Golvellius (Japan)	Japan			1987	Compile	action	1	bts
+	5f1f9288	16384	Boomerang (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	5f2fe556	16384	Saurus Land (Japan)	Japan				Colpax	action		bts
+	5f74ae0e	32768	Grog's Revenge (Japan)	Japan			1985	Comptiq	racing	2	bts
+	6031a583	32768	City Connection (Japan)	Japan			1986	Jaleco	racing	2	bts
+	60355c9e	16384	Swing (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	60a8927b	8192	Step Up (Japan)	Japan			1983	Toshiba EMI	action	2	bts
+	6135bd9a	16384	Mopiranger (Japan)	Japan				Konami	action	1	bts
+	61704513	32768	Thexder (Japan)	Japan			1986	Game Arts	platformer	1	bts
+	61726be4	16384	Konami's Tennis (Japan)	Japan			1984	Konami	sports	2	bts
+	61b33748	16384	MSX Rugby (Japan)	Japan			1985	Panasonic	sports	2	bts
+	61ea6742	16384	Janka (Japan)	Japan			1985	Uchudo			bts
+	61f41bcd	32768	Green Beret (Europe)	Europe				Konami	shooter	1	bts
+	625c3689	32768	City Connection (Japan)	Japan			1986	Jaleco	racing	2	bts
+	626132ae	32768	Bosconian (Japan)	Japan			1984	Namcot	action	1	bts
+	627bdcd6	16384	King's Valley (Japan, Europe) (En)	Japan,Europe				Konami	adventure	1	bts
+	628f033d	16384	Machinegun Joe vs The Mafia (Japan)	Japan			1984	Hudson	action		bts
+	63084e71	49152	Confused (Europe)	Europe				Eaglesoft	puzzle	1	bts
+	63413493	16384	Rally-X (Japan)	Japan			1984	Namco	racing	1	bts
+	637f0494	65536	Batman (Japan)	Japan			1986	Sunsoft	action	1	bts
+	6408ed24	32768	Super Soccer (Japan)	Japan			1985	Sony	sports	2	bts
+	64283863	32768	Zoom 909 (Japan)	Japan			1985	SEGA			bts
+	64853262	8192	Video Hustler (Japan)	Japan			1984	Konami	sports	2	bts
+	6498865f	32768	Gojira-kun (Japan)	Japan			1985	Toho Company	puzzle	1	bts
+	64d2df7c	131072	F-1 Spirit - The Way to Formula-1 (Japan)	Japan			1987	Konami	racing	1	bts
+	652d0e39	32768	Doki Doki Penguin Land (Japan)	Japan			1985	Pony Canyon	action	2	bts
+	6554c0c5	32768	Strange Loop (Japan)	Japan			1987	Nippon Dexter	adventure	1	bts
+	6567f14d	16384	Jyan Friend (Japan)	Japan			1984	Taito			bts
+	65b34072	16384	Choro Q (Japan)	Japan			1984	Taito	action	1	bts
+	6641c97a	16384	D-Day (Japan)	Japan			1984	O3 Entertainment	action		bts
+	6686c84e	32768	Champion Pro Wrestling (Japan)	Japan			1985	Pony Canyon	sports	2	bts
+	66aadfa8	32768	Super Golf (Japan)	Japan			1985	Sony	sports	2	bts
+	6786a7ee	16384	Mr. Do's Wild Ride (Japan)	Japan							bts
+	67ab6f8f	16384	Champion Soccer (Japan)	Japan			1985	SEGA	sports	2	bts
+	67bf8337	131072	Black Onyx II, The - Search for the Fire Crystal (Japan)	Japan			1986	ASCII Corporation	rpg	1	bts
+	6824e45d	16384	MSX Soccer (Japan)	Japan			1985	Panasonic	sports	2	bts
+	68fe9580	65536	Pinball Blaster (Europe)	Europe				Eurosoft	arcade	1	bts
+	691c0503	16384	Exchanger (Japan)	Japan			1983	ASCII Corporation			bts
+	69367e10	32768	Kage no Densetsu - Legend of Kage, The (Japan)	Japan			1986	Nidecom			bts
+	6936c965	16384	Computer Othello (Japan)	Japan			1984	Nintendo			bts
+	69405f96	16384	Con-Dori (Japan)	Japan			1983	Cross Talk			bts
+	69dc9f85	32768	Hang-On (Japan)	Japan			1986	Pony Canyon	racing	1	bts
+	69ecb2ed	16384	Gokiburi Daisakusen - Bug Bomb (Japan)	Japan			1983	Magic Software			bts
+	6a2e3726	32768	Rambo (Japan)	Japan			1985	Pack In Video		1	bts
+	6a30c707	131072	Karuizawa (Japan)	Japan			1986	Enix		1	bts
+	6a515349	32768	Dragon Slayer (Japan)	Japan			1985	Square	rpg	1	bts
+	6a603b8c	131072	Haja No Fuin (Japan)	Japan			1987	Kogado Software Products	action		bts
+	6a6d37cf	16384	Rise Out from Dungeons (Japan)	Japan			1983	ASCII Corporation	action	4	bts
+	6a8e56e1	16384	Konami's Baseball (Japan)	Japan			1984	Konami	sports	2	bts
+	6a8ed770	16384	Computer Othello (Japan)	Japan			1984	Nintendo			bts
+	6aa7cbe0	16384	Banana (Japan)	Japan			1984	Victor Entertainment	puzzle	1	bts
+	6aebb9d3	32768	Guardic (Japan)	Japan				Compile	shooter	1	bts
+	6b63047c	32768	Thunderbolt (Japan)	Japan			1986	Pixel	rpg	1	bts
+	6b739c93	16384	Antarctic Adventure (Europe)	Europe				Konami	action	1	bts
+	6c366b32	32768	Dunk Shot (Japan)	Japan			1986	HAL Laboratory			bts
+	6d1b1ee1	32768	Bubble Bobble (Korea)	Korea			1990	Clover	platformer	2	
+	6d2b3e0c	32768	Penguin-kun Wars (Japan)	Japan			1985	ASCII Corporation	sports	1	bts
+	6d81d863	16384	Nyorols (Japan)	Japan			1983	MIA	action		bts
+	6db125d7	8192	Balance (Japan)	Japan				HAL Laboratory	education	4	bts
+	6e19c254	16384	Exoide-Z (Japan)	Japan			1986	Casio	shooter	1	bts
+	6e57f290	16384	Jet Set Willy (Japan)	Japan				Software Projects	platformer	1	bts
+	6e742024	32768	Macross (Japan)	Japan			1985	Bothtec	action		bts
+	6ed06ee5	32768	Galaga (Japan)	Japan			1984	Bug-Byte Software	shooter	2	bts
+	6ef086eb	65536	Mashou no Tachi Goblin (Japan)	Japan			1987	Pony Canyon	action	1	bts
+	6f05e6bf	32768	Champion Kendou (Japan)	Japan			1986	Pony Canyon			bts
+	6f172cd8	32768	Pipi (Japan)	Japan			1985	Nippon Dexter	action		bts
+	6fd42785	32768	Yie Ar Kung-Fu II - The Emperor Yie-Gah (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					bts
+	6fd70773	16384	Pai Panic (Japan)	Japan			1983	ASCII Corporation			bts
+	6fde5bca	32768	Dam Busters, The (Japan)	Japan			1985	Comptiq			bts
+	70113f76	16384	Break Out (Japan)	Japan			1983	ASCII Corporation	action	1	bts
+	704ec575	65536	Toobin (Europe)	Europe				Domark	sports		bts
+	70a0cb2c	16384	F16 Fighting Falcon (Japan)	Japan			1985	ASCII Corporation	simulation	2	bts
+	70c79a87	16384	Back Gammon (Japan)	Japan			1985	Atari			bts
+	70e679c3	32768	Yie Ar Kung-Fu II - The Emperor Yie-Gah (Japan)	Japan			1985	Konami	fighting	2	bts
+	711a7a6e	32768	Dam Busters, The (Japan)	Japan			1985	Comptiq			bts
+	71309c8f	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	ts
+	716dc9af	32768	Alpha Roid (Japan)	Japan			1986	Pony Canyon			bts
+	7179a4bd	16384	Actman (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	7185f5e8	16384	Wrangler (Spain)	Spain			1985	Sony	action		bts
+	71c59868	16384	Pitfall II - Lost Caverns (Japan)	Japan			1985	Activision	platformer	1	bts
+	71e6605f	16384	Yellow Submarine (Japan)	Japan			1987	TAKERU	action	2	ts
+	71e94fce	524288	R-Type (Japan)	Japan			1988	Irem	shooter	1	bts
+	71edc580	16384	Frogger (Japan)	Japan			1983	Konami	action	2	bts
+	729d2540	32768	Shout Match (Japan)	Japan			1987	Victor Entertainment			bts
+	72ddb449	32768	Night Shade (Japan)	Japan			1985	Nippon Dexter	adventure	1	bts
+	72eb9d0e	131072	Mirai - Future (Japan)	Japan			1987	XAIN Soft	rpg	1	bts
+	7382f3ac	16384	Jyankyo (Japan)	Japan			1984	Hudson	board		bts
+	73d0ce5a	16384	Mopiranger (Japan)	Japan				Konami	action	1	bts
+	73f1e939	16384	Color Ball (Japan)	Japan			1983	Hudson	action	1	bts
+	7411c6f2	16384	Pine Applin (Japan)	Japan			1984	ZAP	platformer	1	bts
+	74560bbd	32768	Formation Z (Japan)	Japan			1985	Nippon Dexter	shooter	2	bts
+	74af0726	16384	Comet Tail (Japan)	Japan			1983	ASCII Corporation			bts
+	74bc8295	32768	Konami's Soccer (Japan)	Japan			1985	Konami	sports	2	bts
+	74d6a1b1	32768	Magical Kid Wiz (Japan)	Japan			1986	Sony	adventure	1	bts
+	75cbb75d	16384	Hyper Rally (Japan)	Japan			1985	Konami	racing	1	bts
+	77b3b0b9	16384	Zenji (Japan)	Japan			1984	Pony Canyon	strategy	1	bts
+	785fa4cc	32768	Beach-Head (Europe)	Europe				Eaglesoft		2	bts
+	7867d044	32768	Police Story, The (Japan)	Japan			1985	Pony Canyon			bts
+	788637d5	131072	Robo Wres 2001 (Japan)	Japan			1987	Micronet	sports	2	bts
+	790d5335	262144	Fandom Library #3 (Japan)	Japan							bts
+	7914f7a6	16384	Tatica (Japan)	Japan			1984	Mass Tael			bts
+	795c7aa1	32768	Back to the Future (Japan)	Japan			1985		action	1	bts
+	798fa044	16384	Roller Ball (Japan)	Japan			1984	HAL Laboratory	arcade	1	bts
+	79bc12b2	8192	Super Billiards (Japan)	Japan			1983	HAL Laboratory	sports	2	bts
+	7abefd3d	16384	Exerion (Japan)	Japan			1984	Dempa Shimbunsha	shooter	2	bts
+	7b1acdea	16384	Athletic Land (Japan)	Japan			1984	Konami	platformer	2	bts
+	7b2ef621	16384	Fire Rescue (Japan)	Japan			1984	Kuma Computers	action	1	bts
+	7b5282e4	16384	Midnight Building (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	7bc61bd5	32768	Midnight Brothers (Japan)	Japan			1986	Sony			bts
+	7c3d7dea	32768	Dig Dug (Japan)	Japan			1984	Namco	action	2	bts
+	7d558b04	16384	Senjyo (Japan)	Japan			1984	Sony	action	2	bts
+	7dc880eb	32768	Anaza - Kaleidoscope Special (Japan)	Japan			1987	Hot-B	shooter	1	bts
+	7e558b9e	16384	Slapshot (Spain)	Spain			1985	Anirog	sports	2	bts
+	7efde800	32768	Wreck, The (Europe)	Europe				Electric Software	action	1	bts
+	7f95533c	32768	Zanac (Japan)	Japan			1986	Pony Canyon	shooter	1	bts
+	7faf00c0	16384	Sasa (Japan)	Japan			1983	ASCII Corporation			bts
+	7fdf81e9	32768	Attack Four Volley Ball (Japan)	Japan			1986	Pax Softonica			bts
+	7ff117f9	32768	Keystone Kapers (Japan)	Japan			1984	Pony Canyon	action	1	bts
+	8005a9ba	16384	Fire Rescue (Japan)	Japan			1984	Kuma Computers	action	1	bts
+	803cc690	262144	Sangokushi (Japan)	Japan			1987	Koei	strategy	1	bts
+	80495007	16384	Iriegas - Theseus (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	8076fec6	262144	Dragon Quest II (Japan)	Japan			1988	Enix	rpg	1	bts
+	8099f5c7	32768	Yie Ar Kung-Fu II - The Emperor Yie-Gah (Japan)	Japan			1985	Konami	fighting	2	bts
+	80a831e1	32768	Hyper Sports 3 (Japan)	Japan			1985	Konami	sports	2	bts
+	824ae486	32768	Block Hole (Korea)	Korea			1990	Zemina	puzzle	2	
+	827038a2	16384	Magical Tree (Japan)	Japan			1984	Konami	action	2	bts
+	8273fd0e	16384	Sinbad (Japan)	Japan			1986	Atlantis Software	action	1	bts
+	827919e4	524288	R-Type (Japan)	Japan			1988	Irem	shooter	1	bts
+	82b8f501	16384	Pass Ball (Japan)	Japan			1983	ASCII Corporation			bts
+	82dddc34	32768	Le Mans 2 (Europe)	Europe				Electric Software	simulation	1	bts
+	82e47a43	16384	Robofrog (Japan)	Japan			1985	Mass Tael	puzzle	2	ts
+	8334b431	16384	Blockade Runner (Japan)	Japan			1984	Toshiba EMI	action	1	bts
+	83b8d8f3	16384	Circus Charlie (Japan) (En) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1984	Konami	platformer	2	
+	83d44b03	16384	Gojira vs 3 Daikaijuu (Japan)	Japan			1984	Bandai Namco			bts
+	8414ea0e	32768	Zanac (Japan) (v2)	Japan	v2		1986	Pony Canyon	shooter	1	bts
+	847fc6e2	32768	Albatros (Japan)	Japan			1986	Telenet			bts
+	851ba4bb	16384	Final Justice (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	855ca028	16384	Mini Golf (Japan)	Japan			1985	Spectravideo	sports		bts
+	85ac5626	32768	Erika (Japan)	Japan			1987	Jast	adventure	1	bts
+	85f4767b	8192	Battleship Clapton II (Japan)	Japan			1984	T&E Soft	shooter	1	bts
+	86731751	16384	Hole in One (Japan)	Japan			1984	HAL Laboratory	simulation	2	bts
+	867ba302	32768	Tear of Nile (Japan)	Japan			1986	Victor Entertainment			bts
+	86ccf417	32768	Macross (Japan)	Japan			1985	Bothtec	action		bts
+	86ea609d	16384	Balance (Japan)	Japan				HAL Laboratory	education	4	bts
+	86f902a9	32768	Thunder Ball (Japan)	Japan			1985	ASCII Corporation			bts
+	874e59fb	32768	Volguard (Japan)	Japan			1985	DB Soft	shooter	1	bts
+	87824af6	16384	Starship Simulator (Japan)	Japan			1984	ASCII Corporation			bts
+	879e6ddb	32768	10-Yard Fight (Japan)	Japan			1986	Irem	sports	2	bts
+	87dcd309	262144	Dragon Slayer IV - Drasle Family (Japan)	Japan			1987	Nihon Falcom	action	1	bts
+	8801b31e	65536	Break In (Japan)	Japan			1987	The Bytebusters	action	1	bts
+	88250e5d	32768	Flicky (Japan)	Japan			1985	Micronet	platformer	1	bts
+	8856961d	32768	Galaga (Japan)	Japan			1984	Bug-Byte Software	shooter	2	bts
+	892266ca	32768	Wonder Boy (Japan)	Japan			1986	Hudson			bts
+	895cb183	16384	Tawara-kun (Japan)	Japan			1984	ASCII Corporation			bts
+	89f7fb19	16384	Galaga (Japan)	Japan			1984	Bug-Byte Software	shooter	2	bts
+	8a12ec4f	16384	Yie Ar Kung-Fu (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1985	Konami	fighting	1	bts
+	8a2c11da	16384	Moon Landing (Japan)	Japan			1983	ASCII Corporation	simulation		bts
+	8aebddd2	16384	Super Pachinko (Japan)	Japan				Colpax			bts
+	8c2f2c59	32768	Magical Kid Wiz (Japan)	Japan			1986	Sony	adventure	1	bts
+	8c30be94	16385	Kung Fu Taigun (Japan)	Japan			1985	Toshiba EMI			bts
+	8c7a7435	32768	Stone of Wisdom, The (Japan)	Japan			1986	Casio			bts
+	8ca4cd58	32768	Professional Baseball (Japan)	Japan			1986	Tecnopolis Soft	sports		bts
+	8cf0e6c0	131072	Bomber King (Japan)	Japan			1988	Hudson			bts
+	8d632577	16384	Front Line (Japan)	Japan			1984	Electric Software	action	1	bts
+	8d636963	32768	Yokai Tanken Chimachima (Japan)	Japan			1985	Bothtec			bts
+	8d658f41	32768	Champion Pro Wrestling (Japan)	Japan			1985	Pony Canyon	sports	2	bts
+	8d99c3b0	8192	Video Hustler (Japan)	Japan			1984	Konami	sports	2	bts
+	8e0f0638	131072	Legendly Knight (Korea)	Korea			1988	Topia			bts
+	8e985857	8192	Captain Chef (Japan)	Japan				Nippon Columbia			bts
+	8f1917d4	32768	Zanac (Japan) (v2)	Japan	v2		1986	Pony Canyon	shooter	1	bts
+	8f1a102e	16384	Game Master (Japan)	Japan				Konami			bts
+	8f65c0f9	49152	Spy vs Spy II - The Island Caper (Europe)	Europe				Databyte	strategy	2	bts
+	8fbad63f	16384	Golf Game (Japan)	Japan							bts
+	9098682d	8192	Computer Billiards (Japan)	Japan			1985	Sony			bts
+	90ccea11	16384	Boogie Woogi Jungle (Japan)	Japan			1985	Ample Software			bts
+	90f38029	32768	Castle Excellent (Japan)	Japan			1986	ASCII Corporation	adventure	1	bts
+	90f5f414	8192	Warp & Warp (Japan)	Japan			1984	Namcot			bts
+	911185e1	16384	Heavy Boxing (Japan)	Japan			1983	HAL Laboratory	sports	2	bts
+	9191c890	16384	Jet Set Willy (Japan)	Japan			1985	Software Projects	platformer	1	bts
+	91955bcd	262144	Gambler Jiko Chuushinha (Japan)	Japan			1988	Game Arts			bts
+	9195c34c	131072	Super Boy 3 (Korea)	Korea				Zemina			
+	925c0aee	32768	Sewer Sam (Japan)	Japan			1984	Toshiba EMI	action	2	bts
+	926bc903	16384	Pac-Man (Japan)	Japan			1984	Bug-Byte Software	action	2	bts
+	929d6786	16384	Tetsuman (Japan)	Japan			1985	HAL Laboratory	board		bts
+	930aeb2c	16384	Pitfall! (Japan)	Japan			1984	Activision	platformer	1	bts
+	93604c07	32768	Konami's Football (Europe)	Europe				Konami	sports	2	bts
+	93a25be1	32768	Alien 8 (Japan)	Japan				Nippon Dexter	action	1	bts
+	93b8917a	16384	Bokosuka Wars (Japan)	Japan			1984	ASCII Corporation	strategy	1	bts
+	941069ae	8192	Peetan (Japan)	Japan				Nippon Columbia	action	1	bts
+	94fc9169	16384	Car Jamboree (Japan)	Japan			1984	Sony	action	2	bts
+	9538d829	16384	Car-Race (Japan)	Japan			1983	Ample Software	racing		bts
+	953f36ac	262144	Gofer no Yabo - Episode II (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					
+	968fa8d6	16384	Hyper Sports 2 (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1984	Konami	sports	2	bts
+	96b7faca	131072	Harryfox MSX Special (Japan)	Japan			1986	Microcabin	adventure	1	bts
+	96e02df3	16384	Adven' Chuta! (Japan)	Japan			1983	MIA	adventure		bts
+	973d816d	16384	Ultraman (Japan)	Japan			1984	Bandai Namco			bts
+	97425d70	8192	Super Cobra (Japan)	Japan			1983	Konami	shooter	2	bts
+	97a1b4b9	16384	Cabbage Patch Kids (Japan)	Japan			1984	Konami	platformer	2	bts
+	97ab0d70	16384	H.E.R.O. (Japan)	Japan							bts
+	97e2fcb4	8192	Frogger (Japan)	Japan			1983	Konami	action	2	bts
+	981facd3	16384	Dragon Attack (Japan)	Japan			1983	HAL Laboratory			bts
+	98b1cc99	32768	Come On! Picot (Japan)	Japan			1986	Pony Canyon			bts
+	98cd6912	16384	Monkey Academy (Japan)	Japan				Konami	education	2	bts
+	98e7b01b	16384	Hole in One (Japan)	Japan			1984	HAL Laboratory	simulation	2	bts
+	99198ed9	262144	Daiva Story 4 - Asura's Bloodfeud (Japan)	Japan			1987	T&E Soft			bts
+	99260557	32768	Ninja Princess (Japan)	Japan			1986	Pony Canyon			bts
+	99518a12	16384	Hustle! Chumy (Japan)	Japan			1983	NISSO Corporation	action	1	bts
+	999dd794	32768	Kung Fu Acho (Japan)	Japan			1985	ASCII Corporation	fighting	2	bts
+	99b7eab1	32768	Dunk Shot (Japan)	Japan			1986	HAL Laboratory			bts
+	99ddb974	16384	Robofrog (Japan)	Japan			1985	Mass Tael	puzzle	2	ts
+	99ef860e	131072	Gall Force - Defense of Chaos (Japan)	Japan			1986	Sony	shooter	1	bts
+	9a2cc849	16384	Dip Dip (Spain)	Spain			1985	Indescomp			bts
+	9a5aef05	8192	Bomberman (Japan)	Japan			1983	Hudson			bts
+	9a70d9c9	16384	Comic Bakery (Japan)	Japan			1984	Konami	action	2	bts
+	9bb308f5	131072	Parodius (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1988	Konami	shooter	2	bts
+	9c1c10ca	16384	Pairs (Japan)	Japan			1983	ASCII Corporation	puzzle	2	bts
+	9c4787d7	16384	Queen's Golf (Japan)	Japan			1984	ASCII Corporation	simulation	2	bts
+	9c7fb01e	16384	Cannon Fighter (Japan)	Japan			1984	Policy			bts
+	9c9420d0	32768	B.C.'s Quest (Japan)	Japan			1985	Toshiba EMI	racing	1	bts
+	9cf39bd6	32768	Buru To Marty Kikiippatsu - Inspecteur Z (Japan)	Japan			1986	HAL Laboratory			bts
+	9d59f2d1	32768	Poiny X Senryosakusen - Operation Thanksgiving (Japan)	Japan			1986	Victor Entertainment	strategy	1	bts
+	9d73e4c5	16384	Mopiranger (Japan)	Japan				Konami	action	1	bts
+	9dbdd4bc	32768	GP World (Japan)	Japan			1985	Pony Canyon	racing	1	bts
+	9e51ae0a	8192	Picture Puzzle (Japan)	Japan			1983	HAL Laboratory	puzzle	2	bts
+	9f47e445	32768	Hyper Sports 3 (Japan)	Japan			1985	Konami	sports	2	bts
+	9fd2f1dc	16384	Rally-X (Japan)	Japan			1984	Namco	racing	1	bts
+	a00526d0	65536	Flight Deck (Japan)	Japan			1986	Pony Canyon	simulation		bts
+	a006ad6b	32768	Mappy (Japan)	Japan			1984	Bug-Byte Software	platformer	1	bts
+	a02029d0	32768	Gulkave (Japan)	Japan			1986	Pony Canyon	shooter	2	bts
+	a0358870	32768	Mappy (Japan)	Japan			1984	Bug-Byte Software	platformer	1	bts
+	a0481321	131072	King Knight (Japan)	Japan			1986	Square			bts
+	a0a19fd5	32768	Warroid (Japan)	Japan			1985	ASCII Corporation	action	2	bts
+	a0a844ca	32768	Bank Panic (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	a0ff8771	8192	Dragon Attack (Japan)	Japan			1983	HAL Laboratory			bts
+	a102f82d	16384	Butam Pants (Japan)	Japan			1983	HAL Laboratory	action	2	bts
+	a112532b	32768	Q-bert (Japan)	Japan			1986	Konami	puzzle	2	bts
+	a156ac02	16384	Spider, The (Japan)	Japan			1983	Hudson	shooter	1	bts
+	a20b196d	32768	Bruce Lee (Japan)	Japan			1985	Comptiq	action	2	bts
+	a24195fa	32768	Car Jamboree (Japan)	Japan			1984	Sony	action	2	bts
+	a242fe0d	16384	Star Blazer (Japan)	Japan			1985	Sony	action	1	bts
+	a27787af	131072	1942 (Japan)	Japan			1986	ASCII Corporation	shooter	2	bts
+	a330b549	65536	Light Corridor, The (Europe)	Europe				Infogrames			bts
+	a3a56524	32768	Boulder Dash (Japan)	Japan				Orpheus Ltd	puzzle	2	bts
+	a3b2fe71	131072	Knither Special (Japan)	Japan			1987	Dempa Shimbunsha	action	1	bts
+	a4097e41	16384	Comic Bakery (Japan)	Japan			1984	Konami	action	2	bts
+	a44495d5	16384	Shougi 2 (Japan)	Japan			1985	Microcabin	board		bts
+	a48acff7	32768	Coaster Race (Japan)	Japan			1986	Sony	racing	2	bts
+	a4bf1253	8192	Boggy '84 (Japan)	Japan					action	1	bts
+	a4d465a4	16384	Konami's Ping-Pong (Japan)	Japan			1985	Konami	sports	2	bts
+	a580b72a	16384	Becky (Japan)	Japan			1983	MIA	action	1	bts
+	a6165bd4	131072	Flight Simulator (Japan)	Japan			1986	SubLogic	simulation		bts
+	a667ad8a	8192	Cannon Ball (Japan)	Japan			1983	Hudson	action	1	bts
+	a6e924ab	131072	Aliens - Alien 2 (Japan)	Japan			1987	Square			bts
+	a7c43855	32768	Issunhoushi No Donnamondai (Japan)	Japan			1987	Casio			bts
+	a7f0dd41	16384	D-Day (Japan)	Japan			1984	O3 Entertainment	action		bts
+	a7f6f597	32768	Galaga (Japan)	Japan			1984	Bug-Byte Software	shooter	2	bts
+	a80d0063	8192	Bouncing Block (Spain)	Spain			1988	Idealogic			ts
+	a87a666d	32768	Raid on Bungeling Bay (Japan)	Japan			1985	Brøderbund Software	shooter	2	bts
+	a884911c	393216	R-Type (Japan)	Japan			1988	Irem	shooter	1	bts
+	a89b0f57	16384	D-Day (Japan)	Japan			1984	O3 Entertainment	action		bts
+	a90daa22	32768	Challenge Derby (Japan)	Japan			1985	Tsukuda Original			bts
+	a94d7d08	32768	Morita Kazuo no Othello (Japan)	Japan			1986	Toshiba EMI			ts
+	a97a19ec	16384	Manes (Japan)	Japan			1984	ASCII Corporation	platformer	1	bts
+	aa2154fb	32768	Oil's Well (Japan)	Japan			1985	Sierra On-Line	action	2	bts
+	aacdbbc6	49152	Westen House (World) (Es) (v1.3)	World	v1.3						
+	aae7028b	16384	Kekkyoku Nankyoku Dai Bouken (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1984	Konami	action	1	bts
+	ab5e42fe	16384	Lord Over (Japan)	Japan			1983	ASCII Corporation			bts
+	ab6b56ba	32768	Aramo (Japan)	Japan			1986	Sein Soft	rpg	1	bts
+	ab6cd62c	131072	King Knight (Japan)	Japan			1986	Square			bts
+	acfcbba6	32768	Hole in One Professional (Japan)	Japan			1986	HAL Laboratory	sports	2	bts
+	ad529df0	32768	Exoide-Z Area 5 (Japan)	Japan			1986	Casio	shooter	1	bts
+	adc58732	32768	Lode Runner (Japan)	Japan			1984	Sony	puzzle	1	bts
+	adcb026d	32768	Tetris (Korea)	Korea			1989	Zemina	puzzle	2	
+	ae35e4ad	16384	Glider (Japan)	Japan			1985	Soft Dorothy Software			bts
+	ae6f517d	16384	Sasa (Japan)	Japan			1983	ASCII Corporation			bts
+	af275ca8	16384	Manes (Japan)	Japan			1984	ASCII Corporation	platformer	1	bts
+	af3c5d48	32768	Bosconian (Japan)	Japan			1984	Namcot	action	1	bts
+	b05ffed2	16384	O'Mac Farmer (Japan)	Japan			1984	ASCII Corporation	action		ts
+	b06b8920	32768	Thunder Ball (Japan)	Japan			1985	ASCII Corporation			bts
+	b1160421	16384	Fruit Search (Japan)	Japan			1983	HAL Laboratory			bts
+	b120b314	16384	Final Mahjong (Japan)	Japan			1983	MIA			bts
+	b1663de8	16384	Final Justice (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	b1ace0a0	16384	Anty (Japan)	Japan			1984	Bothtec	action	1	bts
+	b1cf2097	16384	Keystone Kapers (Japan)	Japan			1984	Pony Canyon	action	1	bts
+	b1ff5899	16384	Track & Field 2 (Europe)	Europe				Konami	sports	2	bts
+	b202f481	16384	Ninjya Kage (Japan)	Japan			1984		action	1	bts
+	b3694e5a	32768	Backgammon (Europe)	Europe				Atari			bts
+	b43e7881	65536	Price of Magik, The (Europe)	Europe							bts
+	b575c44a	32768	Knight Lore (Japan)	Japan			1985	Nippon Dexter	adventure	1	bts
+	b581f746	32768	Kage no Densetsu - Legend of Kage, The (Japan)	Japan			1986	Nidecom			bts
+	b5b40df0	16384	Pinky Chase (Japan)	Japan				Colpax	action	1	bts
+	b5c0dace	16384	Funky Mouse (Japan)	Japan			1984	ZAP	action	1	bts
+	b612d79a	131072	Relics (Japan)	Japan			1986	Eaglesoft	action	1	bts
+	b615c709	32768	Hyper Sports 3 (Japan)	Japan			1985	Konami	sports	2	bts
+	b6285a0b	16384	Flappy (Japan)	Japan			1985	DB Soft	puzzle	1	bts
+	b632b6bb	16384	Back Gammon (Japan)	Japan			1985	Atari			bts
+	b64390e7	16384	Cannon Ball (Japan)	Japan			1983	Hudson	action	1	bts
+	b660494b	16384	Konami's Baseball (Japan)	Japan			1984	Konami	sports	2	bts
+	b6ab6786	16384	Candoo Ninja (Japan)	Japan			1983	ASCII Corporation	action	1	bts
+	b6c02ae7	16384	Tetsuman (Japan)	Japan			1985	HAL Laboratory	board		bts
+	b6d707c7	32768	Courageous Perseus (Japan)	Japan			1985	Cosmos Computer	rpg	1	bts
+	b7002f08	16384	Manes (Japan)	Japan			1984	ASCII Corporation	platformer	1	bts
+	b7322600	32768	Tensai Rabbian Daifunsen (Japan)	Japan			1986	Toshiba EMI			bts
+	b80ebeb4	32768	Traffic (Japan)	Japan			1986	Sony	puzzle	4	bts
+	b8764cd3	8192	Crazy Train (Japan)	Japan			1983	Sony	strategy	2	bts
+	b886d7f5	131072	Hydlide II - Shine of Darkness (Japan)	Japan			1986	T&E Soft	rpg	1	bts
+	b8fc19a4	262144	Psychic War - Cosmic Soldier 2 (Japan)	Japan			1987	Kogado Software Products	rpg	1	bts
+	b90dee1d	32768	Shougi Meijin (Japan)	Japan			1985	Toshiba EMI	board		bts
+	b9b69a43	131072	Tumego 120 (Japan)	Japan			1987	Champion Soft	board		bts
+	b9d03f7b	16384	Front Line (Japan)	Japan			1984	Electric Software	action	1	bts
+	ba1b16fc	32768	Konami's Football (Europe)	Europe				Konami	sports	2	bts
+	ba3a8ea1	16384	Scion (Japan)	Japan			1985	Sony	action	1	bts
+	ba3e62d3	8192	Pico Pico (Japan)	Japan			1983		puzzle	1	bts
+	baf2c03c	16384	Alcazar - The Forgotten Fortress (Japan)	Japan			1985	Activision	adventure		bts
+	bb402b47	16384	Brain, The (Japan)	Japan			1983	ASCII Corporation			bts
+	bbcdd731	16384	Konami's Ping-Pong (Japan)	Japan			1985	Konami	sports	2	bts
+	bc815cfa	32768	Soukoban (Japan)	Japan			1984	ASCII Corporation	puzzle	1	bts
+	bcc4dd7a	65536	Demonia I (Europe)	Europe				Microïds			bts
+	bd1c5a59	16384	Game Master (Japan)	Japan				Konami			bts
+	bd387377	16384	Poppaq the Fish (Japan)	Japan			1986	ASCII Corporation	action	1	bts
+	bdcb6199	16384	Pine Applin (Japan)	Japan			1984	ZAP	platformer	1	bts
+	bdf332f2	131072	Young Sherlock - The Legacy of Doyle (Japan)	Japan			1985	Pack In Video	adventure		bts
+	be071826	16384	Gojira vs 3 Daikaijuu (Japan)	Japan			1984	Bandai Namco			bts
+	be6a5e19	16384	Pippols (Japan)	Japan			1985	Konami	platformer	1	bts
+	beccf133	32768	Zaider - Battle of Peguss (Japan)	Japan			1986	Cosmos Computer	shooter		bts
+	bf4b018f	32768	Champion Ice Hockey (Japan)	Japan			1986	SEGA	sports	2	bts
+	bfcc181d	8192	Super Cobra (Japan)	Japan			1983	Konami	shooter	2	bts
+	bfd9d0ab	524288	Sword of Ianna, The (World) (v1.1)	World	v1.1						
+	c032376b	131072	Fairy Land Story, The (Japan)	Japan			1987	Hot-B			bts
+	c0a81a48	32768	Tritorn (Japan)	Japan			1986	XAIN Soft			bts
+	c13004c5	2097152	Game World - 126 Games (Korea)	Korea			1988	Screen Software			
+	c14e53a1	32768	Star Force (Japan)	Japan			1985	Hudson	shooter	1	bts
+	c15a25da	8192	Jump Coaster (Japan)	Japan				Colpax	action	1	bts
+	c1679aeb	32768	Lot Lot (Japan)	Japan			1985	Technopolis Soft	puzzle	2	bts
+	c1aaf8cb	16384	Kung Fu Taigun (Japan)	Japan			1985	Toshiba EMI			bts
+	c208ab3c	16384	Ultraman (Korea) (Ja) (Pirate)	Korea		Pirate					
+	c23fa0d5	32768	Pegasus (Japan)	Japan			1986	Victor Entertainment	platformer	1	bts
+	c29583e8	16384	MSX Baseball (Japan)	Japan							bts
+	c2ed4c08	32768	Scarlet 7 - The Mightiest Women (Japan)	Japan			1986	Toshiba EMI			bts
+	c36f559d	131072	Salamander (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1987	Konami	shooter	2	bts
+	c3816d36	16384	Gomok Narabe - Omo Go (Japan)	Japan			1984	Toshiba EMI			bts
+	c3ee7e15	16384	Gang Master (Japan)	Japan			1983	ASCII Corporation			bts
+	c3eef607	49152	Westen House (World) (Es) (v1.3.1)	World	v1.3.1						
+	c4260c47	32768	Hudson 3D Golf (Japan)	Japan			1984	Honeybee Soft	sports	1	bts
+	c4a33da7	32768	Flash Point (Korea)	Korea			1990	Classic Consoles Center			
+	c4b7a5b9	32768	Champion Boxing (Japan)	Japan			1985	SEGA	sports	2	bts
+	c57272c3	32768	Fuun Takeshijyou (Japan)	Japan			1987	Brother Industries	platformer	1	ts
+	c575cec6	16384	Hyper Rally (Japan)	Japan			1985	Konami	racing	1	bts
+	c58fbb99	32768	Tensidachino Gogo (Japan)	Japan			1987	Jast	adventure	1	bts
+	c5ca7dff	32768	Bouken Roman - Dota (Japan)	Japan			1986	System Soft			bts
+	c6064ce0	16384	Ladder Building (Japan)	Japan			1984	ASCII Corporation	action		bts
+	c6445f82	32768	Goonies, The (Japan)	Japan			1986	Konami	action	1	bts
+	c6f30d45	32768	Choplifter (Japan)	Japan				Sony	shooter	1	bts
+	c6fc7bd7	131072	Aliens - Alien 2 (Japan)	Japan			1987	Square			bts
+	c700fc49	32768	Konami's Football (Europe)	Europe				Konami	sports	2	bts
+	c70e3a34	32768	Double Dragon (Korea)	Korea				Melbourne House	fighting	1	
+	c7303910	16384	Xyxolog (Japan)	Japan			1984	Nidecom	action	1	bts
+	c730d4a4	32768	Twin Bee (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1986	Konami	shooter	2	bts
+	c7abc409	16384	Turboat (Japan)	Japan			1984	ASCII Corporation	action	2	bts
+	c7fe3ee1	65536	Harryfox Yki No Maoh (Japan)	Japan			1985	Microcabin	adventure	1	bts
+	c8ff3829	32768	Jyanyuu (Japan)	Japan			1987	Tecno Soft	board		bts
+	c9074b91	16384	Xyxolog (Japan)	Japan			1984	Nidecom	action	1	bts
+	c93fadf4	16384	Swing (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	c9a22dfc	32768	Arkanoid (Japan)	Japan			1986	Taito	action	1	bts
+	c9bcbe5a	32768	Ghostbusters (Europe)	Europe				Activision	action	1	bts
+	ca21cde4	131072	Parodius (Japan)	Japan			1988	Konami	shooter	2	ts
+	ca9f791b	32768	Knightmare - Majou Densetsu (Japan)	Japan			1986	Konami	shooter	1	ts
+	cabcddf1	8192	Step Up (Japan)	Japan			1983	Toshiba EMI	action	2	bts
+	cb82d8c9	16384	Road Fighter (Japan)	Japan			1985	Konami	racing	1	ts
+	cb935a50	16384	3-D Golf Simulation (Japan) (High Speed)	Japan		High Speed	1984	T&ESOFT	sports	1	bts
+	cc2e7808	49152	Westen House (World) (v1.3.1)	World	v1.3.1						
+	ccfb0ca2	32768	Konami's Soccer (Japan)	Japan			1985	Konami	sports	2	bts
+	cd016b93	32768	Decathlon (Japan)	Japan			1984	Activision	sports	2	bts
+	cd63cd50	16384	Helitank (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	cdabd75b	8192	Balance (Japan)	Japan				HAL Laboratory	education	4	bts
+	cdd43807	32768	Space Camp (Japan)	Japan			1986	Pack In Video	action	2	bts
+	ce08f27d	16384	Devil's Heaven (Japan)	Japan			1984	Paxon			bts
+	ce2882f6	32768	Midnight Brothers (Japan)	Japan			1986	Sony			bts
+	ce71bb57	16384	Con-Dori (Japan)	Japan			1983	Cross Talk			bts
+	ce7f6c91	32768	Pachi Com (Japan)	Japan			1985	Toshiba EMI			bts
+	cf2335c7	16384	Bee & Flower (Japan)	Japan				Think Soft	action	1	bts
+	cf270c3b	16384	Bouncing Block (Spain)	Spain			1988	Idealogic			ts
+	cf60fa7d	262144	Knightmare III - Shalom (Japan)	Japan			1987	Konami	adventure		bts
+	cf744d2e	16384	Megalopolis SOS (Japan)	Japan			1983	Compile			bts
+	cf7edaeb	32768	Eagle Fighter (Japan)	Japan			1985	Casio	action	1	bts
+	cfce0a28	16384	Konami's Tennis (Japan)	Japan			1984	Konami	sports	2	bts
+	d062ad02	16384	Becky (Japan)	Japan			1983	MIA	action	1	bts
+	d0e39c9b	16384	Mole (Japan)	Japan			1983	ASCII Corporation			bts
+	d0e8f418	16384	Crazy Bullet (Japan)	Japan			1983	ASCII Corporation			bts
+	d14361b2	16384	Athletic Land (Japan)	Japan			1984	Konami	platformer	2	bts
+	d15b0b1a	32768	Pay Load (Japan)	Japan			1985	Sony	simulation	1	bts
+	d178833b	32768	Play Ball (Japan)	Japan			1986	Sony	sports	2	bts
+	d1896f6e	16384	Monkey Academy (Japan)	Japan				Konami	education	2	bts
+	d21f6b76	32768	Cosmo-Explorer (Japan)	Japan			1985	Sony			bts
+	d2b8c058	16384	Checkers in Tantan Tanuki (Japan)	Japan			1985	Pony Canyon			bts
+	d3032ad7	16384	Hopper (Europe)	Europe				Al Alamiah	action	1	bts
+	d307a7b8	16384	Pitfall II - Lost Caverns (Japan)	Japan			1985	Activision	platformer	1	bts
+	d34d74f7	65536	Mashou no Tachi Goblin (Japan)	Japan			1987	Pony Canyon	action	1	bts
+	d388cfd1	16384	Ninjakun (Japan)	Japan			1983	Toshiba		1	bts
+	d40f481d	32768	Mokarimakka (Japan)	Japan			1986	Leben Pro			bts
+	d44165a3	262144	Dragon Quest II (Japan)	Japan			1988	Enix	rpg	1	bts
+	d446ba1e	131072	Magnum Prohibition 1931 (Japan)	Japan			1988	Toshiba EMI			bts
+	d4b0accd	32768	Champion Pro Wrestling (Japan)	Japan			1985	Pony Canyon	sports	2	bts
+	d4d30bcd	16384	Magical Tree (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					bts
+	d560d9c0	16384	Super Tennis (Japan)	Japan				Sony	sports	2	bts
+	d5af9e82	16384	Water Driver (Japan)	Japan			1984	Soft Pro International			bts
+	d5b51149	16384	Exa Innova (Japan)	Japan			1984	Sony	shooter	2	bts
+	d5e18df0	32768	Bank Panic (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	d5fe3564	16384	Pippols (Japan)	Japan			1985	Konami	platformer	1	bts
+	d640deaf	262144	Dragon Slayer II - Xanadu (Japan)	Japan			1987	Nihon Falcom			bts
+	d6465702	131072	Jagur (Japan)	Japan			1987	Hudson			bts
+	d66034a9	32768	Yie Ar Kung-Fu II - The Emperor Yie-Gah (Japan)	Japan			1985	Konami	fighting	2	bts
+	d6635d68	131072	Legendly Knight (Korea)	Korea			1988	Topia			bts
+	d69e9ea6	16384	Tawara-kun (Japan)	Japan			1984	ASCII Corporation			bts
+	d6a6bee6	16384	Beam Rider (Japan)	Japan			1984	Activision	shooter	1	bts
+	d6d8d1d7	16384	Pastfinder (Japan)	Japan			1984	Activision	shooter	1	bts
+	d6eadaa2	8192	Space Maze Attack (Japan)	Japan			1983	HAL Laboratory	action	2	bts
+	d74dffa2	16384	Pac-Man (Japan)	Japan			1984	Bug-Byte Software	action	2	bts
+	d792c827	32768	TZR - Grand Prix Rider (Japan)	Japan			1986	ASCII Corporation	racing	1	bts
+	d7eacc0a	16384	Picture Puzzle (Japan)	Japan			1983	HAL Laboratory	puzzle	2	bts
+	d8010073	49152	Westen House (World) (v1.3)	World	v1.3						
+	d8055f5f	131072	Hydlide II - Shine of Darkness (Japan)	Japan			1986	T&E Soft	rpg	1	bts
+	d8349993	16384	Balance (Japan)	Japan				HAL Laboratory	education	4	bts
+	d83966d0	131072	Craze (Japan)	Japan			1988	Heart Soft	shooter	1	bts
+	d83a6a3f	16384	Hudson 3D Golf (Japan)	Japan			1984	Honeybee Soft	sports	1	bts
+	d8739501	32768	Thunderbolt (Japan)	Japan			1986	Pixel	rpg	1	bts
+	d8750242	16384	Casio Ski Command (Japan)	Japan			1984	Casio	shooter	1	bts
+	d8a116d8	32768	Lunar Ball (Japan)	Japan			1985	Pony Canyon	sports	2	bts
+	d9006ebe	8192	Con-Dori (Japan)	Japan			1983	Cross Talk			bts
+	d902be7c	32768	Juno First (Japan)	Japan			1983	Sony Computer Entertainment	action	2	bts
+	d9f1354b	32768	American Truck (Japan)	Japan			1986	Telenet	racing	2	bts
+	da428d4b	32768	Thexder (Japan)	Japan			1986	Game Arts	platformer	1	bts
+	da50254f	16384	Squish'em (Japan)	Japan			1984	ASCII Corporation			bts
+	db327847	32768	Goonies, The (Japan)	Japan			1986	Konami	action	1	bts
+	db803e8a	32768	Drainer (Japan)	Japan			1987	Victor Entertainment			bts
+	db847b2b	131072	Gradius 2 (Japan, Europe) (En) (Wii U Virtual Console)	Japan,Europe		Wii U Virtual Console		Konami	shooter	2	bts
+	dba4377b	32768	Rambo (Japan)	Japan			1985	Pack In Video		1	bts
+	dbdb64ac	32768	Back to the Future (Japan)	Japan			1985		action	1	bts
+	dbf2f244	131072	Jagur (Japan)	Japan			1987	Hudson			bts
+	dc948a3a	32768	Spelunker (Japan)	Japan				Brøderbund Software	action	1	bts
+	dcde05dd	32768	Star Trap (Japan)	Japan			1987	Loriciels	adventure		ts
+	dd5cf5c8	16384	Square Dancer (Japan)	Japan			1984	Toshiba EMI			bts
+	dd6d9aad	16384	Bokosuka Wars (Japan)	Japan			1984	ASCII Corporation	strategy	1	bts
+	dda3c142	32768	Leonard (Spain)	Spain			1986	Omega System			bts
+	de02932d	16384	Space Invaders (Japan)	Japan			1985	Nidecom	action	2	bts
+	de18372d	32768	Crazy Cars (Europe)	Europe				Titus	racing	1	bts
+	de3a82f5	32768	Thunderbolt (Japan)	Japan			1986	Pixel	rpg	1	bts
+	de4af7f6	32768	Doki Doki Penguin Land (Japan)	Japan			1985	Pony Canyon	action	2	bts
+	df8bfc89	16384	C-So! (Japan)	Japan			1985	Pony Canyon	action	1	bts
+	dfac2125	16384	King's Valley (Japan, Europe) (En)	Japan,Europe				Konami	adventure	1	bts
+	dfada43c	32768	Trumpaid (Japan)	Japan			1986	Toshiba EMI			bts
+	e040e8a1	131072	Borfesu (Japan)	Japan			1987	Xtalsoft			bts
+	e04bffe5	16384	David II (Japan)	Japan			1984	ASCII Corporation			bts
+	e05798fa	16384	Trick Boy (Japan)	Japan			1984	T&E Soft	arcade	4	bts
+	e167fede	32768	Crusader (Japan)	Japan			1985	Pony Canyon			bts
+	e223ffd1	8192	Galaxian (Japan)	Japan			1984	Bug-Byte Software	shooter	1	bts
+	e2400f55	32768	B.C.'s Quest (Japan)	Japan			1985	Toshiba EMI	racing	1	bts
+	e258c032	32768	Black Onyx, The (Japan)	Japan			1985	ASCII Corporation	rpg	1	bts
+	e27f41df	32768	Albatros (Japan)	Japan			1986	Telenet			bts
+	e2d3377c	16384	Tetra Horror (Japan)	Japan			1984	Spectravideo	platformer	1	bts
+	e31a0336	16384	Super Snake (Japan)	Japan			1983	HAL Laboratory	action	1	bts
+	e403ebea	32768	Batten Tanuki no Daibouken (Japan)	Japan				Tecno Soft	action	1	
+	e4554b51	32768	Police Story, The (Japan)	Japan			1985	Pony Canyon			bts
+	e4a7c230	32768	Burgertime (Japan)	Japan			1986	Dempa Shimbunsha	action	1	bts
+	e4abe008	16384	Time Pilot (Japan)	Japan			1983	Konami	shooter	2	bts
+	e4dbcdbd	16384	Actman (Japan)	Japan			1984	ASCII Corporation	action	1	bts
+	e4f63cb7	32768	Kick It (Japan)	Japan				HAL Laboratory	strategy	1	bts
+	e4f725fd	16384	Sky Jaguar (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1984	Konami	shooter	1	bts
+	e54ee601	131072	1942 (Japan)	Japan			1986	ASCII Corporation	shooter	2	bts
+	e621ebc9	32768	Warroid (Japan)	Japan			1985	ASCII Corporation	action	2	bts
+	e683af8a	16384	Soukoban (Japan)	Japan			1984	ASCII Corporation	puzzle	1	bts
+	e6f9d8a7	8192	Galaxian (Japan)	Japan			1984	Bug-Byte Software	shooter	1	bts
+	e73c12e6	16384	Monkey Academy (Japan)	Japan				Konami	education	2	bts
+	e7c3e1b7	16384	King's Valley (Japan, Europe) (En)	Japan,Europe				Konami	adventure	1	bts
+	e82a8e8e	131072	King's Valley II (Japan, Europe) (En)	Japan,Europe				Konami	puzzle	1	bts
+	e84994f7	16384	Nausicaa (Japan)	Japan			1984	Tecnopolis Soft	shooter	1	bts
+	e861d2bd	32768	Konami's Soccer (Japan)	Japan			1985	Konami	sports	2	bts
+	e8bddedd	16384	Antarctic Adventure (Europe)	Europe				Konami	action	1	bts
+	e8df4aa8	16384	Jissen - 4-nin Mahjong (Japan)	Japan			1984	Sony	board		bts
+	e96b861d	16384	Track & Field 1 (Europe)	Europe				Konami	sports	2	bts
+	e9b5b6ff	16384	Red Zone (Japan)	Japan			1985	ASCII Corporation	shooter	1	bts
+	e9de7e32	32768	Star Force (Japan)	Japan			1985	Hudson	shooter	1	bts
+	ea67df20	8192	Juno First (Japan)	Japan			1983	Sony Computer Entertainment	action	2	bts
+	eab63f24	16384	Pippols (Japan)	Japan			1985	Konami	platformer	1	bts
+	ead8e29c	32768	Tanigawa Kouji no Shogi Shinan (Japan)	Japan			1986	Pony Canyon	board		
+	eb197b9d	32768	Space Camp (Japan)	Japan			1986	Pack In Video	action	2	bts
+	eba0738d	32768	Batten Tanuki no Daibouken (Japan) (v1.03)	Japan	v1.03		1985	Tecno Soft	action	1	bts
+	eba19259	32768	Mobile Planet Suthirus - Approach from the Westgate (Japan)	Japan			1986	HAL Laboratory	shooter		bts
+	eba19b7e	32768	Grog's Revenge (Japan)	Japan			1985	Comptiq	racing	2	bts
+	eba95a38	8192	Fruit Search (Japan)	Japan			1983	HAL Laboratory			bts
+	ec036e37	131072	Gall Force - Defense of Chaos (Japan)	Japan			1986	Sony	shooter	1	bts
+	ec089246	8192	Boggy '84 (Japan)	Japan					action	1	bts
+	ece16709	32768	Shougi (Japan)	Japan			1985	Pony Canyon	board		bts
+	ed1625d8	16384	High Way Star (Korea)	Korea				Conosis	racing	1	bts
+	ed4a211d	32768	Gojira-kun (Japan)	Japan			1985	Toho Company	puzzle	1	bts
+	edb91850	16384	Casio Ski Command (Japan)	Japan			1984	Casio	shooter	1	bts
+	ee0a750e	32768	Basic Lessons 1 (Japan)	Japan				Casio	strategy	1	ts
+	ee0b8452	32768	Venus Fire (Japan)	Japan			1987	Victor Entertainment			bts
+	ee8bc1b7	32768	American Truck (Japan)	Japan			1986	Telenet	racing	2	bts
+	ef339b82	32768	Ninjakun Majou (Japan)	Japan			1985	Nippon Dexter			bts
+	efefa02a	32768	Zexas Limited (Japan)	Japan			1985	DB Soft	shooter	2	bts
+	f00b4bbc	131072	Super Pierrot (Japan)	Japan			1988	Nidecom	action	2	bts
+	f03ed7d5	8192	Sparkie (Japan)	Japan			1983		action	2	bts
+	f05a7f4e	16384	Super Cross Force (Europe)	Europe				Spectravideo	shooter	2	bts
+	f06a58da	32768	Fathom (Japan)	Japan				Toshiba EMI	action	1	bts
+	f06befd3	16384	Konami's Golf (Japan)	Japan			1985	Konami	sports	2	bts
+	f0a030ec	32768	Super Columns (Japan)	Japan				Screen Software	puzzle		bts
+	f0b5fe8d	16384	Flipper Slipper (Japan)	Japan			1984	ASCII Corporation	arcade		bts
+	f115257a	16384	Aqua Polis SOS (Japan)	Japan			1983	General			bts
+	f1637c31	32768	Moonsweeper (Japan)	Japan			1985	Toshiba EMI	action		bts
+	f192f67e	16384	Super Snake (Japan)	Japan			1983	HAL Laboratory	action	1	bts
+	f1b90309	16384	Alibaba and 40 Thieves (Japan)	Japan				Sony	action	2	bts
+	f1d176ff	16384	Alibaba and 40 Thieves (Japan)	Japan				Sony	action	2	bts
+	f1ec5e18	32768	Professional Mahjong (Japan)	Japan			1985		board		bts
+	f278c6f3	16384	Jigsaw Set (Japan)	Japan			1983	MIA			bts
+	f2f979db	32768	Master Chess (Europe)	Europe				Mastertronic	strategy		bts
+	f3144243	16384	Exerion II - Zorni (Japan)	Japan			1984	Jaleco			bts
+	f31d13b9	16384	MSX Soccer (Japan)	Japan			1985	Panasonic	sports	2	bts
+	f3297895	16384	Aquattack (Japan)	Japan			1984	Toshiba EMI	action	1	bts
+	f3606c66	16384	Magical Tree (Japan)	Japan			1984	Konami	action	2	bts
+	f3b22c91	16384	Squish'em (Japan)	Japan			1984	ASCII Corporation			bts
+	f3c1119a	16384	Bifamu (Japan)	Japan			1984	Bandai Namco			bts
+	f42f4a15	32768	Hades no Monsho (Japan)	Japan			1986	Casio	action	1	bts
+	f44e7fcd	8192	Boing Boing (Spain)	Spain			1985	Idealogic			bts
+	f48a0c3b	8192	Tank Battalion (Japan)	Japan			1984	Namco	action	1	bts
+	f4e97ad5	16384	Pippols (Japan)	Japan			1985	Konami	platformer	1	bts
+	f4f6e561	16384	Color Ball (Japan)	Japan			1983	Hudson	action	1	bts
+	f65b5271	131072	Gall Force - Defense of Chaos (Japan)	Japan			1986	Sony	shooter	1	bts
+	f6b87d85	32768	Traffic (Japan)	Japan			1986	Sony	puzzle	4	bts
+	f6d4e101	32768	Star Soldier (Japan)	Japan			1986	Hudson	shooter	1	bts
+	f7848700	16384	Dr. Copy (Japan)	Japan			1987	Emiiru			bts
+	f79d3088	16384	MSX Baseball (Japan)	Japan			1984	Panasonic	sports	2	bts
+	f83d4b0d	16384	3-D Golf Simulation (Japan)	Japan			1984	T&ESOFT	sports	1	bts
+	f877b3d6	32768	Gun Fright (Japan)	Japan			1986	Nippon Dexter			bts
+	f8ad9717	16384	Doordoor (Japan)	Japan				Enix	platformer	1	bts
+	f928f075	16384	MSX Baseball (Japan)	Japan			1984	Panasonic	sports	2	bts
+	f94d452e	16384	Hyper Rally (Japan)	Japan			1985	Konami	racing	1	bts
+	f99b1c22	16384	Decathlon (Japan)	Japan			1984	Activision	sports	2	bts
+	f9e0fb4c	32768	Skooter (Japan)	Japan				Eaglesoft			bts
+	fa8f9bbc	131072	M36 - A Life Planet (Japan)	Japan			1987	Pixel	platformer	1	bts
+	fb00f21b	16384	3D Tennis (Japan)	Japan			1983	ASCII Corporation	sports		bts
+	fbacbc7a	16384	Binary Land (Japan)	Japan				Kuma Computers	puzzle	1	bts
+	fc17c9bc	32768	Daidasso (Japan)	Japan			1985	Carry Lab			bts
+	fc609730	16384	Top Roller! (Japan)	Japan			1984	Jaleco			bts
+	fd3921cd	32768	Othello (Japan)	Japan			1985	Kawada Co., Ltd.	board	2	bts
+	fd7de91e	16384	Flipper Slipper (Japan)	Japan			1984	ASCII Corporation	arcade		bts
+	fd902e5d	16384	Star Blazer (Japan)	Japan			1985	Sony	action	1	bts
+	fdaa85f0	16384	Bifamu (Japan)	Japan			1984	Bandai Namco			bts
+	fdb3bc27	32768	Gulkave (Japan)	Japan			1986	Pony Canyon	shooter	2	bts
+	fe0a902c	32768	Brother Adventure (Korea)	Korea			1987	Zemina	action	2	
+	fe23d253	131072	Knightmare II - The Maze of Galious (Japan)	Japan			1987	Konami	platformer	1	bts
+	fea70207	131072	Vaxol - Heavy Armed Storm Vehicle (Japan)	Japan			1987	Heart Soft	shooter	1	bts
+	febb1155	16384	Moon Patrol (Japan)	Japan			1984	Irem	action	2	bts
+	fef1d8fa	16384	Hyper Olympic 1 (Japan)	Japan			1984	Konami	sports	2	bts
+	ff063cdb	16384	Hole in One (Japan)	Japan			1984	HAL Laboratory	simulation	2	bts
+	ff3c8091	16384	Cosmo (Japan)	Japan			1984	ASCII Corporation			bts

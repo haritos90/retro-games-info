@@ -1,0 +1,65 @@
+code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
+	0cd7390b	2097152	Soviet Union 2011 (World) (v1.1)	World	v1.1						
+	10848ef3	1048576	Snowball Wars (World) (Demo 2)	World		Demo 2					
+	14ee3f7d	1048576	3-D BattleSnake (World)	World							
+	17af6462	524288	Hamburgers En Route to Switzerland (World) (Demo 2)	World		Demo 2					
+	27988ab9	1048576	Mario Kart - Virtual Cup (World)	World				DogP	racing	1	
+	3754e82e	524288	3D Crosswords (World) (Hardware Version)	World		Hardware Version					
+	3a2e0413	2097152	Soviet Union 2011 (World) (v1.2)	World	v1.2		2011		shooter	1	
+	447ba0c0	2097152	Soviet Union 2010 (World) (v1.0)	World	v1.0						
+	44c2b723	2097152	Space Pinball (Japan) (En) (Proto)	Japan		Proto		Nintendo	arcade	1	bts
+	450feab5	1048576	BLOX (World) (v1.1)	World	v1.1				puzzle	1	
+	5cde2c56	2097152	Soviet Union 2011 (World) (v1.0)	World	v1.0						
+	61d03ccc	2097152	Elevated Speed (World) (Low Resolution Version)	World		Low Resolution Version					
+	6e107a0a	2097152	Fishbone (World) (Demo 3)	World		Demo 3					
+	760b9298	2097152	Fishbone (World) (Demo 2)	World		Demo 2					
+	7baf43b0	1048576	BLOX (World) (v1.0)	World	v1.0				puzzle	1	
+	85460a25	2097152	BLOX 2 (World) (En,Fr,De,Es,It,Sv,Fi,Cs,Sl)	World							
+	8daea1bf	2097152	Virtual League Baseball 2 (USA) (Proto)	USA		Proto					
+	91ce8852	262144	Snowball Wars (World) (Demo 1)	World		Demo 1					
+	9803b3ea	2097152	Fishbone (World) (Demo 1)	World		Demo 1					
+	9c93aa2a	4194304	Elevated Speed (World) (High Resolution Version)	World		High Resolution Version					
+	a19cf939	1048576	Snowball Wars (World) (Demo 3)	World		Demo 3					
+	a994cb83	262144	Hamburgers En Route to Switzerland (World) (Demo 1)	World		Demo 1					
+	aa50b353	524288	Red Square (World)	World							
+	b5977e82	2097152	Fishbone (World)	World				ThunderStruck		1	
+	bb061c9d	2097152	3D Crosswords (World) (Emulator Version)	World		Emulator Version					
+	dd63d32d	524288	Mario VB (World)	World						1	
+	de9f669b	2097152	Insecticide (World)	World							
+	e7cbc290	2097152	Soviet Union 2010 (World) (v1.2)	World	v1.2		2010		shooter	1	
+	efb7577c	524288	Hamburgers En Route to Switzerland (World)	World							
+	f18001f0	1048576	Capitan Sevilla 2 (World) (Es)	World					action	1	
+	fb91380f	2097152	Mario Combat (World)	World					shooter	1	
+VBHE	e365ddd3	2097152	Bound High (World) (Proto 2)	World		Proto 2					
+VDHE	193c1a2f	2097152	Dragon Hopper (Japan, USA) (En,Ja) (Switch Online)	Japan,USA		Switch Online					
+VFDE	3f2a6ba2	4194304	Hyper Fighting (World)	World							
+VGPJ	c9710a36	1048576	Galactic Pinball (Japan, USA) (En)	Japan,USA				Nintendo	arcade	1	bts
+VH2E	19bb2dfb	524288	Panic Bomber (USA)	USA			1995	Nintendo	puzzle	1	bts
+VH2J	40498f5e	524288	Tobidase! Panibon (Japan)	Japan			1995	Nintendo	puzzle	1	bts
+VH3E	4c32ba5e	1048576	Vertical Force (USA)	USA			1995	Nintendo	shooter	1	bts
+VH3J	9e9b8b92	1048576	Vertical Force (Japan)	Japan			1995	Nintendo	shooter	1	bts
+VIMJ	83cb6a00	1048576	Innsmouth no Yakata (Japan)	Japan			1995	I'Max		1	bts
+VJBE	a44de03c	1048576	Jack Bros. (USA)	USA			1995	Atlus	adventure	1	bts
+VJBJ	cab61e8b	1048576	Jack Bros. no Meiro de Hiihoo! (Japan)	Japan			1995	Atlus	adventure	1	bts
+VJVJ	8989fe0a	1048576	Virtual Lab (Japan)	Japan			1995	J-Wing	puzzle	1	bts
+VMCJ	a47de78c	1048576	Mario Clash (Japan, USA) (En)	Japan,USA				Nintendo	platformer	1	bts
+VMTJ	7ce7460d	524288	Mario's Tennis (Japan, USA) (En)	Japan,USA				Nintendo	sports	1	bts
+VNFE	df4d56b4	2097152	Nester's Funky Bowling (USA)	USA			1996	Nintendo	sports	1	bts
+VPBE	bb71b522	1048576	3-D Tetris (USA)	USA			1996	Nintendo	puzzle	1	bts
+VREE	aa10a7b4	1048576	Red Alarm (USA)	USA			1995	Nintendo	simulation	1	bts
+VREJ	7e85c45d	1048576	Red Alarm (Japan)	Japan			1995	Nintendo	simulation	1	bts
+VSDJ	44788197	1048576	SD Gundam - Dimension War (Japan)	Japan			1995	Bandai Namco	strategy	1	bts
+VSPJ	fa44402d	524288	Space Invaders - Virtual Collection (Japan)	Japan			1995	Taito		1	bts
+VSSJ	60895693	524288	Space Squash (Japan)	Japan			1995	Coconuts Japan	sports	1	bts
+VTBJ	36103000	1048576	Teleroboxer (Japan, USA) (En)	Japan,USA				Nintendo	sports	1	bts
+VTRJ	3ccb67ae	524288	V-Tetris (Japan) (En)	Japan			1995	Bullet Proof Software	puzzle	1	
+VTRJ	f3cd40dd	1048576	Niko-chan Battle (Japan) (Proto)	Japan		Proto		Bullet Proof Software	shooter	1	bts
+VVBJ	20688279	1048576	Virtual Bowling (Japan) (En)	Japan			1995	Athena	sports	1	
+VVFJ	526cc969	1048576	Virtual Fishing (Japan)	Japan			1995	Pack In Video	sports	1	bts
+VVGE	2199af41	2097152	Golf (USA)	USA			1995	Nintendo	sports	1	bts
+VVGJ	6ba07915	2097152	T&E Virtual Golf (Japan)	Japan			1995	Nintendo	sports	1	bts
+VVPE	736b40d6	1048576	Virtual League Baseball (USA)	USA			1995	Kemco	sports	1	bts
+VVPJ	9ba8bb5e	1048576	Virtual Pro Yakyuu '95 (Japan)	Japan			1995	Kemco	sports	1	bts
+VWCJ	133e9372	2097152	Virtual Boy Wario Land (Japan, USA) (En)	Japan,USA				Nintendo	platformer	1	bts
+VWEE	82a95e51	2097152	Waterworld (USA)	USA			1995	Ocean	shooter	1	bts
+VZRE	71553796	1048576	Zero Racers (Japan, USA) (En) (Switch Online)	Japan,USA		Switch Online					

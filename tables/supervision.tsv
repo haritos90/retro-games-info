@@ -1,0 +1,74 @@
+code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
+	01cb8364	65536	Eagle Plan (USA, Europe)	USA,Europe				Watara			bts
+	02e2c7ad	32768	Super Block (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	0a3db285	65536	Block Buster (USA, Europe)	USA,Europe				Watara	puzzle	1	bts
+	10dcc110	65536	Crystball (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	action		ts
+	112f5eed	65536	Happy Pairs (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	12c45309	32768	Climber (USA, Europe)	USA,Europe				Watara		1	bts
+	181d12dd	65536	Super Pang (USA, Europe)	USA,Europe				Watara			bts
+	1a89ac88	65536	PacBoy & Mouse (USA, Europe)	USA,Europe				Watara			bts
+	1e6836a2	65536	Cross High (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Bon Treasure	racing	1	ts
+	20225f5c	65536	Kitchen War (USA, Europe)	USA,Europe				Watara			bts
+	21864295	65536	Matta Blatta (USA, Europe)	USA,Europe				Watara			bts
+	24a115f9	65536	Witty Cat (USA, Europe)	USA,Europe				Watara			bts
+	25ddd6e1	65536	Hero Kid (USA, Europe)	USA,Europe				Watara			bts
+	2861de5e	32768	Final Combat (USA, Europe)	USA,Europe							bts
+	2bc03096	65536	Kabi Island - Gold in Island (USA, Europe)	USA,Europe				Watara			bts
+	32ccdf89	65536	Delta Hero (USA, Europe)	USA,Europe				Watara			bts
+	32e68d6f	65536	Juggler (USA, Europe)	USA,Europe				Watara			bts
+	345ca42a	32768	Dancing Block (USA, Europe)	USA,Europe				Watara			bts
+	3d5f3964	65536	Tasac 2010 (USA, Europe)	USA,Europe				Watara	shooter		bts
+	45204dc4	65536	Soccer Champion (USA, Europe)	USA,Europe				Watara	sports		bts
+	46fb22c5	65536	Scaffolder (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	4a458aa8	65536	Chimera (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	531f0b51	65536	Police Bust (USA, Europe)	USA,Europe				Watara			bts
+	552afa89	65536	Happy Race (USA, Europe)	USA,Europe				Watara			bts
+	581703be	65536	Galaxy Fighter (USA, Europe)	USA,Europe				Watara			bts
+	59c7ff64	65536	Super Kong (USA, Europe)	USA,Europe				Watara			bts
+	5e6706b9	65536	Brain Power (USA, Europe)	USA,Europe				Watara			bts
+	5ecfb674	32768	Carrier (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	puzzle		ts
+	69068337	65536	Treasure Hunter (USA, Europe) (Rev 1)	USA,Europe	Rev 1						ts
+	6bd7c885	65536	Hash Blocks (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	puzzle		ts
+	6f8abaf9	65536	Linear Racing (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	72a96443	65536	Classic Casino (USA, Europe)	USA,Europe				Watara			bts
+	748f9dae	65536	P-52 Sea Battle (USA, Europe)	USA,Europe				Watara			bts
+	7cd650c8	65536	Space Fighter (USA, Europe)	USA,Europe				Watara			bts
+	7d8a607f	65536	Jacky Lucky (USA, Europe)	USA,Europe				Watara			bts
+	7daed2eb	65536	Kung-Fu Street (USA, Europe)	USA,Europe				Watara			bts
+	7e05d84f	65536	2 in 1 - Block Buster + Cross High (USA, Europe)	USA,Europe						1	bts
+	8188b755	65536	Balloon Fight (USA, Europe)	USA,Europe				Watara	platformer		bts
+	85dc8111	65536	Olympic Trials (USA, Europe)	USA,Europe				Watara			bts
+	8dbb2c53	65536	Alien (USA, Europe)	USA,Europe				Watara	shooter	1	bts
+	917cab48	65536	Fatal Craft (USA, Europe)	USA,Europe				Watara			bts
+	96e2e6d7	65536	Majong (USA, Europe)	USA,Europe				Bon Treasure			bts
+	99bf6cf5	65536	Hero Hawk (USA, Europe)	USA,Europe				Watara			bts
+	9fb4db9a	524288	Journey to the West (USA)	USA							ts
+	a2b50209	65536	Crystball (USA, Europe)	USA,Europe							bts
+	a6cbb074	65536	Earth Defender (USA, Europe)	USA,Europe				Watara			bts
+	aa4372d4	65536	Jaguar Bomber (USA, Europe)	USA,Europe				Watara			bts
+	ab3bbf1a	262144	4 in 1 - Hash Block + Challenger Tank + Brain Power + Jacky Lucky (USA, Europe)	USA,Europe							
+	ad147842	65536	Thunder Shooting (USA, Europe)	USA,Europe				Watara			bts
+	af3ea0dd	32768	TV-Link (USA, Europe)	USA,Europe							ts
+	b494bc5c	65536	Galactic Crusader (USA, Europe)	USA,Europe				Watara	shooter		bts
+	bd004cb7	65536	Tennis Pro '92 (USA, Europe)	USA,Europe				Watara			bts
+	be9b6f10	65536	SSSnake (USA, Europe)	USA,Europe				Watara			bts
+	c1354952	65536	2 in 1 - Hash Blocks + Eagle Plan (USA, Europe)	USA,Europe							bts
+	c36bd216	65536	Recycle Design (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	c71131e4	65536	Assembloids (World) (Digital)	World		Digital					
+	c92382ce	65536	Challenger Tank (USA, Europe)	USA,Europe				Watara			bts
+	c99b985a	65536	Sonny X'Press (USA, Europe)	USA,Europe							bts
+	cef3f295	65536	Grand Prix (USA, Europe)	USA,Europe				Watara			bts
+	db0f463f	65536	Dream World (USA, Europe)	USA,Europe				Watara			bts
+	db35b809	65536	Treasure Hunter (USA, Europe)	USA,Europe				Watara			bts
+	db3fe76a	65536	Untouchable (USA, Europe)	USA,Europe				Watara			bts
+	e0266ce7	65536	Cave Wonders (USA, Europe)	USA,Europe				Watara			bts
+	e0bfe163	32768	Pyramid (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	e11a756c	65536	Popo Team (USA, Europe)	USA,Europe				Watara			bts
+	e406a91c	65536	Magincross (USA, Europe)	USA,Europe				Watara			bts
+	e5c2cfb5	65536	Bubble World (USA, Europe)	USA,Europe				Watara			bts
+	e5dce795	65536	Pacific Battle (USA, Europe)	USA,Europe				Watara			bts
+	e856875a	65536	Honey Bee (USA, Europe)	USA,Europe				Watara			bts
+	e9ea3ae0	65536	John Adventure (USA, Europe)	USA,Europe				Watara	puzzle		bts
+	eaa08104	65536	Tennis Pro '92 (USA, Europe)	USA,Europe							bts
+	eded8aec	65536	Chinese Checkers (USA, Europe)	USA,Europe				Watara	board		bts
+	fe5f9774	32768	Penguin Hideout (USA, Europe)	USA,Europe				Watara			bts
