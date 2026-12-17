@@ -38,7 +38,7 @@ def revision: test("^(Rev [0-9A-Za-z]+|[vV][0-9][0-9A-Za-z.]*)$");
 # A tag in the name that lists languages: "En", "En,Fr,De", "En,Fr+En,Es".
 def languages: test("^[A-Z][a-z](-[A-Za-z]+)?([,+][A-Z][a-z](-[A-Za-z]+)?)*$");
 
-def extension: ascii_downcase | capture("\\.(?<e>[a-z0-9]+)$")?.e // "";
+def extension: ascii_downcase | (capture("\\.(?<e>[a-z0-9]+)$")? | .e) // "";
 
 def wanted($only):
   if $only == "" then true

@@ -296,6 +296,9 @@ secrets=$(grep -o 'secrets\.[A-Z_]*' "$wf" | sort -u | tr '\n' ' ')
 for script in build.sh fetch.sh tests/run.sh; do
   bash -n "$root/$script" 2> /dev/null && ok "$script is valid bash" || bad "$script is valid bash"
 done
+# The runner's jq 1.7 refuses a field read straight after a question mark, as in `capture("x")?.e`.
+! grep -q -E '[])]\?\.[A-Za-z_]' "$root"/*.jq "$root"/*.sh \
+  && ok "no jq program reads a field straight after a question mark" || bad "no jq program reads a field straight after a question mark"
 [ "$(wc -c < "$root/LICENSE" | tr -d ' ')" = 35149 ] && ok "LICENSE is the GPL-3.0 text" || bad "LICENSE is the GPL-3.0 text"
 credits=$(awk '/^## Credits/ { on = 1; next } /^## / { on = 0 } on' "$root/README.md")
 missing=""

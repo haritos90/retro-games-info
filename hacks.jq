@@ -39,7 +39,7 @@ def title_kind: {"Hack": "hack", "Homebrew": "homebrew", "Prototype": "prototype
 # ".../RAPatches/raw/main/GBA/Translation/x.zip" and ".../RAPatches/raw/refs/heads/main/GBA/Hacks/x.zip".
 def patch_kind:
   if . == null then null
-  else (capture("/RAPatches/(raw|blob)/(refs/heads/)?[^/]+/[^/]+/(?<kind>[^/]+)/")?.kind // null)
+  else ((capture("/RAPatches/(raw|blob)/(refs/heads/)?[^/]+/[^/]+/(?<kind>[^/]+)/")? | .kind) // null)
        | if . == null then null else ascii_downcase | if . == "hacks" then "hack" else . end end
   end;
 
