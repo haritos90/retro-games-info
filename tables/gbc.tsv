@@ -1546,7 +1546,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	a97ea742	1048576	Puchi Carat (USA) (Proto 2) (SGB Enhanced) (GB Compatible)	USA		Proto 2|SGB Enhanced|GB Compatible		Taito	puzzle		
 	a98eec81	524288	Emo Cheng 2 - Fengyun Pian (Taiwan)	Taiwan							
 	a9905932	1048576	Pro Foot (France) (En,Fr,De,Es,It,Nl,Sv) (GB Compatible)	France		GB Compatible			sports		bts
-	a99a33dc	1048576	Wizardry I - Proving Grounds of the Mad Overlord (Japan) (En,Ja)	Japan			2001	Sir-tech	rpg	1	
+	a99a33dc	1048576	Wizardry I - Proving Grounds of the Mad Overlord (Japan) (En,Ja)	Japan			2001	Sir-tech	rpg	1	bts
 	a9a24479	262144	Tiledentity (World) (v1.0) (GB Compatible)	World	v1.0	GB Compatible					
 	a9a89dda	1048576	Puchi Carat (Europe) (SGB Enhanced) (GB Compatible)	Europe		SGB Enhanced|GB Compatible		Taito	puzzle		bts
 	a9b8f072	1048576	Hyper Olympic - Winter 2000 (Japan)	Japan			2000	Konami	sports	1	bts
@@ -1927,7 +1927,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d399b25c	1048576	Supermarket Spree DX (World) (v1.3) (GB Compatible)	World	v1.3	GB Compatible					
 	d4149106	524288	Mythri (USA) (Proto 2)	USA		Proto 2	2001				
 	d44c9806	524288	Super Donkey Kong 5 (Taiwan) (En) (Rumble Version)	Taiwan		Rumble Version					
-	d44d3596	1048576	Wizardry III - Diamond no Kishi (Japan) (En,Ja)	Japan			2001	ASCII Corporation	rpg		
+	d44d3596	1048576	Wizardry III - Diamond no Kishi (Japan) (En,Ja)	Japan			2001	ASCII Corporation	rpg		bts
 	d457cc6c	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		ts
 	d45ac039	2097152	Pokemon - Versione Cristallo (Italy)	Italy				Nintendo	rpg	1	bts
 	d45cca53	4194304	Yu-Gi-Oh! Duel Monsters 4 - Combat de Grand Duelliste - Deck Yugi (World) (Fr) (v1.1) (Early Days Collection)	World	v1.1	Early Days Collection					
@@ -2020,7 +2020,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	dd537a3b	131072	Love is Dead (World) (Proto) (GB Compatible)	World		Proto|GB Compatible					
 	dd5d3713	1048576	Hoyle Card Games (USA)	USA			2000	Sierra	strategy	2	bts
 	dd716efe	1048576	Godzilla - The Series (USA) (En,Fr,De) (GB Compatible)	USA		GB Compatible		Crave Entertainment	fighting	1	bts
-	dd727f1a	1048576	Wizardry II - Llylgamyn no Isan (Japan) (En,Ja)	Japan			2001	ASCII Corporation	rpg	1	
+	dd727f1a	1048576	Wizardry II - Llylgamyn no Isan (Japan) (En,Ja)	Japan			2001	ASCII Corporation	rpg	1	bts
 	dd7666ce	1048576	Nakayoshi Cooking Series 3 - Tanoshii Obentou (Japan)	Japan			2001	MTO Co			bts
 	dd81f722	2097152	RunieStory (World) (v1.1)	World	v1.1						
 	dd8b189e	1048576	Polaris SnoCross (USA) (Rumble Version)	USA		Rumble Version	2000	Vatical Entertainment	racing		bts
