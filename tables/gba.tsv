@@ -3,12 +3,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	01afb2f7	3272652	Oggo Boggo (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	059df363	5615936	Toll Runner (World) (Demo 2)	World		Demo 2					
 	05e327d1	122052	Gap-Man (World)	World							
-	069607d0	4506328	Celeste Classic 2 (World)	World							
-	07595773	131072	Minicraft (World) (v1.1)	World	v1.1						
+	069607d0	4506328	Celeste Classic 2 (World)	World							bts
+	07595773	131072	Minicraft (World) (v1.1)	World	v1.1						bts
 	07a021a5	2285568	Space Evangelion (World) (Proto) (GBA Jam 2024)	World		Proto|GBA Jam 2024					
-	08a20dc9	205756	Mai Nurse (World) (v1.02)	World	v1.02						
+	08a20dc9	205756	Mai Nurse (World) (v1.02)	World	v1.02						b
 	08a7ec46	2348380	4x4 Off-Roaders (Europe) (Proto)	Europe		Proto					bts
-	09b777ea	1504920	Feline (World) (GBA Jam 2021)	World		GBA Jam 2021					
+	09b777ea	1504920	Feline (World) (GBA Jam 2021)	World		GBA Jam 2021					bts
 	09c7c895	33554432	Lord of the Rings IV, The - The Fellowship of the Ring (USA)	USA							
 	09d723e2	3126100	Pipe Spin (World) (GBA Jam 2021)	World		GBA Jam 2021					
 	09e21865	5956804	Holy Hell (World) (Proto) (NEO Coding Compo 2012)	World		Proto|NEO Coding Compo 2012					
@@ -23,84 +23,84 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0edc97d9	1350536	Space Twins (World) (Proto)	World		Proto					
 	0fe153c5	1739504	Waimanu - Grinding Blocks Adventure (World) (NEO Coding Compo 2013)	World		NEO Coding Compo 2013					
 	107de6b7	4194304	2004Mbit Competition (World)	World							
-	107f69e0	4194304	Apotris (World) (v4.0.2)	World	v4.0.2						
-	11044eb3	964520	Toadally Awesome (World) (GBA Jam 2021) (Unlocked)	World		GBA Jam 2021|Unlocked					
+	107f69e0	4194304	Apotris (World) (v4.0.2)	World	v4.0.2						bts
+	11044eb3	964520	Toadally Awesome (World) (GBA Jam 2021) (Unlocked)	World		GBA Jam 2021|Unlocked					b
 	117183cc	8388608	Uranus Zero - Sun Tear (World) (En,Fr)	World							
 	11870bd9	33554432	Pokemon - Leaf Green (USA) (Pirate)	USA		Pirate					
 	15c693c2	544456	Ninja Tower (World) (Proto) (GBA Jam 2024)	World		Proto|GBA Jam 2024					
 	15e60fb1	4194304	Gravity (World)	World							
 	1608f6db	33554432	Gu Huo Lang 4 (Taiwan)	Taiwan							
 	16d294d1	33554432	Shiruike II - Yu Meiren (Taiwan)	Taiwan							
-	1821da49	33506864	BeatBeast (World) (GBA Jam 2024)	World		GBA Jam 2024					
+	1821da49	33506864	BeatBeast (World) (GBA Jam 2024)	World		GBA Jam 2024					bts
 	1822f291	17901224	Trials of Chaos (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	18ce5322	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							
+	18ce5322	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							b
 	18f2166d	5125100	Misfortune Advance (World)	World							
-	1a1397de	1823864	Another World (World) (Fr) (v1.2)	World	v1.2						
+	1a1397de	1823864	Another World (World) (Fr) (v1.2)	World	v1.2						b
 	1b463c9e	7609632	Uranus Zero EV (World) (En,Fr) (v1.1)	World	v1.1						
 	1c4b5dcf	262144	2048 (World) (v1.3.1)	World	v1.3.1						
 	1c82463d	16777216	Yu-Gi-Oh! Duel Monsters Expert 3 EX (Japan) (En,Ja,Fr,De,Es,It) (Early Days Collection)	Japan		Early Days Collection					
 	1ccfbe29	4058684	Codename Hacker (World) (En,Fr)	World							
 	1dffb414	964484	Jurl (World) (v1.0c)	World	v1.0c						
 	1eb0f64d	9437768	Drawing a Leviathan (World)	World							
-	1ebddded	16777216	Alice Sisters (World) (En,Ja,Fr)	World							
+	1ebddded	16777216	Alice Sisters (World) (En,Ja,Fr)	World							b
 	20fb4537	2229076	Barbarian (USA, Europe) (En,Fr) (Proto 1)	USA,Europe		Proto 1					
 	227d2581	16777216	Yu-Gi-Oh! - The Sacred Cards (Europe) (En,Fr,De,Es,It) (v1.1) (Early Days Collection)	Europe	v1.1	Early Days Collection					
 	2342e91e	16565008	Blind Jump (World) (En,Fr,It,Zh,Ru) (Proto)	World		Proto					
 	234a42a5	1924768	City Connection (World) (Fr) (v1.7)	World	v1.7						
 	2517ef1e	42360	YakOnTaks (World)	World							
 	26dee7b7	1450612	Army Men - Sarge's Heroes (USA, Europe) (Proto 2)	USA,Europe		Proto 2					
-	27055186	1449956	With the Last Moonbeam (World) (v1.0.1)	World	v1.0.1						
-	2796f04d	1048576	Super Panda (USA)	USA							
+	27055186	1449956	With the Last Moonbeam (World) (v1.0.1)	World	v1.0.1						bts
+	2796f04d	1048576	Super Panda (USA)	USA							bs
 	27a52ea7	8388608	Yu-Gi-Oh! - The Eternal Duelist Soul (USA) (Early Days Collection)	USA		Early Days Collection					
 	27f7b403	1048576	Play-Yan (Japan)	Japan							bts
-	28108d5e	807876	notenogram (World) (v1.1)	World	v1.1						
+	28108d5e	807876	notenogram (World) (v1.1)	World	v1.1						b
 	282e6408	8388608	RoboCop (USA) (Proto)	USA		Proto					
 	28985872	960088	Elite AGB (World) (v1.4.1)	World	v1.4.1						
 	2931d6a8	33554432	Yggdra Union - We'll Never Fight Alone (Europe)	Europe							bts
-	297d664b	1934808	Zipline Zapper (World) (GBA Jam 2024)	World		GBA Jam 2024					
+	297d664b	1934808	Zipline Zapper (World) (GBA Jam 2024)	World		GBA Jam 2024					b
 	297dcb65	8388608	Yu-Gi-Oh! - Destiny Board Traveler (USA) (Early Days Collection)	USA		Early Days Collection					
 	298d627b	4194304	Frank Herbert's Dune - Ornithopter Assault (Europe) (En,Fr,De,Es,It) (Proto)	Europe		Proto		Cryo Interactive	shooter		bts
 	2af2da4e	1184496	Gematrix (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	2afd6ff9	8388608	Punch King - Arcade Boxing (World) (Evercade)	World		Evercade					
-	2b077058	8388608	Duke Nukem Advance (World) (En,Fr,De,It) (Evercade)	World		Evercade					
+	2afd6ff9	8388608	Punch King - Arcade Boxing (World) (Evercade)	World		Evercade					bts
+	2b077058	8388608	Duke Nukem Advance (World) (En,Fr,De,It) (Evercade)	World		Evercade					bts
 	2c7af7e8	33554432	Chaoji Maliou DX (Taiwan)	Taiwan							
 	2e809f33	8388608	Yu-Gi-Oh! Duel Monsters 5 Expert 1 (Japan) (Early Days Collection)	Japan		Early Days Collection					
 	2f843cbb	501400	Titei Senki Advance (World)	World							
 	307f7d77	259192	Castle Master (World)	World							
-	31265c5d	16777216	Shantae Advance - Risky Revolution (World) (Limited Run Games)	World		Limited Run Games					
+	31265c5d	16777216	Shantae Advance - Risky Revolution (World) (Limited Run Games)	World		Limited Run Games					bs
 	3178488f	1352899	Shadow - A Parable (World) (Audio)	World		Audio					
-	318f1504	2308528	Powerpig (World) (NEO Coding Compo 2013)	World		NEO Coding Compo 2013					
-	3212c09b	16777216	Broken Circle (World) (En,It)	World				Piko Interactive	adventure	1	
-	3346891f	1710888	Anguna - Warriors of Virtue (World) (v0.95)	World	v0.95			Nathan Tolbert	adventure	1	
+	318f1504	2308528	Powerpig (World) (NEO Coding Compo 2013)	World		NEO Coding Compo 2013					bts
+	3212c09b	16777216	Broken Circle (World) (En,It)	World				Piko Interactive	adventure	1	bts
+	3346891f	1710888	Anguna - Warriors of Virtue (World) (v0.95)	World	v0.95			Nathan Tolbert	adventure	1	bs
 	34220044	2793156	NEONnoir (World)	World							
 	3442f9cf	1681812	Perplexus Diodomin (Europe) (Proto)	Europe		Proto					
-	3444a7ae	1523780	Blood Drive (World) (GBA Jam Week)	World		GBA Jam Week					
-	34e118e5	1575852	Tiger Rescue (World)	World							
+	3444a7ae	1523780	Blood Drive (World) (GBA Jam Week)	World		GBA Jam Week					bts
+	34e118e5	1575852	Tiger Rescue (World)	World							bts
 	34f2ef47	1717944	Yoshi Sample (Japan) (En) (Tech Demo)	Japan		Tech Demo					ts
 	36f8ba9c	3145728	Inky and the Alien Aquarium (World) (Demo 2)	World		Demo 2					
 	378d6da7	4830098	Turok Advance (Unknown) (Proto) (Dark Version)			Unknown|Proto|Dark Version					bts
-	37e7ee7d	131072	Minicraft (World) (v1.2)	World	v1.2						
+	37e7ee7d	131072	Minicraft (World) (v1.2)	World	v1.2						bts
 	39d6aef6	10766643	Funkin GBA (World) (Proto 1)	World		Proto 1					
 	3abc30bd	33554432	2 in 1 Game Pack - Spider-Man + Spider-Man 2 (USA) (En,Fr,De+En,Fr,De,Es)	USA							bts
 	3ac16d5c	1057008	Ring Dash (World)	World							
-	3b936e97	784216	notenogram (World) (GBA Jam 2022)	World		GBA Jam 2022					
-	3c31501c	3482456	Butano Fighter (World)	World							
-	3db7a213	262144	Action Replay GBX (Europe) (En,Fr,De,It) (v3.1)	Europe	v3.1						
+	3b936e97	784216	notenogram (World) (GBA Jam 2022)	World		GBA Jam 2022					b
+	3c31501c	3482456	Butano Fighter (World)	World							bts
+	3db7a213	262144	Action Replay GBX (Europe) (En,Fr,De,It) (v3.1)	Europe	v3.1						b
 	3e1705e2	33554432	Master System 106-in-1 (World) (Pirate)	World		Pirate					
 	3e1b693a	33554432	Spider-Man 3 (USA)	USA							bts
 	3e276294	16777216	Yu-Gi-Oh! - Day of the Duelist - World Championship Tournament 2005 (Europe) (En,Ja,Fr,De,Es,It) (Early Days Collection)	Europe		Early Days Collection					
-	3f127891	7957428	Varooom 3D (World) (GBA Jam 2021)	World		GBA Jam 2021					
+	3f127891	7957428	Varooom 3D (World) (GBA Jam 2021)	World		GBA Jam 2021					bs
 	3f3025dc	4176236	Cronela's Mansion (World) (Demo 1)	World		Demo 1					
 	3f7108ec	3454668	Ayu Ayu Panic Advance (World) (v1.02)	World	v1.02						
 	3fc75439	1048576	Action Replay MAX (Europe)	Europe							
 	401e10ea	3690631	Turok Advance (Unknown) (Proto) (Earlier)			Unknown|Proto|Earlier					bts
-	41ea5b0b	1775856	Anguna - Warriors of Virtue (World) (v0.95) (Itch.io)	World	v0.95	Itch.io					
+	41ea5b0b	1775856	Anguna - Warriors of Virtue (World) (v0.95) (Itch.io)	World	v0.95	Itch.io					bs
 	42346d49	8618976	Green Memories (World) (v1.5.0) (Flash64)	World	v1.5.0	Flash64					
-	4304bd2d	262144	Action Replay (Europe) (En,Fr,De,It) (v3.3)	Europe	v3.3						
+	4304bd2d	262144	Action Replay (Europe) (En,Fr,De,It) (v3.3)	Europe	v3.3						b
 	4431021a	543552	BoulderCrash GBA (World)	World							
 	44e603a2	92616	Stepper (World) (v1.8)	World	v1.8						
-	44ea10fa	2278832	Powder (World) (v1.18)	World	v1.18						
-	45bb6f4e	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							
+	44ea10fa	2278832	Powder (World) (v1.18)	World	v1.18						bts
+	45bb6f4e	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							b
 	4683dbb5	33554432	Ultraman - Confrontation Between Justice and Evil (Russia)	Russia							
 	46ad658a	485108	Flood (World) (Proto)	World		Proto					
 	46d31560	3986555	Galacard Advance (World)	World							
@@ -111,73 +111,73 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	4b67247c	33554432	Crash Advance IV (USA)	USA							
 	4baa947c	286184	Tristam Island (World) (v9) (Digital)	World	v9	Digital					
 	4cfb40d2	16250380	Skyland (World) (Proto 5)	World		Proto 5					
-	4d099541	575204	Flappy Bird (World)	World							
+	4d099541	575204	Flappy Bird (World)	World							b
 	4e6e3e92	1539888	Army Men - Sarge's Heroes (USA, Europe) (Proto 7)	USA,Europe		Proto 7					
 	4ee84f31	336456	ZenF (World) (v1.1)	World	v1.1						
 	4f39c174	33554432	Harry Potter Collection (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)	Europe							bts
 	4f3e7427	131072	Xploder Advance (Europe)	Europe							
-	4ffa611d	1449956	With the Last Moonbeam (World)	World							
+	4ffa611d	1449956	With the Last Moonbeam (World)	World							bts
 	51ef4700	33554432	Digimon - Ruby and Sapphire (USA)	USA							
 	5247772c	8388608	Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)	Europe		Virtual Console		Capcom	rpg	2	bts
 	52957c3a	524288	Manolo & Benito (World)	World							
 	52dac8c6	1365740	Airball (World) (v1.3)	World	v1.3						
 	52f463fe	33554432	Crayon Shin-chan - Densetsu o Yobu Omake no Miyako Shockgaan! (Japan)	Japan							bts
 	53437bd0	1125492	Mooncat's Trio (World) (v1.2)	World	v1.2						
-	534a0f4d	1930492	uCity Advance (World) (v1.0.2)	World	v1.0.2						
+	534a0f4d	1930492	uCity Advance (World) (v1.0.2)	World	v1.0.2						bs
 	536669c1	8388608	Digimon Rury (USA)	USA							
 	53d4f7c5	4237460	Rick Dangerous (World)	World							
 	53f4cac1	527040	Goldrunner (World)	World							
-	54ff2e56	1714000	Anguna - Warriors of Virtue (World) (v0.93)	World	v0.93						
-	55ae4312	4194304	Apotris (World) (v3.4.5)	World	v3.4.5						
-	55c25c4a	4194304	Worms Blast (World) (En,Fr,De,Es,It) (Evercade)	World		Evercade					
+	54ff2e56	1714000	Anguna - Warriors of Virtue (World) (v0.93)	World	v0.93						bs
+	55ae4312	4194304	Apotris (World) (v3.4.5)	World	v3.4.5						bts
+	55c25c4a	4194304	Worms Blast (World) (En,Fr,De,Es,It) (Evercade)	World		Evercade					bts
 	55ccd78c	1933188	Globlins! (World) (Demo 2) (MAGFest 2025)	World		Demo 2|MAGFest 2025					
 	57106dbc	1442016	Globlins! (World) (Demo 1) (GBA Jam 2024)	World		Demo 1|GBA Jam 2024					
 	586c4345	10498128	Chip Advance (World) (En,Fr) (v2.1)	World	v2.1						
-	5a5ef8e3	4194304	Lord of the Rings, The - The Return of the King (USA)	USA							
-	5a64b473	8350032	Kien (World) (Incube8 Games)	World		Incube8 Games					
-	5aa30d90	3336260	Luggage Retrieval Officer (World)	World							
-	5ad72359	262144	Action Replay GBX (Europe)	Europe							
-	5be69b8d	524288	Metal Warrior 4 - Agents of Metal (World) (v1.1)	World	v1.1						
-	5c1fb22d	6235380	Sips (World) (GBA WinterJam 2023)	World		GBA WinterJam 2023					
+	5a5ef8e3	4194304	Lord of the Rings, The - The Return of the King (USA)	USA							bts
+	5a64b473	8350032	Kien (World) (Incube8 Games)	World		Incube8 Games					b
+	5aa30d90	3336260	Luggage Retrieval Officer (World)	World							b
+	5ad72359	262144	Action Replay GBX (Europe)	Europe							b
+	5be69b8d	524288	Metal Warrior 4 - Agents of Metal (World) (v1.1)	World	v1.1						bts
+	5c1fb22d	6235380	Sips (World) (GBA WinterJam 2023)	World		GBA WinterJam 2023					bs
 	5c369367	3445528	Dungeon Durban (World) (v1.1.0)	World	v1.1.0						
 	5d162f27	2987996	Barbarian (USA, Europe) (En,Fr) (Proto 2)	USA,Europe		Proto 2					
 	5d69858b	141744	Deimos Defender (World)	World							
 	5dc17eee	33554432	Disney Cart (USA)	USA							
-	5ec91001	386508	Deflektor (World) (v1.1)	World	v1.1						
+	5ec91001	386508	Deflektor (World) (v1.1)	World	v1.1						bs
 	5f9b4211	546392	Elite - The New Kind (World) (v1.7.1)	World	v1.7.1						
 	63524b0f	524288	GB-A TV Tuner PAL (China) (v1.3)	China	v1.3						
 	637dc1aa	747872	Eliminator GBA (World) (Proto)	World		Proto					
 	63c1cc2c	811840	Anguna - Warriors of Virtue (World) (Demo 2)	World		Demo 2					
 	652a2ebe	33554432	X Zhan Jing (Taiwan)	Taiwan							
-	6534185e	109072	Google Dino Advance (World) (v1.0.1)	World	v1.0.1						
+	6534185e	109072	Google Dino Advance (World) (v1.0.1)	World	v1.0.1						b
 	65a8d986	4934608	Rick Dangerous 2 (World)	World							
-	67ab8688	6493124	Green Memories (World) (v1.4.7)	World	v1.4.7						
-	67d3361f	2725504	Agoria - Ode to Fate (World)	World							
+	67ab8688	6493124	Green Memories (World) (v1.4.7)	World	v1.4.7						bts
+	67d3361f	2725504	Agoria - Ode to Fate (World)	World							b
 	6821c1f3	16777216	Yu-Gi-Oh! - Reshef of Destruction (Europe) (En,Fr,De,Es,It) (Early Days Collection)	Europe		Early Days Collection					
 	685524d6	553380	Franko 2 - No Mercy (Europe) (Proto)	Europe		Proto					
 	69687f2b	1116952	Ring Dash (World) (v1.0c)	World	v1.0c						
 	6abf352d	16777216	Metal Slug - Super Vehicle-001 (Japan) (En) (Proto)	Japan		Proto					bts
-	6f019a88	540296	Sushi the Cat (World)	World							
+	6f019a88	540296	Sushi the Cat (World)	World							bts
 	6f0d43b0	657248	CHEESYchords (World) (v1.1)	World	v1.1						
 	6f749a70	16777216	Yu-Gi-Oh! - 7 Trials to Glory - World Championship Tournament 2005 (USA) (En,Ja,Fr,De,Es,It) (Early Days Collection)	USA		Early Days Collection					
 	6fbbbeec	1595012	Bloxorz (World) (v1.1)	World	v1.1						
-	702b46c6	6937812	Green Memories (World) (v1.4.4)	World	v1.4.4						
+	702b46c6	6937812	Green Memories (World) (v1.4.4)	World	v1.4.4						bts
 	730a5dd6	332724	Rushed Hack Job, A (World) (GBA Jam 2022)	World		GBA Jam 2022					
 	77e2d5f0	557936	Nebulus (World) (v1.2)	World	v1.2						
-	78b81bbc	6639328	Green Memories (World) (v1.2.0)	World	v1.2.0						
-	78dd4edc	8388608	Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)	USA		Virtual Console	2005	Capcom	rpg	2	
+	78b81bbc	6639328	Green Memories (World) (v1.2.0)	World	v1.2.0						bts
+	78dd4edc	8388608	Mega Man - Battle Network 5 - Team Colonel (USA) (Virtual Console)	USA		Virtual Console	2005	Capcom	rpg	2	bts
 	799a1e40	8388608	Mario Pinball Land (USA) (Kiosk, GameCube)	USA		Kiosk, GameCube	2004	Nintendo	arcade	1	bts
 	7ae83acf	16377484	Bygone Snow (World)	World							
 	7c200ed5	569704	MazezaM (World) (NEO Coding Compo 2013)	World		NEO Coding Compo 2013					
 	7d7b8695	250560	Tigermoth (World) (Proto)	World		Proto					
-	7d8c00d3	1693656	Anguna - Warriors of Virtue (World) (Evercade)	World		Evercade					
+	7d8c00d3	1693656	Anguna - Warriors of Virtue (World) (Evercade)	World		Evercade					bs
 	7de61966	262144	Action Replay GBX (Italy)	Italy							
 	7e5bc83d	8388608	Megaman - Battle Network 5 - Team Protoman (Europe) (Virtual Console)	Europe		Virtual Console		Capcom	strategy	2	bts
-	7e8c875c	7662780	Green Memories (World) (v1.4.8)	World	v1.4.8						
-	7ec3485e	524288	Metal Warrior 4 - Agents of Metal (World) (v1.3)	World	v1.3						
+	7e8c875c	7662780	Green Memories (World) (v1.4.8)	World	v1.4.8						bts
+	7ec3485e	524288	Metal Warrior 4 - Agents of Metal (World) (v1.3)	World	v1.3						bts
 	7ecb7529	33554432	Shamu's Deep Sea Adventures (USA)	USA							bts
 	7edb6e6e	4238368	Rick Dangerous (World) (NEO Coding Compo 2013)	World		NEO Coding Compo 2013					
-	7f36d6f0	194784	Battle Picross (World)	World							
+	7f36d6f0	194784	Battle Picross (World)	World							b
 	7ffb6699	1153372	CHEESYchords (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	80283aec	184676	Lau Gurpil (World) (Demo 2)	World		Demo 2					
 	8040b20c	16777216	Yu-Gi-Oh! Duel Monsters 7 - Kettou Toshi Densetsu (Japan) (v1.1) (Early Days Collection)	Japan	v1.1	Early Days Collection					
@@ -185,8 +185,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	81462aba	8388608	Jixie Ren Dazhan - Zhongjie Ban (Taiwan)	Taiwan							
 	8152384d	4194304	Uranus (World)	World							
 	81b449a6	251816	GBA Tactics (World) (Proto) (NEO Coding Compo 2006)	World		Proto|NEO Coding Compo 2006					
-	82d431a4	247232	2048 (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	82fd50cb	4194304	Ninja Cop (Europe) (Limited Run Games)	Europe		Limited Run Games					
+	82d431a4	247232	2048 (World) (GBA Jam 2024)	World		GBA Jam 2024					b
+	82fd50cb	4194304	Ninja Cop (Europe) (Limited Run Games)	Europe		Limited Run Games					bts
 	833d052a	691516	Frost Princess (World) (GBA Winter Jam 2021)	World		GBA Winter Jam 2021					
 	83dca48c	859244	Discrete Orange (World) (Demo 3)	World		Demo 3					
 	8496bc19	561236	Prehistorik Kart (USA, Europe) (Proto)	USA,Europe		Proto					
@@ -194,7 +194,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8515069c	2059172	Discrete Orange (World) (Demo 1) (GBA Jam 2024)	World		Demo 1|GBA Jam 2024					
 	85493f2c	4194304	Mario Kart Advance (Japan) (3DS Virtual Console)	Japan		3DS Virtual Console	2001	Nintendo	racing	4	bts
 	86a602ab	33554432	Pokemon - Sapphire Version - Gotta Catch 'em All! (USA) (Pirate)	USA		Pirate					
-	86c4f772	2010358	Another World (World) (En,Fr) (v2.1)	World	v2.1			Foxysofts	action	1	
+	86c4f772	2010358	Another World (World) (En,Fr) (v2.1)	World	v2.1			Foxysofts	action	1	b
 	8724750b	4194304	iQue Reader (China)	China							bts
 	88aae191	16777216	Yu-Gi-Oh! - World Championship Tournament 2004 (Europe) (En,Ja,Fr,De,Es,It) (Early Days Collection)	Europe		Early Days Collection					
 	88ec163b	16777216	Yu-Gi-Oh! Duel Monsters International 2 (Japan) (En,Ja) (Early Days Collection)	Japan		Early Days Collection					
@@ -207,51 +207,51 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8e0a9112	33554432	Sonic 3 - Fighter Sonic (USA)	USA							
 	8ee0ed6f	4194304	Mojie Qibing (Taiwan)	Taiwan							
 	8ee6b303	33554432	Rayman IV (Russia)	Russia							
-	8ee6d3d5	33554432	Teenage Mutant Ninja Turtles 2 (USA)	USA							
+	8ee6d3d5	33554432	Teenage Mutant Ninja Turtles 2 (USA)	USA							b
 	8f31e9c6	8388608	I-Ninja (USA) (Proto)	USA		Proto					
 	8f47fa54	4194304	Zook Man ZX4 (Taiwan)	Taiwan							
 	8f482df4	33554432	Harry Potter IV (USA)	USA							
 	8ff9915b	3345358	Time for The Chickens to Go to Sleep (World) (Auto Demo) (GBA Jam 2021)	World		Auto Demo|GBA Jam 2021					
-	9027917f	8388608	Qwak (Europe) (En,Fr,De,Es,It)	Europe			2006	Jamie Woodhouse	action	1	
+	9027917f	8388608	Qwak (Europe) (En,Fr,De,Es,It)	Europe			2006	Jamie Woodhouse	action	1	bs
 	91344285	304344	Bounty Hunter X (World)	World							
 	91768d65	5732592	Trogdor! (World) (v3.1)	World	v3.1						
 	91d29e6f	347752	Cat-Venture (World) (Demo 2)	World		Demo 2					
 	92243509	1414244	Hexa Virus (World)	World							
-	9255c170	33554432	Mario DX (USA)	USA							
+	9255c170	33554432	Mario DX (USA)	USA							bs
 	92852a72	16777216	iQue Video & Audio (China)	China							bts
-	940f385e	4194304	Super Bubble Pop (World) (Evercade)	World		Evercade					
-	95503690	16225608	Tremblay Island (World)	World							
-	965a1a75	25516708	Inheritors of the Oubliette (World) (GBA Jam 2021)	World		GBA Jam 2021					
+	940f385e	4194304	Super Bubble Pop (World) (Evercade)	World		Evercade					bts
+	95503690	16225608	Tremblay Island (World)	World							bts
+	965a1a75	25516708	Inheritors of the Oubliette (World) (GBA Jam 2021)	World		GBA Jam 2021					bts
 	97be09ce	482704	Quokka Wokka (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	97d3c875	1048576	Join 4 Together (World) (Proto)	World		Proto					
 	98235433	33554432	Happy Feet (USA) (En,Fr)	USA							bts
 	9923c8df	10005152	Work Life (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	9ab229b1	908700	Necropolis (World) (GBA Jam 2021)	World		GBA Jam 2021					
+	9ab229b1	908700	Necropolis (World) (GBA Jam 2021)	World		GBA Jam 2021					bts
 	9ad94c62	262144	GameShark GBA (USA)	USA							
 	9b76b90b	33554432	Crash & Spyro Superpack - Spyro Orange - The Cortex Conspiracy + Crash Bandicoot Purple - Ripto's Rampage (USA)	USA							bts
-	9b777cba	4194304	Apotris (World) (v4.1.0)	World	v4.1.0						
+	9b777cba	4194304	Apotris (World) (v4.1.0)	World	v4.1.0						bts
 	9c249666	1048576	Pro Action Replay (Japan)	Japan							
 	9c5d3395	3377424	Dungeon Durban (World) (v1.0.1)	World	v1.0.1						
-	9cc88417	1924948	uCity Advance (World)	World							
+	9cc88417	1924948	uCity Advance (World)	World							bs
 	9dc4dc05	4194304	Rockman & Crystal (USA)	USA							
 	9df6ae4f	203440	2048 Pool (World)	World							
-	9ec140d3	1048576	Ping-Pong Diplomacy Advance (World)	World							
+	9ec140d3	1048576	Ping-Pong Diplomacy Advance (World)	World							bts
 	9ef46f34	4830066	Turok Advance (Unknown) (Proto) (Bright Version)			Unknown|Proto|Bright Version					bts
 	9f64379c	16777216	Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (USA) (En,Ja,Fr,De,Es,It) (Early Days Collection)	USA		Early Days Collection					
-	9fa9f00f	6937384	Green Memories (World) (v1.4.2)	World	v1.4.2						
-	a0911541	8388608	Mega Man - Battle Network 5 - Team Protoman (USA) (Virtual Console)	USA		Virtual Console	2005	Capcom	strategy	2	
-	a0f5cde4	4194304	Ninja Five-O (USA) (Limited Run Games)	USA		Limited Run Games					
+	9fa9f00f	6937384	Green Memories (World) (v1.4.2)	World	v1.4.2						bts
+	a0911541	8388608	Mega Man - Battle Network 5 - Team Protoman (USA) (Virtual Console)	USA		Virtual Console	2005	Capcom	strategy	2	bts
+	a0f5cde4	4194304	Ninja Five-O (USA) (Limited Run Games)	USA		Limited Run Games					bts
 	a155df23	344720	Wreckage (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	a217374f	10800880	Healz (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	a234813c	1775660	Anguna - Warriors of Virtue (World) (Retro-Bit Generations)	World		Retro-Bit Generations					
+	a234813c	1775660	Anguna - Warriors of Virtue (World) (Retro-Bit Generations)	World		Retro-Bit Generations					bs
 	a340bb33	132936	Rushed Adventure (World) (Proto) (GBA Jam 2024)	World		Proto|GBA Jam 2024					
-	a354d555	1729120	Anguna - Warriors of Virtue (World) (Patreon)	World		Patreon					
+	a354d555	1729120	Anguna - Warriors of Virtue (World) (Patreon)	World		Patreon					bs
 	a35d87de	353052	Cat's Curse (World)	World							
 	a36c0258	25336100	Skyland (World) (Proto 6)	World		Proto 6					
 	a3eed091	33554432	Legend of Spyro, The - The Eternal Night (Europe) (En,Fr,De,Es,It,Nl)	Europe							bts
 	a58bfa21	23642396	Hero Core (World)	World							
-	a6e47443	1925124	uCity Advance (World) (v1.0.1) (GBA Jam 2021)	World	v1.0.1	GBA Jam 2021					
-	a9014760	10592124	Inheritors of the Oubliette (World) (v1.2)	World	v1.2						
+	a6e47443	1925124	uCity Advance (World) (v1.0.1) (GBA Jam 2021)	World	v1.0.1	GBA Jam 2021					bs
+	a9014760	10592124	Inheritors of the Oubliette (World) (v1.2)	World	v1.2						bts
 	ab42f086	752448	Spout GBA (World)	World							
 	ab5ae65b	1210608	Glacia Dungeon (World) (En,Es,Ru,Ro) (v1.5.2)	World	v1.5.2						
 	ac355418	8388608	Shuma Guaishou - Hongbaoshi Ban (Taiwan)	Taiwan							
@@ -261,7 +261,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ada914c3	4194304	Ebobo (World)	World							
 	adbcba92	7610684	Uranus Zero EV (World) (En,Fr)	World							
 	ae3fa4b1	8616724	Green Memories (World) (v1.5.0)	World	v1.5.0						
-	aec144b3	52520	Donsol (World)	World							
+	aec144b3	52520	Donsol (World)	World							b
 	af572de8	15894868	Skyland (World) (Proto 2)	World		Proto 2					
 	afdf2c03	371136	Brush Rush (World) (Proto) (GBA WinterJam 2023)	World		Proto|GBA WinterJam 2023					
 	b23339ce	16777216	Yu-Gi-Oh! - Reshef of Destruction (USA) (Early Days Collection)	USA		Early Days Collection					
@@ -270,14 +270,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b2d4eeb3	105428	Lau Gurpil (World) (Demo 1)	World		Demo 1					
 	b4155816	400768	Cat-Venture (World) (Demo 1) (GBA Jam 2024)	World		Demo 1|GBA Jam 2024					
 	b8653e59	33554432	Happy Feet (Europe) (En,Fr,De,Es,It)	Europe							bts
-	b86cc21c	8866693	Dungeon Tactics Advance (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	ba271987	1710624	Anguna - Warriors of Virtue (World) (v0.92)	World	v0.92						
+	b86cc21c	8866693	Dungeon Tactics Advance (World) (GBA Jam 2024)	World		GBA Jam 2024					bts
+	ba271987	1710624	Anguna - Warriors of Virtue (World) (v0.92)	World	v0.92						bs
 	bb3a4566	677920	Coin Adventure (World)	World							
 	bb9e889f	33554432	Pokemon - Fire Red (USA) (Pirate)	USA		Pirate					
 	bdac8c98	16777216	Yu-Gi-Oh! Duel Monsters 8 - Hametsu no Daijashin (Japan) (Early Days Collection)	Japan		Early Days Collection					
 	beff35ab	120072	Donkey Kong 2 (USA)	USA							
 	bf53a3d2	33554432	Yggdra Union (Japan)	Japan							bts
-	bf7f144d	1546448	Detective Monroe - Murder at Sea (World) (GBA Jam 2024)	World		GBA Jam 2024					
+	bf7f144d	1546448	Detective Monroe - Murder at Sea (World) (GBA Jam 2024)	World		GBA Jam 2024					bts
 	bf7fbd2e	16777216	Yu-Gi-Oh! - The Sacred Cards (USA) (Early Days Collection)	USA		Early Days Collection					
 	bf97bc21	874392	GBA Grand Prix (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	bfe9cadc	239728	Santa's Chimney Challenge (World)	World							
@@ -290,16 +290,16 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c65253cc	16777216	Yu-Gi-Oh! Duel Monsters 6 Expert 2 (Japan) (Early Days Collection)	Japan		Early Days Collection					
 	c798529d	15887876	Skyland (World) (Proto 1)	World		Proto 1					
 	c7c36b7c	4324964	Voltorb's Escape (World)	World							
-	c8385702	8867571	Dungeon Tactics Advance (World)	World							
+	c8385702	8867571	Dungeon Tactics Advance (World)	World							bts
 	c8457637	8795892	Titei Senki Advance (World) (v1.01)	World	v1.01						
-	c85b392b	2139712	Forever RPG (World) (GBA Jam 2024)	World		GBA Jam 2024					
+	c85b392b	2139712	Forever RPG (World) (GBA Jam 2024)	World		GBA Jam 2024					bts
 	c91e6762	5516960	Toll Runner (World) (Demo 1) (GBA Jam 2024)	World		Demo 1|GBA Jam 2024					
 	ca987b79	8795348	Titei Senki Advance (World) (v1.02)	World	v1.02						
-	cb4e2768	1710952	Anguna - Warriors of Virtue (World) (v0.94)	World	v0.94						
+	cb4e2768	1710952	Anguna - Warriors of Virtue (World) (v0.94)	World	v0.94						bs
 	cbc37f5a	16777216	Yu-Gi-Oh! - Reshef of Destruction (Europe) (En,Fr,De,Es,It) (v1.1) (Early Days Collection)	Europe	v1.1	Early Days Collection					
-	cc110502	476392	Notebook Adventure (World) (v1.3)	World	v1.3						
+	cc110502	476392	Notebook Adventure (World) (v1.3)	World	v1.3						bts
 	cc2cb6a8	213684	Mandarin 2, The - Limoncello's Revenge (World)	World							
-	cc48e03a	131072	Minicraft (World) (v1.3)	World	v1.3						
+	cc48e03a	131072	Minicraft (World) (v1.3)	World	v1.3						bts
 	cd007dbd	4770080	Getting Around It with Pheasant Birdy (World) (Proto) (GBA Jam 2024)	World		Proto|GBA Jam 2024					
 	cd3d8f80	5564940	Legends of Aereven Advance - Sleeping Azure (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	cd43f4d3	167580	Rezal (World) (GBA Jam 2024)	World		GBA Jam 2024					
@@ -321,19 +321,19 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d6260d4c	262144	Action Replay GBX (Germany)	Germany							
 	d7046500	6053920	Sekhmet's Playground (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	d71dbca6	262144	GameShark GBA (USA)	USA							
-	d72c620f	33554432	Rayman IV (USA)	USA							
+	d72c620f	33554432	Rayman IV (USA)	USA							b
 	d8295e43	1464936	Army Men - Sarge's Heroes (USA, Europe) (Proto 3)	USA,Europe		Proto 3					
 	d8d17420	10436680	Hexes (World)	World							
 	da47e4de	691208	Sleep Paradox (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	daccd9a1	2703116	Sys Crusher (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	dbd09923	4194304	Racing Fever (World) (En,De,Es,It) (Evercade)	World		Evercade					
+	dbd09923	4194304	Racing Fever (World) (En,De,Es,It) (Evercade)	World		Evercade					bts
 	dd14d6e4	16777216	Yu-Gi-Oh! Duel Monsters 8 - Hametsu no Daijashin (Japan) (v1.1) (Early Days Collection)	Japan	v1.1	Early Days Collection					
 	dd58aecd	2644724	Commandos 2 (Japan) (Proto)	Japan		Proto					
 	dd5efbf4	16777216	Yu-Gi-Oh! - World Championship Tournament 2004 (USA) (En,Ja,Fr,De,Es,It) (Early Days Collection)	USA		Early Days Collection					
 	dd6a43f9	16777216	Yu-Gi-Oh! Duel Monsters International - Worldwide Edition (Japan) (En,Ja,Fr,De,Es,It) (Early Days Collection)	Japan		Early Days Collection					
 	ddb5205d	1436448	xniq (World) (Proto) (GBA Jam 2021)	World		Proto|GBA Jam 2021					
 	df05edff	15900084	Skyland (World) (Proto 3)	World		Proto 3					
-	df7108e3	1710624	Anguna - Warriors of Virtue (World) (v0.93)	World	v0.93						
+	df7108e3	1710624	Anguna - Warriors of Virtue (World) (v0.93)	World	v0.93						bs
 	e14c9b78	33554432	X-Man - Armour of Might (Russia)	Russia							
 	e2bb929e	16576376	Glass Eyes (World)	World							
 	e37400b5	520560	COVID Adventure (World) (GBA Jam 2021)	World		GBA Jam 2021					
@@ -343,7 +343,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	e6fadd1a	4981720	Lindsi Luna Blast (World) (v1.01)	World	v1.01						
 	e78bc690	8409344	Broken Circle (Europe) (En,It) (Proto)	Europe		Proto					bts
 	e83e5696	2703124	Sys Crusher (World) (v1.1)	World	v1.1						
-	e852c9e9	131072	Minicraft (World)	World							
+	e852c9e9	131072	Minicraft (World)	World							bts
 	e96149f8	16777216	Yu-Gi-Oh! Duel Monsters 7 - Kettou Toshi Densetsu (Japan) (Early Days Collection)	Japan		Early Days Collection					
 	e9d9b245	3416928	Sys Crusher (World) (v1.2)	World	v1.2						
 	ea2be132	93080	Stepper (World) (v1.8) (3DS)	World	v1.8	3DS					
@@ -351,7 +351,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ebb81069	32524164	Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (Evercade)	World		Evercade					
 	ecfe5f96	4194304	Travis Pastrana's Pro MotoX (USA) (Proto)	USA		Proto	2002				
 	ee764cf6	3470916	Overstorm (Europe) (Proto)	Europe		Proto		Quantized Bit	platformer	1	
-	eebb016f	1714000	Anguna - Warriors of Virtue (World) (v0.91)	World	v0.91						
+	eebb016f	1714000	Anguna - Warriors of Virtue (World) (v0.91)	World	v0.91						bs
 	eef19c92	8003704	GBADoom (World) (v2.7)	World	v2.7						
 	f10d532a	1539924	Army Men - Sarge's Heroes (USA, Europe) (Proto 6)	USA,Europe		Proto 6					
 	f1173773	262144	Action Replay GBX (France)	France							
@@ -361,7 +361,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f2254660	8794708	Titei Senki Advance (World) (v1.03)	World	v1.03						
 	f32a27c3	395408	ZenF (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	f33aac43	861720	Chopper 2 - The Return (World)	World							
-	f3bd4f90	7374924	Shoot for the Moon (World)	World							
+	f3bd4f90	7374924	Shoot for the Moon (World)	World							bts
 	f40e19a9	16777216	Konjiki no Gashbell!! - Unare! Yuujou no Zakeru 2 (Japan) (Rev 1)	Japan	Rev 1						bts
 	f4641711	33554432	Renzhe Shen Gui 2 (Taiwan)	Taiwan							
 	f4942faa	2077496	Gambit Advance (World) (v1.1)	World	v1.1						
@@ -369,22 +369,22 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f5757128	2153332	Gren's GBA Game Pack (World)	World							
 	f5b2f65e	65536	CodeBreaker (USA)	USA							
 	f5cd5c7c	291556	Army Men - Sarge's Heroes (USA, Europe) (Proto 1)	USA,Europe		Proto 1					
-	f5d36ad2	5418248	Celeste Classic (World) (v1.1)	World	v1.1						
+	f5d36ad2	5418248	Celeste Classic (World) (v1.1)	World	v1.1						bts
 	f70ebb99	16777216	Kirby & The Amazing Mirror (USA) (Virtual Console)	USA		Virtual Console	2004	Nintendo	platformer	4	bts
 	f7267006	1537264	Happy Dawn (World) (Demo 2)	World		Demo 2					
-	f79b0d53	5416932	Celeste Classic (World)	World							
+	f79b0d53	5416932	Celeste Classic (World)	World							bts
 	f7bc9db0	569944	MazezaM (World) (v1.1) (NEO Coding Compo 2013)	World	v1.1	NEO Coding Compo 2013					
 	f8aae830	1537268	Happy Dawn (World) (Demo 1) (GBA Jam 2024)	World		Demo 1|GBA Jam 2024					
 	fa1a22d3	7359860	Werewolf Tale, A (World) (Proto) (NEO Coding Compo 2012)	World		Proto|NEO Coding Compo 2012					
-	fa6f976c	964504	Toadally Awesome (World) (GBA Jam 2021)	World		GBA Jam 2021					
+	fa6f976c	964504	Toadally Awesome (World) (GBA Jam 2021)	World		GBA Jam 2021					b
 	fb414ccc	544372	Nebulus (World) (GBAX 2004)	World		GBAX 2004					
 	fc610889	934600	Atomix (World)	World							
-	fcb3bbb2	8388608	Star X (World) (En,Fr,De,Es,It,Nl) (Evercade)	World		Evercade					
+	fcb3bbb2	8388608	Star X (World) (En,Fr,De,Es,It,Nl) (Evercade)	World		Evercade					ts
 	fd239437	4124984	Fuzz & Rocket (USA) (Proto)	USA		Proto					
 	fd686b7b	524288	Mythri (USA) (Proto)	USA		Proto					
-	fdaca282	109084	Google Dino Advance (World) (v1.1)	World	v1.1						
-	ff0e8ada	5418424	Celeste Classic (World) (v1.2)	World	v1.2			Matt Makes Games	platformer	1	
-	ff797ac9	16777216	Sigma Star Saga DX (World) (Limited Run Games)	World		Limited Run Games					
+	fdaca282	109084	Google Dino Advance (World) (v1.1)	World	v1.1						b
+	ff0e8ada	5418424	Celeste Classic (World) (v1.2)	World	v1.2			Matt Makes Games	platformer	1	bts
+	ff797ac9	16777216	Sigma Star Saga DX (World) (Limited Run Games)	World		Limited Run Games					b
 0000	26b5cf8b	2908576	Resident Evil 2 (Unknown) (Proto)			Unknown|Proto		Capcom	adventure	1	bts
 0000	5833169c	8388608	Phantom, The (Italy) (Proto)	Italy		Proto					bts
 0000	7cfe1889	8388608	Mandrake the Magician (Italy) (Proto)	Italy		Proto					bts
@@ -439,7 +439,7 @@ A2UJ	0a44569c	16777216	Mother 1+2 (Japan)	Japan			2003	Nintendo	rpg	4	bts
 A2VJ	34d65c0b	8388608	Kisekko Gurumii - Chesty to Nuigurumi-tachi no Mahou no Bouken (Japan)	Japan			2003	MTO Co	adventure	2	bts
 A2WE	59c52f98	8388608	Star Wars - The New Droid Army (USA)	USA			2002	THQ	adventure	1	bts
 A2WP	677854af	8388608	Star Wars - The New Droid Army (Europe) (En,Fr,De,Es)	Europe				THQ	adventure	1	bts
-A2XE	0bf1dc56	4194304	MX 2002 Featuring Ricky Carmichael (USA, Europe)	USA,Europe				THQ	racing	1	
+A2XE	0bf1dc56	4194304	MX 2002 Featuring Ricky Carmichael (USA, Europe)	USA,Europe				THQ	racing	1	bts
 A2YE	dfc88d3e	4194304	Top Gun - Combat Zones (USA) (En,Fr,De,Es,It)	USA			2004	Mastiff	shooter	1	bts
 A2ZJ	268f9c7e	8388608	Zen-Nihon Shounen Soccer Taikai 2 - Mezase Nihon-ichi! (Japan)	Japan			2002	Success	sports	1	bts
 A39J	3e2cf3ff	4194304	Lode Runner (Japan)	Japan			2003	Success		1	bts
@@ -470,8 +470,8 @@ A3MJ	bbae85c8	4194304	Mickey to Minnie no Magical Quest (Japan)	Japan			2002	Nin
 A3MP	94f3b7c0	4194304	Magical Quest Starring Mickey & Minnie (Europe) (En,Fr,De,Es,It)	Europe				Nintendo	platformer	2	bts
 A3NJ	f8a085e2	8388608	Monster Summoner (Japan)	Japan			2004	Ertain	strategy	1	bts
 A3OJ	a1288427	8388608	Di Gi Charat - DigiCommunication (Japan)	Japan			2002	Broccoli	simulation	1	bts
-A3PE	5c2e97ba	8388608	SEGA Smash Pack (USA)	USA			2002	SEGA		2	
-A3PP	09310fec	8388608	SEGA Smash Pack (Europe)	Europe				SEGA		2	
+A3PE	5c2e97ba	8388608	SEGA Smash Pack (USA)	USA			2002	SEGA		2	bts
+A3PP	09310fec	8388608	SEGA Smash Pack (Europe)	Europe				SEGA		2	bts
 A3QE	72894e1b	8388608	Sound of Thunder, A (USA) (En,Fr,De,Es,It)	USA			2005	Bam Entertainment	action	1	bts
 A3QP	cf404aee	8388608	Sound of Thunder, A (Europe) (En,Fr,De,Es,It)	Europe			2004	Bam Entertainment	action	1	bts
 A3RE	e9339304	8388608	Revenge of Shinobi, The (USA)	USA			2002	SEGA	platformer	1	bts
@@ -482,8 +482,8 @@ A3UJ	c704a567	33554432	Mother 3 (Japan) (Virtual Console)	Japan		Virtual Console
 A3VE	08794743	8388608	Sonic Pinball Party (USA) (En,Ja,Fr,De,Es,It)	USA			2003	SEGA	arcade	4	bts
 A3VP	4435917e	8388608	Sonic Pinball Party (Europe) (En,Ja,Fr,De,Es,It)	Europe				SEGA	arcade	4	bts
 A3WJ	8778b36a	8388608	Bakuten Shoot Beyblade 2002 - Gekisen! Team Battle!! Seiryuu no Shou - Takao Hen (Japan)	Japan			2002	Broccoli	adventure	4	bts
-A3XE	c0c780f9	8388608	Mega Man - Battle Network 3 - Blue Version (USA)	USA			2003	Capcom	rpg	2	
-A3XE	edd7106e	8388608	Mega Man - Battle Network 3 - Blue Version (USA) (Virtual Console)	USA		Virtual Console	2003	Capcom	rpg	2	
+A3XE	c0c780f9	8388608	Mega Man - Battle Network 3 - Blue Version (USA)	USA			2003	Capcom	rpg	2	bts
+A3XE	edd7106e	8388608	Mega Man - Battle Network 3 - Blue Version (USA) (Virtual Console)	USA		Virtual Console	2003	Capcom	rpg	2	bts
 A3XJ	1f13c41f	8388608	Battle Network - Rockman EXE 3 - Black (Japan) (Promo)	Japan		Promo	2003	Capcom	rpg	2	bts
 A3XJ	93e89735	8388608	Battle Network - Rockman EXE 3 - Black (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console	2003	Capcom	rpg	2	bts
 A3XJ	fd57493b	8388608	Battle Network - Rockman EXE 3 - Black (Japan) (Rev 1)	Japan	Rev 1		2003	Capcom	rpg	2	bts
@@ -563,8 +563,8 @@ A62P	d76f2d1c	8388608	Megaman Zero 2 (Europe) (Virtual Console)	Europe		Virtual 
 A63J	39aefb7b	4194304	Kawaii Pet Shop Monogatari 3 (Japan)	Japan			2002	Pacific Century Cyber Works	strategy	1	bts
 A64J	5546b016	4194304	Shimura Ken no Baka Tonosama - Bakushou Tenka Touitsu Game (Japan) (Rev 1)	Japan	Rev 1		2002	TDK Core	board	4	bts
 A64J	f29e6e2d	4194304	Shimura Ken no Baka Tonosama - Bakushou Tenka Touitsu Game (Japan)	Japan			2002	TDK Core	board	4	bts
-A6BE	0be4410a	8388608	Mega Man - Battle Network 3 - White Version (USA)	USA			2003	Capcom	rpg	2	
-A6BE	f1c5ac80	8388608	Mega Man - Battle Network 3 - White Version (USA) (Virtual Console)	USA		Virtual Console	2003	Capcom	rpg	2	
+A6BE	0be4410a	8388608	Mega Man - Battle Network 3 - White Version (USA)	USA			2003	Capcom	rpg	2	bts
+A6BE	f1c5ac80	8388608	Mega Man - Battle Network 3 - White Version (USA) (Virtual Console)	USA		Virtual Console	2003	Capcom	rpg	2	bts
 A6BJ	1c57724e	8388608	Battle Network - Rockman EXE 3 (Japan)	Japan			2002	Capcom	rpg	2	bts
 A6BJ	47ccb9b8	8388608	Battle Network - Rockman EXE 3 (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console	2002	Capcom	rpg	2	bts
 A6BJ	e48e6bc9	8388608	Battle Network - Rockman EXE 3 (Japan) (Rev 1)	Japan	Rev 1		2002	Capcom	rpg	2	bts
@@ -618,8 +618,8 @@ A88J	4ef93d41	16777216	Mario & Luigi RPG (Japan)	Japan			2003	Nintendo	rpg	4	bts
 A88J	bee3055a	16777216	Mario & Luigi RPG (Japan) (Virtual Console)	Japan		Virtual Console	2003	Nintendo	rpg	4	bts
 A88P	170cc574	16777216	Mario & Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It)	Europe			2003	Nintendo	rpg	4	bts
 A88P	6a5bd4f0	16777216	Mario & Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It) (Virtual Console)	Europe		Virtual Console		Nintendo	rpg	4	bts
-A89E	26be44fd	8388608	Mega Man - Battle Chip Challenge (USA)	USA			2004	Capcom	board	2	
-A89E	59fc1ef6	8388608	Mega Man - Battle Chip Challenge (USA) (Virtual Console)	USA		Virtual Console	2004	Capcom	board	2	
+A89E	26be44fd	8388608	Mega Man - Battle Chip Challenge (USA)	USA			2004	Capcom	board	2	bts
+A89E	59fc1ef6	8388608	Mega Man - Battle Chip Challenge (USA) (Virtual Console)	USA		Virtual Console	2004	Capcom	board	2	bts
 A89J	9217fb18	8388608	Rockman EXE - Battle Chip GP (Japan)	Japan				Capcom	board	2	bts
 A89J	f37bf038	8388608	Rockman EXE - Battle Chip GP (Japan) (Virtual Console)	Japan		Virtual Console		Capcom	board	2	bts
 A89P	24046bf2	8388608	Megaman - Battle Chip Challenge (Europe) (Virtual Console)	Europe		Virtual Console		Capcom	board	2	bts
@@ -667,8 +667,8 @@ A9GP	db146cc3	4194304	Stadium Games (Europe)	Europe			2003	Crave Entertainment	s
 A9HJ	3c24abcc	8388608	Dragon Quest Monsters - Caravan Heart (Japan)	Japan			2003	Enix	rpg	1	bts
 A9KJ	1194d33b	8388608	Slime Morimori Dragon Quest - Shougeki no Shippo Dan (Japan)	Japan			2003	Square Enix		4	bts
 A9LJ	9f7fc898	16777216	Tennis no Ouji-sama 2003 - Cool Blue (Japan)	Japan			2003	Konami	sports	4	bts
-A9ME	2fdbe7a8	4194304	Moto Racer Advance (USA) (En,Fr,De,Es,It)	USA			2002	Ubisoft	racing	4	
-A9MP	8cb19da0	4194304	Moto Racer Advance (Europe) (En,Fr,De,Es,It)	Europe				Ubisoft	racing	4	
+A9ME	2fdbe7a8	4194304	Moto Racer Advance (USA) (En,Fr,De,Es,It)	USA			2002	Ubisoft	racing	4	bts
+A9MP	8cb19da0	4194304	Moto Racer Advance (Europe) (En,Fr,De,Es,It)	Europe				Ubisoft	racing	4	bts
 A9NE	52919538	8388608	Piglet's Big Game (USA)	USA			2003	THQ	adventure	1	bts
 A9NX	ff5c9636	8388608	Piglet's Big Game (Europe) (En,Fr,De,Es,It,Nl)	Europe			2003	THQ	adventure	1	bts
 A9PJ	9c534023	8388608	Tales of the World - Summoner's Lineage (Japan)	Japan			2003	Namco	strategy	1	bts
@@ -688,7 +688,7 @@ AA4J	5e2c90ae	8388608	Monster Maker 4 - Flash Card (Japan)	Japan			2002	Success	
 AA5J	f77e6ecf	8388608	Monster Maker 4 - Killer Dice (Japan)	Japan			2002	Success	rpg	1	bts
 AA6E	166391d1	8388608	Sum of All Fears, The (USA) (En,Fr,De,Es,It)	USA			2002	Ubisoft	shooter	4	bts
 AA6P	aea15c21	8388608	Sum of All Fears, The (Europe) (En,Fr,De,Es,It)	Europe				Ubisoft	shooter	4	bts
-AA7E	60e2db03	8388608	All-Star Baseball 2004 Featuring Derek Jeter (USA)	USA			2003	Acclaim	sports	4	ts
+AA7E	60e2db03	8388608	All-Star Baseball 2004 Featuring Derek Jeter (USA)	USA			2003	Acclaim	sports	4	bts
 AA9E	1ce344ca	8388608	Duel Masters - Sempai Legends (USA)	USA			2004	Atari SA	board	2	bts
 AA9J	0c548021	8388608	Duel Masters (Japan)	Japan							bts
 AA9P	2fff9ba9	8388608	Duel Masters - Sempai Legends (Europe) (En,Fr,De,Es,It)	Europe				Atari SA	board	2	bts
@@ -718,7 +718,7 @@ AAMP	050e2164	8388608	Castlevania (Europe) (Castlevania Advance Collection)	Euro
 AAMP	611535dc	8388608	Castlevania (Europe)	Europe				Konami	action	1	bts
 AAMP	dba05255	8388608	Castlevania (Europe) (Virtual Console)	Europe		Virtual Console		Konami	action	1	bts
 AANJ	89e6cd89	4194304	Animal Mania - Dokidoki Aishou Check (Japan)	Japan			2002	Konami	simulation	1	bts
-AAOE	b47ac020	4194304	Aero the Acro-Bat (USA)	USA			2002	Metro3D	platformer	1	
+AAOE	b47ac020	4194304	Aero the Acro-Bat (USA)	USA			2002	Metro3D	platformer	1	b
 AAOJ	71720e98	4194304	Acrobat Kid (Japan)	Japan			2002	Metro3D	platformer	1	bts
 AAOP	a7e98ebe	4194304	Aero the Acro-Bat (Europe)	Europe				Metro3D	platformer	1	
 AAPJ	8dfb7a2f	8388608	Metalgun Slinger (Japan)	Japan			2002	Atmark	platformer		bts
@@ -775,7 +775,7 @@ ABOE	08a4fdc4	8388608	Boxing Fever (USA, Europe)	USA,Europe				THQ	sports	2	bts
 ABPE	339f35b8	8388608	Baseball Advance (USA)	USA			2002	SEGA	sports	1	bts
 ABQE	7e4db1cc	4194304	David Beckham Soccer (USA) (En,Es)	USA			2002	Rage Software	sports	1	bts
 ABQP	e9a34f49	4194304	David Beckham Soccer (Europe) (En,Fr,De,Es,It)	Europe				Rage Software	sports	1	bts
-ABRE	440f2f06	8388608	Blender Bros. (World)	World							
+ABRE	440f2f06	8388608	Blender Bros. (World)	World							ts
 ABRE	9a91d7f1	8388608	Blender Bros. (USA)	USA			2002	Infogrames	platformer	4	bts
 ABSE	240282e6	4194304	Bomberman Tournament (USA, Europe)	USA,Europe			2001	Activision	puzzle	4	bts
 ABSJ	f7f40189	4194304	Bomberman Story (Japan)	Japan			2001	Activision	puzzle	4	bts
@@ -903,8 +903,8 @@ ADXE	ae61322e	8388608	Dexter's Laboratory - Chess Challenge (USA)	USA			2002	Bam
 ADXP	f5436f5d	8388608	Dexter's Laboratory - Chess Challenge (Europe) (En,Fr,De,Es)	Europe				Bam Entertainment	puzzle	2	bts
 ADYJ	de7b8dcd	4194304	Hanafuda Trump Mahjong - Depachika Wayouchuu (Japan)	Japan			2002	Global A	board	1	bts
 ADZE	f6124d7f	8388608	Dragon Ball Z - Collectible Card Game (USA)	USA			2002	Infogrames	board	2	bts
-AE2E	5e88c34b	8388608	Mega Man - Battle Network 2 (USA, Europe) (Virtual Console)	USA,Europe		Virtual Console		Ubisoft	rpg	1	
-AE2E	6d961f82	8388608	Mega Man - Battle Network 2 (USA)	USA			2002	Ubisoft	rpg	1	
+AE2E	5e88c34b	8388608	Mega Man - Battle Network 2 (USA, Europe) (Virtual Console)	USA,Europe		Virtual Console		Ubisoft	rpg	1	bts
+AE2E	6d961f82	8388608	Mega Man - Battle Network 2 (USA)	USA			2002	Ubisoft	rpg	1	bts
 AE2J	046eed8d	8388608	Battle Network - Rockman EXE 2 (World) (Ja) (Mega Man Battle Network Legacy Collection)	World		Mega Man Battle Network Legacy Collection					
 AE2J	41576087	8388608	Battle Network - Rockman EXE 2 (Japan) (Rev 1)	Japan	Rev 1		2001	Ubisoft	rpg	1	bts
 AE2J	44d44721	8388608	Battle Network - Rockman EXE 2 (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console	2001	Ubisoft	rpg	1	bts
@@ -996,7 +996,7 @@ AFSP	39782c26	4194304	Flintstones, The - Big Trouble in Bedrock (Europe) (En,Fr,
 AFTE	1428fe1c	4194304	F-14 Tomcat (USA, Europe)	USA,Europe				THQ	simulation	4	bts
 AFUJ	2a4a92b4	8388608	Youkaidou (Japan)	Japan			2002	Fuuki	puzzle	1	bts
 AFVE	b0533f41	4194304	Fairly OddParents!, The - Enter the Cleft (USA)	USA			2002	THQ	platformer	1	bts
-AFWJ	3f98600b	16777216	Final Fire Pro Wrestling - Yume no Dantai Unei! (Japan) (Rev 1)	Japan	Rev 1						
+AFWJ	3f98600b	16777216	Final Fire Pro Wrestling - Yume no Dantai Unei! (Japan) (Rev 1)	Japan	Rev 1						bts
 AFWJ	a0093822	16777216	Final Fire Pro Wrestling - Yume no Dantai Unei! (Japan)	Japan			2002	Bam Entertainment	sports	2	bts
 AFXE	5645e56c	16777216	Final Fantasy Tactics Advance (USA)	USA				Square Enix	rpg	2	bts
 AFXE	5964df89	16777216	Final Fantasy Tactics Advance (USA) (Virtual Console)	USA		Virtual Console	2003	Square Enix	rpg	2	bts
@@ -1029,7 +1029,7 @@ AGBJ	954d2619	2273956	Yoshi Sample (Japan) (En) (SDK 3.0) (Tech Demo)	Japan		SDK
 AGBJ	a1b64f16	131072	GBA AV Adapter (China)	China							
 AGBJ	c0a0a979	4194304	GetBackers Dakkanya - Jigoku no Scaramouche (Japan)	Japan			2001	Konami			bts
 AGBJ	d78b5a1f	4194304	Pokemon - Liechi Berry Glitch Fix & Shiny Zigzagoon Distribution (Europe) (Kiosk)	Europe		Kiosk					bts
-AGCJ	30d04ad9	4194304	Guru Logichamp (Japan)	Japan			2001	Compile	puzzle	1	
+AGCJ	30d04ad9	4194304	Guru Logichamp (Japan)	Japan			2001	Compile	puzzle	1	b
 AGDE	de5ffcbc	8388608	Lufia - The Ruins of Lore (USA)	USA			2003	Atlus	rpg	4	bts
 AGDJ	2c00b4e6	8388608	Chinmoku no Iseki - Estpolis Gaiden (Japan)	Japan			2002	Atlus	rpg	4	bts
 AGDJ	36cc41bf	8388608	Chinmoku no Iseki - Estpolis Gaiden (Japan) (Virtual Console)	Japan		Virtual Console	2002	Atlus	rpg	4	bts
@@ -1125,11 +1125,11 @@ AHWJ	f79ffedf	8388608	Hot Wheels Advance (Japan) (En)	Japan			2002	THQ	racing	2	
 AHWP	4764d029	8388608	Hot Wheels - Burnin' Rubber (Europe) (En,Fr)	Europe				THQ	racing	2	bts
 AHXJ	0d9043a4	4194304	High Heat Major League Baseball 2003 (Japan) (En)	Japan				The 3DO Company	sports	2	bts
 AHZJ	c23ac287	8388608	Higanbana (Japan) (Rev 1)	Japan	Rev 1		2002	Athena	adventure	1	bts
-AI2E	b371f070	8388608	Iridion II (World)	World				Vivendi Universal Games	shooter	1	
+AI2E	b371f070	8388608	Iridion II (World)	World				Vivendi Universal Games	shooter	1	ts
 AI2E	dd8a7104	8388608	Iridion II (USA)	USA			2003	Vivendi Universal Games	shooter	1	bts
 AI2P	57930c6a	8388608	Iridion II (Europe) (En,Fr,De)	Europe			2003	Vivendi Universal Games	shooter	1	bts
 AI3E	34189e74	4194304	Iridion 3D (USA, Europe)	USA,Europe				THQ	shooter	1	bts
-AI3E	4c7ebe42	4194304	Iridion 3D (World) (Steam, GOG)	World		Steam, GOG		THQ	shooter	1	
+AI3E	4c7ebe42	4194304	Iridion 3D (World) (Steam, GOG)	World		Steam, GOG		THQ	shooter	1	b
 AI7J	954da3e6	4194304	Nakayoshi Pet Advance Series 2 - Kawaii Koinu (Japan)	Japan			2002	MTO	strategy	1	bts
 AI8E	ba184025	4194304	Barbie Horse Adventures - Blue Ribbon Race (USA)	USA			2003	Vivendi Universal Games	racing	2	bts
 AI8P	7c6d9ef3	4194304	Barbie Horse Adventures (Europe) (En,Fr,De,Es,It,Nl)	Europe				Vivendi Universal Games	racing	2	bts
@@ -1189,7 +1189,7 @@ AJJE	948531d4	4194304	Jazz Jackrabbit (USA, Europe)	USA,Europe				Jaleco	platfor
 AJKJ	b80aa966	8388608	Jikkyou World Soccer Pocket 2 (Japan)	Japan			2002	Konami	sports	2	bts
 AJLE	b2477b72	8388608	Justice League - Injustice for All (USA)	USA			2001	Midway	platformer	1	bts
 AJLP	d71c4382	8388608	Justice League - Injustice for All (Europe) (En,Fr,De,Es,It)	Europe				Midway	platformer	1	bts
-AJME	96488632	8388608	Jonny Moseley Mad Trix (USA) (En,Fr,De,Es,It)	USA				The 3DO Company	sports	1	
+AJME	96488632	8388608	Jonny Moseley Mad Trix (USA) (En,Fr,De,Es,It)	USA				The 3DO Company	sports	1	b
 AJNE	d3ee0c51	4194304	Jimmy Neutron - Boy Genius (USA)	USA			2001	THQ	platformer	4	bts
 AJNX	a9423234	4194304	Jimmy Neutron - Boy Genius (Europe) (En,Fr,De,Es)	Europe				THQ	platformer	4	bts
 AJOJ	70123550	8388608	Magical Houshin (Japan)	Japan			2002				bts
@@ -1235,8 +1235,8 @@ AKGE	769fde96	8388608	Mech Platoon (USA)	USA			2002	Kemco	strategy	2	bts
 AKGJ	a2fa4248	8388608	Kikaika Guntai - Mech Platoon (Japan)	Japan			2001	Kemco	strategy	2	bts
 AKGP	4b3e0531	8388608	Mech Platoon (Europe) (En,Fr,De,Es,It)	Europe				Kemco	strategy	2	bts
 AKIJ	1c61225b	4194304	Kiki Kaikai Advance (Japan)	Japan				Natsume	action	1	bts
-AKKE	f6667b3e	4194304	KAO the Kangaroo (USA) (En,Fr,De,Es,It,Nl)	USA			2001	Titus	action	1	
-AKKP	51e7522c	4194304	KAO the Kangaroo (Europe) (En,Fr,De,Es,It,Nl)	Europe				Titus	action	1	
+AKKE	f6667b3e	4194304	KAO the Kangaroo (USA) (En,Fr,De,Es,It,Nl)	USA			2001	Titus	action	1	bts
+AKKP	51e7522c	4194304	KAO the Kangaroo (Europe) (En,Fr,De,Es,It,Nl)	Europe				Titus	action	1	bts
 AKLE	f74e1036	4194304	Klonoa - Empire of Dreams (USA)	USA			2001	Infogrames	platformer	1	bts
 AKLJ	b51d97de	4194304	Kaze no Klonoa - Yumemiru Teikoku (Japan)	Japan				Infogrames	platformer	1	bts
 AKLP	69492530	4194304	Klonoa - Empire of Dreams (Europe)	Europe				Infogrames	platformer	1	bts
@@ -1542,7 +1542,7 @@ AQPF	3944bd7e	8388608	Disney Princesse (France)	France			2003	THQ	platformer	1	b
 AQPI	481e668e	8388608	Disney Principesse (Italy)	Italy				THQ	platformer	1	bts
 AQRE	9c1a7dcb	4194304	ATV - Quad Power Racing (USA, Europe)	USA,Europe				Liquid Games	racing	2	bts
 AQRP	4b4e8bc7	4194304	ATV - Quad Power Racing (Europe) (En,Fr,De,Es,It) (Rev 1)	Europe	Rev 1			Liquid Games	racing	2	bts
-AQTE	13adbf3b	4194304	Dr. Seuss' the Cat in the Hat (USA)	USA			2003	Coktel Vision	platformer	1	
+AQTE	13adbf3b	4194304	Dr. Seuss' the Cat in the Hat (USA)	USA			2003	Coktel Vision	platformer	1	bts
 AQTP	a5dbe5ae	4194304	Cat in the Hat, The (Europe) (En,Fr,De,Es,It)	Europe				Coktel Vision	platformer	1	bts
 AQWE	0a517352	4194304	Game & Watch Gallery 4 (USA) (Virtual Console)	USA		Virtual Console	2002	Nintendo		2	bts
 AQWE	7e90cea2	4194304	Game & Watch Gallery 4 (USA)	USA			2002	Nintendo		2	bts
@@ -1567,8 +1567,8 @@ ARAJ	9f0b8b79	8388608	Shin Nihon Pro Wrestling - Toukon Retsuden Advance (Japan)
 ARBE	325a6596	8388608	Robotech - The Macross Saga (USA, Europe) (En,Fr,De,Es,It,Nl)	USA,Europe				TDK	shooter	4	bts
 ARCE	4851b490	2097152	GP-1 Racing (USA) (Proto)	USA		Proto		Edge Interact	simulation	1	bts
 ARDE	9850bf21	4194304	Ripping Friends, The - The World's Most Manly Men! (USA, Europe)	USA,Europe				THQ	fighting	2	bts
-AREE	1d347971	8388608	Mega Man - Battle Network (USA)	USA			2001	Ubisoft	action	1	
-AREE	1d5d0cb6	8388608	Mega Man - Battle Network (USA) (Virtual Console)	USA		Virtual Console	2001	Ubisoft	action	1	
+AREE	1d347971	8388608	Mega Man - Battle Network (USA)	USA			2001	Ubisoft	action	1	bts
+AREE	1d5d0cb6	8388608	Mega Man - Battle Network (USA) (Virtual Console)	USA		Virtual Console	2001	Ubisoft	action	1	bts
 AREJ	109f133b	8388608	Battle Network - Rockman EXE (Japan) (Virtual Console)	Japan		Virtual Console	2001	Ubisoft	action	1	bts
 AREJ	d9516e50	8388608	Battle Network - Rockman EXE (Japan)	Japan			2001	Ubisoft	action	1	bts
 AREP	1a16c13d	8388608	Megaman - Battle Network (Europe) (Virtual Console)	Europe		Virtual Console	2001	Ubisoft	action	1	bts
@@ -1590,7 +1590,7 @@ ARNJ	e4fe52db	8388608	Neoromance Game - Harukanaru Toki no Naka de (Japan) (Rev 
 AROP	d2e55fb5	8388608	Rocky (Europe) (En,Fr,De,Es,It)	Europe				Rage Software	sports	2	bts
 ARPE	ca73e17a	8388608	Robopon 2 - Ring Version (USA)	USA			2002	Atlus	rpg	4	bts
 ARPJ	6002159c	8388608	Robot Poncots 2 - Ring Version (Japan)	Japan			2001	Atlus	rpg	4	bts
-ARQE	0fffb458	4194304	Cross Town Heroes (USA)	USA			2002	THQ	action	1	
+ARQE	0fffb458	4194304	Cross Town Heroes (USA)	USA			2002	THQ	action	1	b
 ARQP	c9ea02f5	4194304	Cross Town Heroes (Europe)	Europe			2002	THQ	action	1	
 ARSP	5ee9d6c5	4194304	Robot Wars - Extreme Destruction (Europe) (En,Fr,De,Es,It,Nl)	Europe			2002	BBC Multimedia	fighting		bts
 ARUE	e6cb567d	4194304	Robot Wars - Advanced Destruction (USA)	USA			2002	BBC Multimedia	fighting	4	bts
@@ -1793,8 +1793,8 @@ AWAJ	f56ebb7a	8388608	Wario Land Advance - Youki no Otakara (Japan)	Japan			2001
 AWBP	5223f5aa	4194304	Worms Blast (Europe) (En,Fr,De,Es,It)	Europe			2002	Ubisoft	puzzle	2	bts
 AWCE	036e30b0	4194304	World Tennis Stars (USA)	USA			2004	Ignition Entertainment	sports	2	bts
 AWCP	b5830f5f	4194304	World Tennis Stars (Europe)	Europe			2004	Ignition Entertainment	sports	2	bts
-AWDE	a3ccf1ec	8388608	Wakeboarding Unleashed Featuring Shaun Murray (Europe)	Europe				Activision	sports	1	b
-AWDE	cad6376c	8388608	Wakeboarding Unleashed Featuring Shaun Murray (USA)	USA			2003	Activision	sports	1	
+AWDE	a3ccf1ec	8388608	Wakeboarding Unleashed Featuring Shaun Murray (Europe)	Europe				Activision	sports	1	bts
+AWDE	cad6376c	8388608	Wakeboarding Unleashed Featuring Shaun Murray (USA)	USA			2003	Activision	sports	1	bts
 AWEJ	05a4303e	8388608	Black Black - Bura Bura (Japan)	Japan			2002	Capcom	rpg	1	bts
 AWFE	8d3b116e	4194304	WWF - Road to WrestleMania (USA, Europe)	USA,Europe				THQ	sports	4	bts
 AWGP	68836df9	4194304	Salt Lake 2002 (Europe) (En,Fr,De,Es,It,Nl)	Europe				Ubisoft	sports	4	bts
@@ -1933,14 +1933,14 @@ AYHE	b3993252	4194304	Starsky & Hutch (USA)	USA			2003	Empire Interactive	racing
 AYHP	209958e5	4194304	Starsky & Hutch (Europe) (En,Fr,De,Es,It)	Europe				Empire Interactive	racing	1	bts
 AYIE	4c53ba49	4194304	Urban Yeti! (USA, Europe)	USA,Europe				Telegames	adventure	1	bts
 AYKE	63fe3dfe	8388608	Karnaaj Rally (USA, Europe)	USA,Europe				Jaleco	racing	4	bts
-AYLE	1ae3eb16	8388608	SEGA Rally Championship (USA)	USA			2003	SEGA	racing	4	
-AYLJ	e57c16f7	8388608	SEGA Rally Championship (Japan) (En)	Japan			2002	SEGA	racing	4	
-AYLP	d125a6bb	8388608	SEGA Rally Championship (Europe)	Europe				SEGA	racing	4	
+AYLE	1ae3eb16	8388608	SEGA Rally Championship (USA)	USA			2003	SEGA	racing	4	bts
+AYLJ	e57c16f7	8388608	SEGA Rally Championship (Japan) (En)	Japan			2002	SEGA	racing	4	bts
+AYLP	d125a6bb	8388608	SEGA Rally Championship (Europe)	Europe				SEGA	racing	4	bts
 AYMJ	2785cb89	8388608	Tanbi Musou - Meine Liebe (Japan)	Japan			2001	Konami	adventure	2	bts
 AYNE	a0f0269b	4194304	Planet of the Apes (USA) (En,Fr,De,Es,It,Nl)	USA			2001	Ubisoft	adventure	1	bts
 AYNP	6e378bf3	4194304	Planet of the Apes (Europe) (En,Fr,De,Es,It,Nl)	Europe				Ubisoft	adventure	1	bts
-AYPE	3b8ffdf4	8388608	SEGA Arcade Gallery (USA)	USA			2003	SEGA		1	
-AYPP	f92140c0	8388608	SEGA Arcade Gallery (Europe) (En,Fr,De,Es,It)	Europe				SEGA		1	
+AYPE	3b8ffdf4	8388608	SEGA Arcade Gallery (USA)	USA			2003	SEGA		1	bts
+AYPP	f92140c0	8388608	SEGA Arcade Gallery (Europe) (En,Fr,De,Es,It)	Europe				SEGA		1	bts
 AYRJ	0ff11189	8388608	Narikiri Jockey Game - Yuushun Rhapsody (Japan)	Japan			2001	Capcom			bts
 AYSJ	6eb70422	8388608	Gakkou o Tsukurou!! Advance (Japan)	Japan			2001	Victor Interactive	strategy	2	bts
 AYTJ	8d93e52d	4194304	Yu-Gi-Oh! Duel Monsters 5 Expert 1 - Taikenban (Japan)	Japan							
@@ -2094,13 +2094,13 @@ B3YE	1b81cc00	16777216	Legend of Spyro, The - A New Beginning (USA)	USA			2006	S
 B3YP	63df4d36	16777216	Legend of Spyro, The - A New Beginning (Europe) (En,Fr,De,Es,It,Nl)	Europe				Sierra	platformer	1	bts
 B3ZE	51a42f19	4194304	Global Star - Sudoku Fever (USA)	USA			2006	Take 2 Interactive	puzzle	1	bts
 B3ZP	383cf600	4194304	Global Star - Sudoku Fever (Europe) (En,Fr,De,Es,It)	Europe			2006	Take 2 Interactive	puzzle	1	bts
-B42J	aa250cca	8388608	Kidou Senshi Gundam SEED Destiny (Japan)	Japan			2004	Bandai	fighting	2	
+B42J	aa250cca	8388608	Kidou Senshi Gundam SEED Destiny (Japan)	Japan			2004	Bandai	fighting	2	bts
 B43J	a1cba145	4194304	Cinnamon - Fuwafuwa Daisakusen (Japan)	Japan			2005	Rocket Company		1	
 B44P	6721794b	16777216	3 Games in 1 - Rugrats - I Gotta Go Party + SpongeBob SquarePants - SuperSponge + Tak and the Power of Juju (Europe) (En+En+En,Fr,De)	Europe			2005	THQ			bts
 B46E	8b1bc7df	33554432	Sims 2, The (USA, Europe) (En,Fr,De,Es,It,Nl)	USA,Europe				Electronic Arts	simulation	1	bts
-B4BE	739b7ec4	8388608	Mega Man - Battle Network 4 - Blue Moon (USA) (Virtual Console)	USA		Virtual Console	2004	Capcom	strategy	2	
-B4BE	758a46e9	8388608	Mega Man - Battle Network 4 - Blue Moon (USA)	USA			2004	Capcom	strategy	2	
-B4BJ	709bbf07	8388608	Rockman EXE 4 - Tournament Blue Moon (Japan) (Rev 1)	Japan	Rev 1						
+B4BE	739b7ec4	8388608	Mega Man - Battle Network 4 - Blue Moon (USA) (Virtual Console)	USA		Virtual Console	2004	Capcom	strategy	2	bts
+B4BE	758a46e9	8388608	Mega Man - Battle Network 4 - Blue Moon (USA)	USA			2004	Capcom	strategy	2	bts
+B4BJ	709bbf07	8388608	Rockman EXE 4 - Tournament Blue Moon (Japan) (Rev 1)	Japan	Rev 1						bts
 B4BJ	ed7c5b50	8388608	Rockman EXE 4 - Tournament Blue Moon (Japan)	Japan			2004	Capcom	strategy	2	bts
 B4BP	48758316	8388608	Megaman - Battle Network 4 - Blue Moon (Europe)	Europe				Capcom	strategy	2	bts
 B4BP	ad89f27d	8388608	Megaman - Battle Network 4 - Blue Moon (Europe) (Virtual Console)	Europe		Virtual Console		Capcom	strategy	2	bts
@@ -2121,8 +2121,8 @@ B4SJ	750d579d	33554432	Tennis no Ouji-sama 2004 - Stylish Silver (Japan)	Japan		
 B4TE	53384966	4194304	Strawberry Shortcake - Sweet Dreams (USA)	USA			2006	Majesco	adventure		bts
 B4UE	e2ec9eed	8388608	Shrek - Super Slam (USA)	USA			2005	Activision	fighting	4	bts
 B4UP	df73101e	8388608	Shrek - Super Slam (Europe) (En,Fr,De,Es,It,Nl)	Europe				Activision	fighting	4	bts
-B4WE	12e7ab52	8388608	Mega Man - Battle Network 4 - Red Sun (USA) (Virtual Console)	USA		Virtual Console	2004	Capcom	rpg	2	
-B4WE	2120695c	8388608	Mega Man - Battle Network 4 - Red Sun (USA)	USA			2004	Capcom	rpg	2	
+B4WE	12e7ab52	8388608	Mega Man - Battle Network 4 - Red Sun (USA) (Virtual Console)	USA		Virtual Console	2004	Capcom	rpg	2	bts
+B4WE	2120695c	8388608	Mega Man - Battle Network 4 - Red Sun (USA)	USA			2004	Capcom	rpg	2	bts
 B4WJ	6a51907d	8388608	Rockman EXE 4 - Tournament Red Sun (Japan)	Japan			2004	Capcom	rpg	2	bts
 B4WJ	bfe9ac96	8388608	Rockman EXE 4 - Tournament Red Sun (Japan) (Rev 1) (Virtual Console)	Japan	Rev 1	Virtual Console	2004	Capcom	rpg	2	bts
 B4WJ	cf0e8b05	8388608	Rockman EXE 4 - Tournament Red Sun (Japan) (Rev 1)	Japan	Rev 1		2004	Capcom	rpg	2	bts
@@ -2281,7 +2281,7 @@ BBKP	f93b73d9	16777216	DK - King of Swing (Europe) (En,Fr,De,Es,It)	Europe				Ni
 BBLE	12a0442c	8388608	Teen Titans (USA) (En,Fr)	USA			2005	Majesco	platformer	1	bts
 BBME	5789f441	8388608	Battle B-Daman - Fire Spirits! (USA)	USA			2006	Atlus	shooter	1	bts
 BBMJ	ee41c0eb	8388608	B-Densetsu! Battle B-Daman - Fire Spirits! (Japan)	Japan			2005	Atlus	shooter	1	bts
-BBNE	db6160eb	8388608	Barbie as The Island Princess (USA)	USA			2007	Activision	arcade	2	
+BBNE	db6160eb	8388608	Barbie as The Island Princess (USA)	USA			2007	Activision	arcade	2	bts
 BBOE	f87b787b	4194304	Berenstain Bears and the Spooky Old Tree, The (USA)	USA			2005	Namco	platformer	1	bts
 BBQJ	59e7ab4c	8388608	Power Poke Dash (Japan)	Japan			2006	Konami	sports	2	bts
 BBRE	342de1d6	8388608	Brother Bear (USA)	USA			2003	Disney Interactive	platformer	1	bts
@@ -2546,8 +2546,8 @@ BGIJ	9cf6887c	16777216	Get Ride! Amdriver - Senkou no Hero Tanjou! (Japan)	Japan
 BGJJ	580a00a5	16777216	Genseishin Justirisers - Souchaku! Hoshi no Senshi-tachi (Japan)	Japan			2004	Konami		1	bts
 BGKJ	7f2b2657	16777216	Gegege no Kitarou - Kikiippatsu! Youkai Rettou (Japan)	Japan			2003	Konami	rpg	1	bts
 BGMJ	1dfbd741	8388608	Gensou Maden Saiyuuki - Hangyaku no Toushin-taishi (Japan)	Japan			2003	Digital Kids	adventure	1	bts
-BGNE	180d1491	4194304	Mobile Suit Gundam SEED - Battle Assault (USA)	USA			2004	Bandai	fighting	2	
-BGNJ	73bf384b	8388608	Kidou Senshi Gundam SEED - Tomo to Kimi to Koko de. (Japan)	Japan			2004	Bandai	strategy	1	
+BGNE	180d1491	4194304	Mobile Suit Gundam SEED - Battle Assault (USA)	USA			2004	Bandai	fighting	2	bts
+BGNJ	73bf384b	8388608	Kidou Senshi Gundam SEED - Tomo to Kimi to Koko de. (Japan)	Japan			2004	Bandai	strategy	1	bts
 BGOE	76035741	8388608	Garfield - The Search for Pooky (USA) (En,Fr,De,Es,It)	USA			2005	The Game Factory	platformer	1	bts
 BGOP	0c3aa538	8388608	Garfield - The Search for Pooky (Europe) (En,Fr,De,Es,It) (Rev 2)	Europe	Rev 2			The Game Factory	platformer	1	bts
 BGOP	387eb638	8388608	Garfield - The Search for Pooky (Europe) (En,Fr,De,It) (Rev 1)	Europe	Rev 1			The Game Factory	platformer	1	bts
@@ -2691,7 +2691,7 @@ BJBE	9d4f1e18	8388608	007 - Everything or Nothing (USA, Europe) (En,Fr,De)	USA,E
 BJBJ	caf2e99f	8388608	007 - Everything or Nothing (Japan)	Japan			2004	EA Games	shooter	2	bts
 BJCJ	6da36e82	4194304	Moero!! Jaleco Collection (Japan)	Japan			2004	Jaleco		1	bts
 BJDP	f0ca6d70	4194304	Dragon's Rock (Europe) (En,Fr,De,Es,It)	Europe			2006	East Entertainment Media	platformer	1	bts
-BJGE	6e2d7eff	16777216	Glucoboy (Australia)	Australia							
+BJGE	6e2d7eff	16777216	Glucoboy (Australia)	Australia							bts
 BJHE	87a4d12c	8388608	Justice League Heroes - The Flash (USA)	USA			2006	Warner Bros. Interactive	fighting	1	bts
 BJHP	acb22fff	8388608	Justice League Heroes - The Flash (Europe) (En,Fr,De,Es,It)	Europe				Warner Bros. Interactive	fighting	1	bts
 BJKE	0c04a2f9	16777216	Juka and the Monophonic Menace (USA) (En,Fr,Es)	USA			2006	Zoo Digital Publishing	rpg	1	bts
@@ -2864,7 +2864,7 @@ BMVP	3b035681	8388608	Super Mario Ball (Europe)	Europe				Nintendo	arcade	1	bts
 BMVP	3b15e886	8388608	Super Mario Ball (Europe) (Virtual Console)	Europe		Virtual Console		Nintendo	arcade	1	bts
 BMWJ	2c582ff3	16777216	Twin Series 5 - Mahou no Kuni no Cake-ya-san Monogatari + Wanwan Meitantei EX (Japan)	Japan			2004	Culture Brain		1	bts
 BMXC	e951865c	8388608	Miteluode - Lingdian Renwu (China)	China				Nintendo	action	1	bts
-BMXE	5c61a844	8388608	Metroid - Zero Mission (USA, Australia)	USA,Australia			2004	Nintendo	action	1	
+BMXE	5c61a844	8388608	Metroid - Zero Mission (USA, Australia)	USA,Australia			2004	Nintendo	action	1	bts
 BMXE	8825294a	8388608	Metroid - Zero Mission (USA) (Virtual Console)	USA		Virtual Console	2004	Nintendo	action	1	bts
 BMXJ	220b68f5	8388608	Metroid - Zero Mission (Japan) (Virtual Console)	Japan		Virtual Console	2004	Nintendo	action	1	bts
 BMXJ	44b79e2b	8388608	Metroid - Zero Mission (Japan)	Japan			2004	Nintendo	action	1	bts
@@ -2893,7 +2893,7 @@ BNKE	f906c5b6	4194304	Noddy - A Day in Toyland (USA) (En,Fr,Es)	USA			2006	The G
 BNKP	607ddc6b	4194304	Noddy - A Day in Toyland (Europe) (En,Fr,Es,It,Nl,Pt,Da)	Europe				The Game Factory	platformer	1	bts
 BNLE	aa2eb686	8388608	Ratatouille (USA)	USA			2007	THQ	platformer	1	bts
 BNLP	82f9c596	8388608	Ratatouille (Europe) (En,It,Sv,No,Da)	Europe			2007	THQ	platformer	1	bts
-BNLU	3e1711c7	8388608	Ratatouille (Australia, Greece) (En)	Australia,Greece							
+BNLU	3e1711c7	8388608	Ratatouille (Australia, Greece) (En)	Australia,Greece							bts
 BNLX	5c48c362	8388608	Ratatouille (Europe) (Fr,De,Nl)	Europe			2007	THQ	platformer	1	bts
 BNLY	7a80b515	8388608	Ratatouille (Europe) (Es,Pt)	Europe			2007	THQ	platformer	1	bts
 BNMJ	6357c53b	16777216	Mahou Sensei Negima! - Private Lesson 2 - Ojamashimasuu Parasite de Chuu (Japan)	Japan			2006	Marvelous Entertainment	rpg		bts
@@ -2905,7 +2905,7 @@ BNSE	828020e9	8388608	Need for Speed - Underground (USA, Europe) (En,Fr,De,It)	U
 BNTE	f6c36783	8388608	Teenage Mutant Ninja Turtles (USA)	USA			2003	Konami	fighting	1	bts
 BNTP	15bdf0ad	8388608	Teenage Mutant Ninja Turtles (Europe) (En,Fr,De,Es,It)	Europe				Konami	fighting	1	bts
 BNUE	75c35f7c	4194304	Nicktoons Unite! (USA)	USA			2005	THQ	platformer	1	bts
-BNUP	611cc620	4194304	SpongeBob SquarePants and Friends Unite! (Europe) (En,Fr,De,Es,Nl)	Europe				THQ	platformer	1	
+BNUP	611cc620	4194304	SpongeBob SquarePants and Friends Unite! (Europe) (En,Fr,De,Es,Nl)	Europe				THQ	platformer	1	bts
 BNVE	feafbd72	4194304	Nicktoons - Battle for Volcano Island (USA)	USA			2006	THQ	platformer	1	bts
 BNVP	033229a7	4194304	SpongeBob SquarePants and Friends - Battle for Volcano Island (Europe) (En,Fr,De,Es,It,Nl)	Europe				THQ	platformer	1	bts
 BNWE	ea15a16e	8388608	Need for Speed - Most Wanted (USA, Europe) (En,Fr,De,It)	USA,Europe				EA Games	racing	1	bts
@@ -2955,7 +2955,7 @@ BPES	8c4d3108	16777216	Pokemon - Edicion Esmeralda (Spain)	Spain				Nintendo	rpg
 BPFJ	3ffd621a	8388608	Puyo Puyo Fever (Japan) (En,Ja,Fr,De,Es,It)	Japan				SEGA	puzzle	1	bts
 BPFP	6e5880ed	8388608	Puyo Pop Fever (Europe) (En,Fr,De,Es,It)	Europe				SEGA	puzzle	1	bts
 BPGD	d12f1fdd	16777216	Pokemon - Blattgruene Edition (Germany)	Germany				The Pokémon Company	rpg	5	bts
-BPGE	49ddf652	16777216	Pokemon - LeafGreen Version (USA, Europe) (Rev 10) (Switch)	USA,Europe	Rev 10	Switch					
+BPGE	49ddf652	16777216	Pokemon - LeafGreen Version (USA, Europe) (Rev 10) (Switch)	USA,Europe	Rev 10	Switch					bts
 BPGE	d69c96cc	16777216	Pokemon - LeafGreen Version (USA, Europe)	USA,Europe			2004	The Pokémon Company	rpg	5	bts
 BPGE	daffecec	16777216	Pokemon - LeafGreen Version (USA, Europe) (Rev 1)	USA,Europe	Rev 1		2004	The Pokémon Company	rpg	5	bts
 BPGF	ba3285e3	16777216	Pokemon - Version Vert Feuille (France)	France			2004	The Pokémon Company	rpg	5	bts
@@ -2981,7 +2981,7 @@ BPPJ	925a5684	8388608	Pokemon Pinball - Ruby & Sapphire (Japan) (Rev 1)	Japan	Re
 BPPP	a53ac14b	16777216	Pokemon Pinball - Ruby & Sapphire (Europe) (En,Fr,De,Es,It)	Europe			2003	Nintendo	arcade	2	bts
 BPQJ	b57fec3a	4194304	PukuPuku Tennen Kairanban - Koi no Cupid Daisakusen (Japan)	Japan			2004	Marvelous Entertainment	adventure	2	bts
 BPRD	1a81eedf	16777216	Pokemon - Feuerrote Edition (Germany)	Germany				Nintendo	rpg	5	bts
-BPRE	31554c22	16777216	Pokemon - FireRed Version (USA, Europe) (Rev 10) (Switch)	USA,Europe	Rev 10	Switch					
+BPRE	31554c22	16777216	Pokemon - FireRed Version (USA, Europe) (Rev 10) (Switch)	USA,Europe	Rev 10	Switch					bts
 BPRE	84ee4776	16777216	Pokemon - FireRed Version (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Nintendo	rpg	5	bts
 BPRE	dd88761c	16777216	Pokemon - FireRed Version (USA, Europe)	USA,Europe			2004	Nintendo	rpg	5	bts
 BPRF	5dc668f6	16777216	Pokemon - Version Rouge Feu (France)	France				Nintendo	rpg	5	bts
@@ -3048,14 +3048,14 @@ BR3E	ea863f4d	4194304	R-Type III - The Third Lightning (USA)	USA			2003	Zoo Digi
 BR3P	41bb7f8a	4194304	R-Type III - The Third Lightning (Europe) (En,Fr,De,Es,It)	Europe			2004	Zoo Digital Publishing	shooter	1	bts
 BR4J	9ad45607	8388608	Rockman EXE 4.5 - Real Operation (Japan) (Virtual Console)	Japan		Virtual Console	2004	Capcom	rpg	2	bts
 BR4J	a646601b	8388608	Rockman EXE 4.5 - Real Operation (Japan)	Japan			2004	Capcom	rpg	2	bts
-BR5E	79452182	8388608	Mega Man - Battle Network 6 - Cybeast Gregar (USA)	USA			2006	Capcom	strategy	2	
-BR5E	e7e546fe	8388608	Mega Man - Battle Network 6 - Cybeast Gregar (USA) (Virtual Console)	USA		Virtual Console	2006	Capcom	strategy	2	
+BR5E	79452182	8388608	Mega Man - Battle Network 6 - Cybeast Gregar (USA)	USA			2006	Capcom	strategy	2	bts
+BR5E	e7e546fe	8388608	Mega Man - Battle Network 6 - Cybeast Gregar (USA) (Virtual Console)	USA		Virtual Console	2006	Capcom	strategy	2	bts
 BR5J	6285918a	8388608	Rockman EXE 6 - Dennoujuu Gregar (Japan)	Japan			2005	Capcom	strategy	2	bts
 BR5J	d0fdbefb	8388608	Rockman EXE 6 - Dennoujuu Gregar (Japan) (Virtual Console)	Japan		Virtual Console	2005	Capcom	strategy	2	bts
 BR5P	25c29efb	8388608	Megaman - Battle Network 6 - Cybeast Gregar (Europe)	Europe				Capcom	strategy	2	bts
 BR5P	bb62f987	8388608	Megaman - Battle Network 6 - Cybeast Gregar (Europe) (Virtual Console)	Europe		Virtual Console		Capcom	strategy	2	bts
-BR6E	c2a21be3	16777216	Mega Man - Battle Network 6 - Cybeast Falzar (USA) (Virtual Console)	USA		Virtual Console	2006	Capcom	rpg	1	
-BR6E	dee6f2a9	8388608	Mega Man - Battle Network 6 - Cybeast Falzar (USA)	USA			2006	Capcom	rpg	1	
+BR6E	c2a21be3	16777216	Mega Man - Battle Network 6 - Cybeast Falzar (USA) (Virtual Console)	USA		Virtual Console	2006	Capcom	rpg	1	bts
+BR6E	dee6f2a9	8388608	Mega Man - Battle Network 6 - Cybeast Falzar (USA)	USA			2006	Capcom	rpg	1	bts
 BR6J	2dfb603e	8388608	Rockman EXE 6 - Dennoujuu Falzar (Japan)	Japan			2005	Capcom	rpg	1	bts
 BR6J	36c9dd6f	16777216	Rockman EXE 6 - Dennoujuu Falzar (Japan) (Virtual Console)	Japan		Virtual Console	2005	Capcom	rpg	1	bts
 BR6P	13183967	8388608	Megaman - Battle Network 6 - Cybeast Falzar (Europe)	Europe				Capcom	rpg	1	bts
@@ -3066,7 +3066,7 @@ BR8E	cf190f2e	8388608	Ghost Rider (USA, Europe) (En,Fr,De,Es,It,Nl)	USA,Europe		
 BR9J	9f333017	4194304	Relaxuma na Mainichi (Japan)	Japan			2005	Imagineer		1	bts
 BRAE	bf648e5c	8388608	Racing Gears Advance (USA)	USA			2005	Zoo Digital Publishing	racing	4	bts
 BRAP	49a88e52	8388608	Racing Gears Advance (Europe) (En,Fr,De,Es,It)	Europe			2004	Zoo Digital Publishing	racing	4	bts
-BRBE	a73e83a4	8388608	Mega Man - Battle Network 5 - Team Protoman (USA)	USA			2005	Capcom	strategy	2	
+BRBE	a73e83a4	8388608	Mega Man - Battle Network 5 - Team Protoman (USA)	USA			2005	Capcom	strategy	2	bts
 BRBJ	b914daab	8388608	Rockman EXE 5 - Team of Blues (Japan) (Virtual Console)	Japan		Virtual Console	2004	Capcom	strategy	2	bts
 BRBJ	c73f23c0	8388608	Rockman EXE 5 - Team of Blues (Japan)	Japan			2004	Capcom	strategy	2	bts
 BRBP	79f45ed8	8388608	Megaman - Battle Network 5 - Team Protoman (Europe)	Europe				Capcom	strategy	2	bts
@@ -3082,7 +3082,7 @@ BRHE	3787c93c	8388608	Meet the Robinsons (USA)	USA			2007	Buena Vista Games	plat
 BRHP	df3e58d3	8388608	Meet the Robinsons (Europe) (En,Fr,De,Es,It,Nl)	Europe				Buena Vista Games	platformer	1	bts
 BRIJ	349d7025	16777216	Rhythm Tengoku (Japan)	Japan			2006	Nintendo		1	bts
 BRIJ	a6cd88e1	16777216	Rhythm Tengoku (Japan) (Rev 1)	Japan	Rev 1		2006	Nintendo		1	bts
-BRKE	a552f683	8388608	Mega Man - Battle Network 5 - Team Colonel (USA)	USA			2005	Capcom	rpg	2	
+BRKE	a552f683	8388608	Mega Man - Battle Network 5 - Team Colonel (USA)	USA			2005	Capcom	rpg	2	bts
 BRKJ	16842635	8388608	Rockman EXE 5 - Team of Colonel (Japan)	Japan			2005	Capcom	rpg	2	bts
 BRKJ	a6876ec7	8388608	Rockman EXE 5 - Team of Colonel (Japan) (Virtual Console)	Japan		Virtual Console	2005	Capcom	rpg	2	bts
 BRKP	8fc8cf73	8388608	Megaman - Battle Network 5 - Team Colonel (Europe)	Europe				Capcom	rpg	2	bts
@@ -3254,7 +3254,7 @@ BUSE	e4ae2cd1	4194304	Green Eggs and Ham by Dr. Seuss (USA)	USA			2003	NewKidCo	
 BUTJ	c03785c7	8388608	Ultra Keibitai - Monster Attack (Japan)	Japan			2004	Rocket Company	simulation	1	bts
 BUUJ	2912e76e	4194304	Pokemon - Aura Mew Distribution (Europe) (Kiosk)	Europe		Kiosk	2007				bts
 BUUJ	2ad292a4	4194304	Pokemon - Aura Mew Distribution (France) (Kiosk)	France		Kiosk					bts
-BUUJ	6346fd59	4194304	Pokemon - Doel Deoxys Distribution (Netherlands) (Ja) (Kiosk)	Netherlands		Kiosk					
+BUUJ	6346fd59	4194304	Pokemon - Doel Deoxys Distribution (Netherlands) (Ja) (Kiosk)	Netherlands		Kiosk					bts
 BUUJ	6aa7aa37	4194304	Pokemon - 10th Anniversary Distribution (France) (Kiosk)	France		Kiosk					bts
 BUUJ	7e3ba6a2	4194304	Pokemon - 10th Anniversary Distribution (Europe) (Kiosk)	Europe		Kiosk					bts
 BUUJ	82658753	4194304	Pokemon - 10th Anniversary Distribution (Italy) (Kiosk)	Italy		Kiosk					bts
@@ -3316,7 +3316,7 @@ BWPJ	ae2fb113	8388608	Wagamama Fairy Mirumo de Pon! - Nazo no Kagi to Shinjitsu 
 BWQE	f9ec06a9	8388608	2 Games in 1 - Quad Desert Fury + Monster Trucks (USA)	USA			2005	Majesco		1	bts
 BWQP	0db22e8c	8388608	Double Game! - Quad Desert Fury & Monster Trucks (Europe)	Europe			2006	Majesco		1	bts
 BWRE	4c48ebb3	4194304	World Reborn (USA) (Proto)	USA		Proto		Piko Interactive	shooter	1	bts
-BWRE	eefb32ff	4194304	World Reborn (USA)	USA				Piko Interactive	shooter	1	
+BWRE	eefb32ff	4194304	World Reborn (USA)	USA				Piko Interactive	shooter	1	bts
 BWSE	fa1aa3f6	16777216	Shaman King - Legacy of the Spirits - Sprinting Wolf (USA)	USA			2005	Konami	rpg	2	bts
 BWTP	ca4f6d5d	8388608	W.i.t.c.h. (Europe) (En,Fr,De,Es,It)	Europe			2005	Disney Interactive	platformer	1	bts
 BWUD	c8c12090	16777216	Wilden Fussball-Kerle, Die - Entscheidung im Teufelstopf (Germany)	Germany				Kiddinx			bts
@@ -3479,7 +3479,7 @@ KHPJ	0bfe46e9	4194304	Korokoro Puzzle - Happy Panecchu! (Japan)	Japan			2002	Nin
 KYGE	e64c265c	8388608	Yoshi Topsy-Turvy (USA)	USA			2005	Nintendo	platformer	1	bts
 KYGJ	31594b7a	8388608	Yoshi no Banyuuinryoku (Japan)	Japan				Nintendo	platformer	1	bts
 KYGP	05f4d0aa	8388608	Yoshi's Universal Gravitation (Europe) (En,Fr,De,Es,It)	Europe			2005	Nintendo	platformer	1	bts
-MCAT	b05d5339	1175680	Mooncat's Trio (World)	World							
+MCAT	b05d5339	1175680	Mooncat's Trio (World)	World							b
 PDA1	424f71e5	1048576	GBA Personal Organizer (USA)	USA							
 PEAJ	a4ef4e95	4194304	Card e-Reader (Japan)	Japan							bts
 PSAE	8b27cd67	8388608	e-Reader (USA)	USA							bts
@@ -3487,10 +3487,10 @@ PSAJ	4139e7c3	8388608	Card e-Reader+ (Japan)	Japan							bts
 RARE	31480d89	2143184	Battletoads (USA) (Proto)	USA		Proto		Rareware	fighting	1	bts
 RZWE	cb4e844b	16777216	WarioWare - Twisted! (USA, Australia)	USA,Australia			2005	Nintendo	arcade	1	bts
 RZWJ	e69964f1	16777216	Mawaru - Made in Wario (Japan)	Japan				Nintendo	arcade	1	bts
-SBFP	bd57344d	16229600	Tremblay Island (World) (En) (v1.1) (Solid State Version)	World	v1.1	Solid State Version					
-SBFP	ce85ba07	16239516	Tremblay Island (World) (En) (v1.1)	World	v1.1						
+SBFP	bd57344d	16229600	Tremblay Island (World) (En) (v1.1) (Solid State Version)	World	v1.1	Solid State Version					bts
+SBFP	ce85ba07	16239516	Tremblay Island (World) (En) (v1.1)	World	v1.1						bts
 SBFP	fa43669e	16204024	Tremblay Island (World) (Fr) (v1.1) (Solid State Version)	World	v1.1	Solid State Version					
-SBFP	ff5d64ab	16777216	Tremblay Island (World) (En) (v1.1) (Kickstarter Edition)	World	v1.1	Kickstarter Edition					
+SBFP	ff5d64ab	16777216	Tremblay Island (World) (En) (v1.1) (Kickstarter Edition)	World	v1.1	Kickstarter Edition					bts
 U32E	e1ffb2d1	16777216	Boktai 2 - Solar Boy Django (USA)	USA			2004	Konami	platformer	4	bts
 U32J	2804e589	16777216	Zoku Bokura no Taiyou - Taiyou Shounen Django (Japan)	Japan			2004	Konami	platformer	4	bts
 U32J	71e2cd01	16777216	Zoku Bokura no Taiyou - Taiyou Shounen Django (Japan) (Rev 1)	Japan	Rev 1		2004	Konami	platformer	4	bts
