@@ -1,11 +1,11 @@
 code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	00c34d94	524288	Madou Monogatari I - 3tsu no Madoukyuu (Japan)	Japan			1993	SEGA	rpg	1	bts
 	0117c3df	524288	Mickey Mouse no Mahou no Crystal (Japan)	Japan			1993	SEGA	platformer	1	bts
-	01a074ab	49152	Monaco Master (World) (v1.1)	World	v1.1						
+	01a074ab	49152	Monaco Master (World) (v1.1)	World	v1.1						b
 	01a2d595	524288	Street Battle (USA) (Proto)	USA		Proto		Innovation	fighting	2	
 	01d2dd2a	131072	Mappy (Japan)	Japan			1991	Namco	platformer	2	bts
 	01eab89d	262144	OutRun Europa (Europe)	Europe				U.S. Gold	racing	1	bts
-	0228769c	524288	Star Wars (USA, Europe)	USA,Europe			1993	U.S. Gold	platformer	1	b
+	0228769c	524288	Star Wars (USA, Europe)	USA,Europe			1993	U.S. Gold	platformer	1	bts
 	02bbf994	131072	Frogger (USA) (Proto)	USA		Proto		SEGA	platformer	1	bts
 	030fc2a1	32768	Cross Snake (World)	World							
 	031b9da9	1048576	Sonic Blast (World)	World				SEGA	platformer	1	bts
@@ -120,26 +120,26 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2dd850b7	262144	Jeopardy! - Sports Edition (USA)	USA				GameTek	puzzle	2	bts
 	2e01ba6c	262144	Joe Montana Football (USA, Europe)	USA,Europe				SEGA	sports	2	bts
 	2e4ec17b	524288	Megami Tensei Gaiden - Last Bible (Japan)	Japan			1994	SEGA	rpg	1	bts
-	2e6c15ab	32768	GG Nibbles (World) (v1.1)	World	v1.1						
+	2e6c15ab	32768	GG Nibbles (World) (v1.1)	World	v1.1						bs
 	2f536ae3	524288	Jurassic Park (Japan)	Japan			1993	SEGA	adventure	1	bts
 	30374681	524288	Shining Force Gaiden II - Jashin no Kakusei (Japan)	Japan			1993	SEGA	strategy	1	bts
 	30c09f31	262144	Jungle Book, The (USA)	USA			1994	Virgin	platformer	1	bts
 	30f1c984	262144	Shinobi (World) (Rev A)	World	Rev A		1991	SEGA	platformer	1	bts
-	310015e4	262144	Dracula no Shiro (Japan)	Japan							
+	310015e4	262144	Dracula no Shiro (Japan)	Japan							b
 	311d2863	262144	Prince of Persia (USA, Europe)	USA,Europe				Domark	platformer	1	bts
-	31505680	32768	Cross Shuriken (World)	World							
+	31505680	32768	Cross Shuriken (World)	World							b
 	3247ff8b	131072	Zoop (USA)	USA			1995	Viacom New Media	puzzle	1	bts
 	325b1797	262144	Berlin no Kabe (Japan)	Japan			1991	Kaneko	platformer	2	bts
 	328c5cc8	524288	Asterix and the Great Rescue (Europe) (En,Fr,De,Es,It)	Europe			1994	SEGA	platformer	1	bts
 	32abaa02	131072	Junction (USA)	USA			1991	Micronet	strategy	1	bts
 	33237f50	131072	G-LOC - Air Battle (Japan) (Rev 1)	Japan	Rev 1		1990	SEGA	shooter	2	bts
-	3382d73f	262144	Olympic Gold (Taiwan) (En,Fr,De,Es,It,Nl,Pt,Sv)	Taiwan				U.S. Gold	sports	4	
+	3382d73f	262144	Olympic Gold (Taiwan) (En,Fr,De,Es,It,Nl,Pt,Sv)	Taiwan				U.S. Gold	sports	4	ts
 	3429d807	131072	Super Princess' 2092 - Exodus (World)	World							
 	354e1cbd	262144	Smurfs, The (Europe) (En,Fr,De,Es)	Europe				Infogrames	platformer	1	bts
 	35fa3f68	262144	Arliel - Crystal Densetsu (Japan)	Japan			1991	SEGA	strategy	1	bts
 	36040c24	262144	Taz-Mania (USA, Europe, Brazil) (En)	USA,Europe,Brazil				SEGA	platformer	1	bts
 	3679be80	524288	Neko Daisuki! (Japan)	Japan			1996	SEGA	simulation	2	bts
-	36a2da11	131072	Mai Nurse (World)	World							
+	36a2da11	131072	Mai Nurse (World)	World							bts
 	36aaf536	262144	Evander Holyfield's 'Real Deal' Boxing (USA, Europe)	USA,Europe				SEGA	sports	2	bts
 	36ebcd6d	262144	Majors, The - Pro Baseball (USA)	USA				SEGA	sports	2	bts
 	38d8ec56	262144	Riddick Bowe Boxing (USA)	USA			1994	Extreme Entertainment	sports	2	bts
@@ -191,7 +191,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	4d5d15fb	524288	Moldorian - Hikari to Yami no Sister (Japan)	Japan			1994	SEGA	rpg	1	bts
 	4dc6f555	131072	Slider (USA, Europe)	USA,Europe				SEGA	puzzle	1	bts
 	4e78fd36	524288	Cheese Cat-Astrophe Starring Speedy Gonzales (USA, Europe, Brazil) (En,Fr,De,Es)	USA,Europe,Brazil			1995	SEGA	platformer	1	bts
-	4eb39bba	32768	Stinger (World)	World							
+	4eb39bba	32768	Stinger (World)	World							b
 	4ec30806	524288	Megami Tensei Gaiden - Last Bible Special (Japan)	Japan			1995	SEGA	rpg	1	bts
 	4ed45bda	524288	Nomo Hideo no World Series Baseball (Japan)	Japan			1995	SEGA	sports	4	bts
 	4f686c4a	131072	Super Monaco GP (Japan, Korea) (En)	Japan,Korea			1990	SEGA	racing	2	bts
@@ -242,7 +242,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6201c694	262144	Shinobi II - The Silent Fury (World)	World			1992	SEGA	platformer	1	bts
 	6287b42e	16384	Battlot Mini (World)	World							
 	635c483a	131072	Pinball Dreams (USA)	USA			1995	GameTek	arcade	4	bts
-	638c4252	32768	Dangerous Demolition (World)	World							
+	638c4252	32768	Dangerous Demolition (World)	World							bt
 	64c28e20	262144	Pac-in-Time (USA) (Proto)	USA		Proto		Namco	platformer	1	ts
 	64d7a694	131072	BreakThru! (USA) (Proto)	USA		Proto		Spectrum Holobyte	puzzle		ts
 	656708bf	262144	Chuck Rock II - Son of Chuck (Europe, Brazil) (En)	Europe,Brazil				Core Design	platformer	1	bts
@@ -251,7 +251,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	663bcf8a	262144	Ax Battler - A Legend of Golden Axe (USA, Europe, Brazil) (En)	USA,Europe,Brazil				SEGA	rpg	1	bts
 	663f2abb	524288	Sonic Chaos (USA, Europe, Brazil) (En)	USA,Europe,Brazil			1993	SEGA	platformer	2	bts
 	66e6968c	32768	Cross Horde (World) (v1.1)	World	v1.1						
-	68979cf6	32768	GG Nibbles (World) (v1.3)	World	v1.3						
+	68979cf6	32768	GG Nibbles (World) (v1.3)	World	v1.3						bs
 	68bb7f71	524288	James Pond 3 - Operation Starfi5h (Europe)	Europe				U.S. Gold	platformer	1	bts
 	68f0a776	524288	Sonic Drift (Japan) (En)	Japan			1994	SEGA	action	2	bts
 	691ae339	524288	Earthworm Jim (Europe)	Europe			1995	Virgin Interactive	platformer	1	bts
@@ -261,7 +261,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6a24e47e	524288	CutThroat Island (USA)	USA				Acclaim	fighting	1	bts
 	6a603eed	262144	Side Pocket (USA)	USA			1994	Data East	sports	2	bts
 	6b0fcec3	524288	Chicago Syndicate (USA, Brazil) (En)	USA,Brazil				SEGA	fighting	1	bts
-	6bb36dfc	65536	Waternet (World)	World							
+	6bb36dfc	65536	Waternet (World)	World							b
 	6c451ee1	524288	Quest for the Shaven Yak Starring Ren Hoek & Stimpy (USA, Europe)	USA,Europe				SEGA	platformer	1	bts
 	6caa625b	262144	Cosmic Spacehead (USA, Europe)	USA,Europe			1993	Codemasters	platformer	1	bts
 	6d3a10d3	131072	Pro Yakyuu '91, The (Japan)	Japan			1991	SEGA	sports	2	bts
@@ -282,8 +282,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	743b96a0	32768	Neko (World) (Demo 2)	World		Demo 2					
 	751dad4c	524288	From TV Animation Slam Dunk - Shouri e no Starting 5 (Japan)	Japan			1994	Bandai	sports	2	bts
 	75c71ebf	524288	Madden NFL 95 (USA)	USA				Electronic Arts	sports	1	bts
-	7687ce09	262144	Ayrton Senna's Super Monaco GP II (Japan) (Rev 1)	Japan	Rev 1						b
-	76c5bdfb	262144	Jang Pung II (Korea) (En)	Korea			1993	Innovation	fighting	2	
+	7687ce09	262144	Ayrton Senna's Super Monaco GP II (Japan) (Rev 1)	Japan	Rev 1						bts
+	76c5bdfb	262144	Jang Pung II (Korea) (En)	Korea			1993	Innovation	fighting	2	b
 	770e95e1	524288	Aladdin (Japan) (En)	Japan			1994	SEGA	platformer	1	bts
 	77ed48f5	524288	Dunk Kids (Japan) (En)	Japan			1994	SEGA	sports	2	bts
 	78159325	524288	FIFA International Soccer (Japan)	Japan			1995	Electronic Arts	sports	2	bts
@@ -313,14 +313,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	83fa26d9	32768	Columns (USA, Europe, Brazil) (En)	USA,Europe,Brazil				SEGA	puzzle	2	bts
 	840a8f8e	262144	Wolfchild (Europe)	Europe				Virgin	platformer	2	bts
 	847ae5ce	524288	Iron Man X-O Manowar in Heavy Metal (USA)	USA			1996	Acclaim	fighting	1	bts
-	84fd672d	16368	Hopman Mini (World)	World							
+	84fd672d	16368	Hopman Mini (World)	World							b
 	850727a0	524288	Sonic The Hedgehog 2 (World) (Virtual Console)	World		Virtual Console		SEGA	platformer	1	bts
-	85595c91	65536	Pac-Man (World)	World							
+	85595c91	65536	Pac-Man (World)	World							ts
 	866c7113	524288	Ecco the Dolphin (USA, Europe, Brazil) (En)	USA,Europe,Brazil				SEGA	adventure	1	bts
 	868fe528	262144	World Class Leaderboard (USA, Europe)	USA,Europe				U.S. Gold	sports	4	bts
 	86c32e5b	524288	NBA Jam - Tournament Edition (World)	World				Acclaim	sports	4	bts
 	876e9b72	524288	GP Rider (World)	World				SEGA	racing	2	bts
-	87b4981c	131072	Flying Hamburgers (World)	World							
+	87b4981c	131072	Flying Hamburgers (World)	World							b
 	87b8b612	524288	Donald no Magical World (Japan) (En,Ja)	Japan				SEGA	platformer	1	bts
 	881a4524	262144	James Bond 007 - The Duel (Europe)	Europe				Domark		1	bts
 	8821a7c9	262144	Damojie Cun - Ghouls'n Ghosto (Taiwan) (En)	Taiwan							
@@ -332,7 +332,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8b2c454b	262144	Paperboy 2 (USA)	USA				Tengen	sports	1	bts
 	8ba43af3	131072	Super Columns (USA, Europe)	USA,Europe				SEGA	puzzle	1	bts
 	8bdb0806	262144	F-15 Strike Eagle (USA, Europe)	USA,Europe				MicroProse	simulation	1	bts
-	8ca15176	32768	GG Nibbles (World) (v1.2)	World	v1.2						
+	8ca15176	32768	GG Nibbles (World) (v1.2)	World	v1.2						bs
 	8d1597f5	1048576	Lost World, The - Jurassic Park (USA)	USA				SEGA	platformer	1	bts
 	8d8bfdc4	262144	Baku Baku (USA)	USA			1996	SEGA	puzzle	2	bts
 	8da58e3c	131072	Polka Sheep (World)	World							
@@ -370,7 +370,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	9b40fc8e	131072	KLAX (USA, Europe)	USA,Europe				Tengen	puzzle	1	bts
 	9c0e5a04	32768	Woody Pop (Japan) (En)	Japan				SEGA	action	1	bts
 	9c5c7f53	131072	Shikinjou (Japan) (En)	Japan			1991	Sunsoft	board	1	bts
-	9c76fb3a	262144	Rastan Saga (Japan) (En)	Japan			1991	Taito	platformer	1	
+	9c76fb3a	262144	Rastan Saga (Japan) (En)	Japan			1991	Taito	platformer	1	bts
 	9c8534ec	131072	Dragon Crystal - Tsurani no Meikyuu (Japan) (Virtual Console)	Japan		Virtual Console		SEGA	rpg	1	bts
 	9e03f96c	262144	Wizard Pinball (Europe)	Europe				Domark	arcade	2	bts
 	9f59d302	524288	Madden 96 (USA, Europe)	USA,Europe				Black Pearl Software	sports	1	bts
@@ -385,7 +385,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	a1f2f4a1	131072	Ganbare Gorby! (Japan)	Japan			1991	SEGA	strategy	1	bts
 	a2b97db3	16384	Neuras Mini (World)	World							
 	a2f9c7af	262144	Olympic Gold (Japan, USA, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)	Japan,USA,Brazil				U.S. Gold	sports	4	bts
-	a32eb9d5	524288	Ecco the Dolphin (Japan)	Japan			1994	SEGA	adventure	1	ts
+	a32eb9d5	524288	Ecco the Dolphin (Japan)	Japan			1994	SEGA	adventure	1	bts
 	a354ea49	524288	Tails Adventure (World) (En,Ja) (Virtual Console)	World		Virtual Console		SEGA	rpg	1	bts
 	a362fd6b	994560	Justin Harder Reel (World) (Auto Demo)	World		Auto Demo					
 	a3e06e7a	32768	Pegged (World) (v1.02)	World	v1.02						
@@ -415,7 +415,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ac369ae3	524288	Power Drive (Europe)	Europe			1994	U.S. Gold	racing	4	bts
 	ac37e092	32768	Columns (Japan) (En) (Rev A)	Japan	Rev A		1990	SEGA	puzzle	2	bts
 	af6e6cbc	16384	Mazy 2 Micro (World)	World							
-	afcc7828	131072	Psychic World (Japan)	Japan			1991	SEGA	platformer	1	
+	afcc7828	131072	Psychic World (Japan)	Japan			1991	SEGA	platformer	1	bts
 	afd61b89	131072	Poker Face Paul's Gin (USA)	USA				Adrenalin	board	2	bts
 	b0f22745	524288	VR Troopers (USA, Europe, Brazil) (En)	USA,Europe,Brazil				SEGA	fighting	1	bts
 	b1196cd7	524288	Fred Couples Golf (Japan)	Japan			1994	SEGA	sports	4	bts
@@ -431,7 +431,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b731bb80	524288	Super Momotarou Dentetsu III (Japan)	Japan			1995	Hudson	board	2	bts
 	b74f3a4f	32768	Woody Pop (USA, Europe, Brazil) (En)	USA,Europe,Brazil				SEGA	action	1	bts
 	b781327e	16384	Antiair Mini (World)	World							
-	b814ad3d	131072	Swabby (World) (v1.11)	World	v1.11						
+	b814ad3d	131072	Swabby (World) (v1.11)	World	v1.11						b
 	b875226b	262144	Indiana Jones and the Last Crusade (USA, Europe, Brazil) (En)	USA,Europe,Brazil				U.S. Gold	platformer	1	bts
 	ba0714db	262144	Cool Spot (Europe)	Europe			1993	Virgin Interactive	platformer	1	bts
 	ba9cef4f	524288	Ecco the Dolphin II (Japan)	Japan			1995	SEGA	adventure	1	bts
@@ -488,7 +488,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	cd53f3af	1048576	Garfield - Caught in the Act (USA, Europe)	USA,Europe				SEGA	platformer	1	bts
 	ce1108fd	131072	Wimbledon (World)	World				SEGA	sports	2	bts
 	ce5ad8b7	524288	Legend of Illusion Starring Mickey Mouse (USA, Europe)	USA,Europe			1995	SEGA	platformer	1	bts
-	ce863dba	32768	Pengo (Japan) (En)	Japan			1990	SEGA	puzzle	1	
+	ce863dba	32768	Pengo (Japan) (En)	Japan			1990	SEGA	puzzle	1	bts
 	cf6d7bc5	131072	Magical Puzzle Popils (World)	World				Tengen	puzzle	4	bts
 	cf9c607c	131072	Taisen Mahjong HaoPai (Japan)	Japan			1990	SEGA	board	2	bts
 	d01e784f	262144	Krusty's Fun House (USA, Europe)	USA,Europe				Flying Edge	platformer	1	bts
@@ -505,7 +505,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d252dc65	32768	Snake GBGG (World)	World							
 	d2b6021e	262144	Global Gladiators (Europe)	Europe				Virgin	platformer	1	bts
 	d2bb3690	524288	World Cup USA 94 (USA, Europe, Brazil) (En,Fr,De,Es,It,Nl,Pt,Sv)	USA,Europe,Brazil				U.S. Gold	sports	4	bts
-	d2e644b4	131072	Poker Face Paul's Cribbage (USA) (Proto)	USA		Proto					t
+	d2e644b4	131072	Poker Face Paul's Cribbage (USA) (Proto)	USA		Proto					ts
 	d431c452	1048576	Virtua Fighter Animation (USA, Europe)	USA,Europe				SEGA	fighting	2	bts
 	d43ac6c5	131072	Devilish (Europe, Brazil) (En)	Europe,Brazil			1992	SEGA	puzzle	1	bts
 	d460cc7f	131072	WildSnake (USA) (Proto)	USA		Proto	1994	Spectrum Holobyte	puzzle	1	ts
@@ -540,7 +540,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	dfcf555f	262144	Ax Battler - Golden Axe Densetsu (Japan)	Japan			1991	SEGA	rpg	1	bts
 	dfe38e24	262144	Super Space Invaders (USA, Europe)	USA,Europe				Domark	shooter	2	bts
 	e0654d27	65536	Tetris4GG (World) (v0.9)	World	v0.9						
-	e0b5215a	32768	GG Nibbles (World) (v1.0)	World	v1.0						
+	e0b5215a	32768	GG Nibbles (World) (v1.0)	World	v1.0						bs
 	e0e3fb6a	524288	Sonic & Tails (Japan) (En) (Sample)	Japan		Sample	1993	SEGA	platformer	2	bts
 	e123d9b8	262144	Fray - Shugyou Hen (Japan)	Japan			1991	Microcabin	shooter	1	bts
 	e21d2a88	262144	Championship Hockey (Europe)	Europe			1995	U.S. Gold	sports	1	bts
@@ -549,7 +549,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	e2f3b203	524288	Ecco - The Tides of Time (USA, Europe, Brazil) (En)	USA,Europe,Brazil				SEGA	adventure	1	bts
 	e35ef7ed	262144	Zool no Yume Bouken (Japan) (En)	Japan			1994	Gremlin Graphics Software	platformer	1	bts
 	e5f789b9	262144	Predator 2 (USA, Europe)	USA,Europe				Arena Entertainment	shooter	1	bts
-	e632a3a2	524288	FIFA International Soccer (USA, Europe) (En,Fr,De,Es)	USA,Europe				Electronic Arts	sports	2	
+	e632a3a2	524288	FIFA International Soccer (USA, Europe) (En,Fr,De,Es)	USA,Europe				Electronic Arts	sports	2	bts
 	e678f264	262144	Yogi Bear in Yogi Bear's Goldrush (Europe) (Proto)	Europe		Proto		GameTek	platformer	1	ts
 	e783daf8	131072	Poker Face Paul's Poker (USA)	USA				Adrenalin	board	2	bts
 	e7b92d77	10873	Lift Mini (World)	World							
@@ -587,7 +587,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f6c400da	524288	Desert Strike - Return to the Gulf (USA)	USA			1994	Domark	shooter	1	bts
 	f6f24b75	262144	Solitaire FunPak (USA)	USA				Interplay	board	1	bts
 	f712fc2d	262144	Hermano (World)	World							
-	f76913ed	16368	Cracky Mini (World)	World							
+	f76913ed	16368	Cracky Mini (World)	World							b
 	f7c524f6	262144	Micro Machines (USA, Europe)	USA,Europe				Codemasters	racing	2	bts
 	f85a8ce8	262144	5 in One FunPak (USA)	USA			1994	Interplay	board	2	bts
 	fad007df	131072	Fantasy Zone (USA, Brazil) (En)	USA,Brazil			1991	SEGA	shooter	1	bts

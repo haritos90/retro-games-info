@@ -242,6 +242,7 @@ game	modified	hashes	md5	code	kind	name
 7762	2021-11-26 02:04:32	1	d6204bcfc68a		hack	Fire Emblem - The Sacred Stones - Gilmore Girls (Marlowe Dobbe)
 7825	2024-10-21 19:38:22	1	a75cc0c8d8c8		hack	Pokemon - FireRed Version - Dragon Ball Z Team Training (v7.0) (
 7857	2025-08-27 15:09:47	2	4ef304a3503a	A3JJ	translation	Gyakuten Saiban 3 (Japan) (En) (v015.8) (h3rmit)
+7945	2022-01-31 09:42:54	2				
 7982	-	1	f56df89da1d5		homebrew	Gravity Ball Advance (World) (v2008) (Aftermarket) (Unl)
 8010	2021-05-03 22:15:18	1				
 8022	2021-03-28 17:06:08	1	94a78186f0be		hack	Pokemon FireRed - RNG Strikes Back (Mechakhan)
@@ -307,8 +308,7 @@ game	modified	hashes	md5	code	kind	name
 11613	2025-12-05 00:49:16	1	07c35fe1c718		hack	Pokemon FireRed - Pokemon Vega (En) (v20200823) (Pokemon Vega Te
 11622	-	914				
 11737	2022-03-28 11:54:16	1	c17c11ca978c		hack	Fire Emblem - The Sacred Stones - Iron Emblem (Alt Menus) (v1.2)
-11815	-	2	4cf38083c0e6		hack	Pokemon Emerald - Touhoumon - World Link Revised (v1.8.2) (Aichi
-11815	-	2	9659ad1c3382		hack	Pokemon Emerald - Touhoumon - World Link (v1.42 + flagfix) (Aich
+11815	-	1	9659ad1c3382		hack	Pokemon Emerald - Touhoumon - World Link (v1.42 + flagfix) (Aich
 11840	-	1	2e8a0b195fb8		hack	Pokemon FireRed - Touhou Puppet Play Enhanced (Reloaded) (v6.8d)
 11843	2026-02-17 05:55:09	35				
 12443	2024-07-15 01:46:44	1	1d0d29c33cc9		hack	Pokemon Emerald - Flora Sky (Completed Dex) (Sky)
@@ -660,7 +660,7 @@ game	modified	hashes	md5	code	kind	name
 32381	-	1	c9763395078c		hack	Pokemon FireRed - Digimon Nova Red (v3.2) (Guzeinbuick)
 32382	-	1	9821b826c906		hack	Pokemon Emerald - Digimon Emerald Project (v2.0) (Guzeinbuick)
 32547	-	1	61e6f1e1222c		hack	FE8 - Cerulean Crescent (v1.12) (Rivian)
-32565	-	1	87dd1aa6c9e7		hack	Pokemon Emerald - Legacy (v1.1.4) (TheSmithPlays)
+32565	2026-12-24 11:30:29	1	87dd1aa6c9e7		hack	Pokemon Emerald - Legacy (v1.1.4) (TheSmithPlays)
 32596	-	1				
 32794	-	1	a38f61ecaa22		hack	Pokemon Emerald - PokeScape (v2.0.0) (Demonheadge)
 32810	-	1	381031341068		hack	Pokemon Emerald - Double Edition (v1.2) (Saiklex)
