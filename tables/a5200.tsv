@@ -35,18 +35,18 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2c676662	16384	Jungle Hunt (USA)	USA				Atari	action	2	bts
 	33b70206	16384	Star Trek - Strategic Operations Simulator (USA)	USA							bts
 	35484751	16384	A.E. (USA) (Proto 1)	USA		Proto 1	1984	Brøderbund Software	shooter	1	s
-	382634dc	32768	Xevious (USA) (Proto) (Unknown)	USA		Proto|Unknown		Atari	shooter	2	
+	382634dc	32768	Xevious (USA) (Proto) (Unknown)	USA		Proto|Unknown		Atari	shooter	2	bts
 	387365dc	16384	Space Shuttle - A Journey Into Space (USA)	USA				Activision	simulation	1	bts
 	38a8afa9	16384	Microgammon SB (USA) (Proto)	USA		Proto	1983				bts
 	3a6e6133	8192	Galaxian (USA)	USA							bts
 	3c311303	32768	Spitfire (USA) (Proto)	USA		Proto	1982	Atari			bts
-	3da972c8	8192	Atari PAM Diagnostics (USA) (v1.1)	USA	v1.1						s
+	3da972c8	8192	Atari PAM Diagnostics (USA) (v1.1)	USA	v1.1						bts
 	3ef4a23f	8192	Galaxian (USA)	USA				Atari	shooter	2	bts
 	3fe4a401	8192	Q-bert (USA)	USA				Parker Brothers	action	2	bts
 	4019ecec	16384	Astro Chase (USA)	USA				Parker Brothers	action	1	bts
 	40657c26	16384	Black Belt (USA) (Proto 1)	USA		Proto 1					s
 	420f5d0b	4096	Kaboom! (USA)	USA				Activision	action	2	bts
-	4241582d	16384	Gyruss (USA) (Rev 1)	USA	Rev 1						s
+	4241582d	16384	Gyruss (USA) (Rev 1)	USA	Rev 1						bts
 	4252abd9	16384	Robotron 2084 (USA)	USA				Atari	action	2	bts
 	4336c2cc	16384	RealSports Football (USA)	USA				Atari	sports	2	bts
 	44166592	32768	RealSports Baseball (USA)	USA				Atari	sports	2	bts
@@ -70,7 +70,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	75f566df	16384	Star Wars - The Arcade Game (USA)	USA				Parker Brothers	action	1	bts
 	762c591b	32768	Rescue on Fractalus! (USA)	USA				Atari	action	1	bts
 	7873c6dd	40960	Bounty Bob Strikes Back! (USA)	USA				Big Five Software	action	2	bts
-	7c988054	32768	Castle Blast (USA)	USA				Self Published	action	1	
+	7c988054	32768	Castle Blast (USA)	USA				Self Published	action	1	bs
 	7d32a6ca	32768	Battlezone (USA) (Proto 2)	USA		Proto 2					s
 	7d819a9f	16384	Star Raiders (USA)	USA				Atari	action	1	bts
 	7df1adfb	16384	Miner 2049er Starring Bounty Bob (USA)	USA				Big Five Software	action	2	bts
@@ -85,7 +85,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8c2233e9	16384	Road Runner (USA) (Proto)	USA		Proto	1983				bts
 	8d2aaab5	16384	Asteroids (USA) (Proto)	USA		Proto	1982				bts
 	8fe3bb2c	8192	Keystone Kapers (USA)	USA				Activision	action	1	bts
-	917be656	32768	Koffi - Yellow Kopter (USA)	USA				Self Published	action	1	
+	917be656	32768	Koffi - Yellow Kopter (USA)	USA				Self Published	action	1	b
 	91e290b1	32768	Road Runner (USA) (Proto)	USA		Proto	1983				bts
 	957a4205	8192	Missile Command (Europe) (Proto)	Europe		Proto	1982				
 	969cfe1a	16384	Millipede (USA) (Proto)	USA		Proto	1984	Atari	shooter		bts
@@ -94,7 +94,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	9bae58dc	16384	Beamrider (USA)	USA				Activision	shooter	4	bts
 	a0642110	4096	Super Breakout (USA)	USA				Atari	action	4	bts
 	a18a9a40	16384	Popeye (USA)	USA				Parker Brothers	action	2	bts
-	a6400e17	32768	Tempest (USA) (AtariAge)	USA		AtariAge					s
+	a6400e17	32768	Tempest (USA) (AtariAge)	USA		AtariAge					bs
 	aa55f9be	8192	Mr. Do!'s Castle (USA)	USA				Parker Brothers	action	1	bts
 	ab8e035b	16384	Meteorites (USA)	USA				Electra Concepts	action	2	bts
 	abc1d1ff	16384	Meebzork (USA) (Proto)	USA		Proto	1983				bts
@@ -124,7 +124,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d0b2f285	16384	Moon Patrol (USA)	USA				Atari	action	2	bts
 	d18fa8c8	32768	Barroom Baseball (USA) (Proto 2)	USA		Proto 2	1983				
 	d3bd3221	16384	Final Legacy (USA) (Proto)	USA		Proto		Atari	simulation	1	bts
-	d50e4061	32768	Castle Crisis (USA)	USA				AtariAge	action	4	
+	d50e4061	32768	Castle Crisis (USA)	USA				AtariAge	action	4	b
 	d6f7ddfd	16384	Wizard of Wor (USA)	USA				CBS Software	action	2	bts
 	d9ae4518	16384	James Bond 007 (USA)	USA				Parker Brothers	shooter	2	bts
 	da228530	8192	Zenji (USA)	USA				Activision	action	2	bts

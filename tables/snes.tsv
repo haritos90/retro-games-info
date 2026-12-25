@@ -451,7 +451,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	1f35f230	4194304	Hoshi no Kirby Super Deluxe (Japan) (Rev 2)	Japan	Rev 2		1996	Nintendo	platformer	2	bts
 	1f73c832	2097152	GT Racing (Japan)	Japan			1996	Imagineer	racing	2	bts
 	1f7ce2a8	1048576	Super Widget (Europe)	Europe				Atlus	action	1	bts
-	1f8c30e8	1048576	Legend of Zelda, The - A Link to the Past (France)	France				Nintendo	action	1	bts
+	1f8c30e8	1048576	Legend of Zelda, The - A Link to the Past (France)	France				Nintendo	action	1	ts
 	1fbc1ddb	3145728	NBA Jam - Tournament Edition (USA)	USA			1995	Acclaim	sports	4	bts
 	1fc1915d	1048576	JRA PAT - Wide Taiouban (Japan) (TJDJ)	Japan		TJDJ	1996	NTT	sports		bts
 	1fd515d6	1048576	Phalanx (Europe)	Europe				Kemco	action	1	bts
@@ -601,7 +601,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	296720a1	1048576	Claymates (World) (Evercade)	World		Evercade					bts
 	299d7a89	1572864	Rockman X2 (Japan)	Japan			1995	Capcom	action	1	bts
 	299df5fe	1048576	Darius Twin (Japan)	Japan				Taito	action	2	bts
-	29a78af9	1048576	ActRaiser (Germany)	Germany				Enix	platformer	1	bts
+	29a78af9	1048576	ActRaiser (Germany)	Germany				Enix	platformer	1	ts
 	29b6a6f0	1048576	Super Professional Baseball II (Japan)	Japan			1992	Jaleco	sports	2	bts
 	29ce8e57	2621440	Gojira - Kaijuu Daikessen (Japan)	Japan			1994	Toho Company	fighting	2	bts
 	29e8ac9f	1048576	Super Valis IV (USA)	USA			1993	Atlus	action	1	bts
@@ -865,7 +865,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	3bc3d913	1048576	Magical Quest Starring Mickey Mouse, The (Italy)	Italy				Capcom	action	2	bts
 	3bc7054a	1048576	Tetris 2 (USA) (Rev 1)	USA	Rev 1		1994	Nintendo	puzzle	2	bts
 	3bcb5d70	1048576	Super Pinball - Behind the Mask (Europe)	Europe			1994	Nintendo	arcade	4	bts
-	3c1037c1	2097152	Harvest Moon (Germany)	Germany				Natsume	simulation	1	bts
+	3c1037c1	2097152	Harvest Moon (Germany)	Germany				Natsume	simulation	1	ts
 	3c10daf1	1048576	Zool - Ninja of the 'Nth' Dimension (USA)	USA			1994	GameTek	action	1	bts
 	3c169224	3145728	NBA Jam - Tournament Edition (Japan) (En)	Japan			1995	Acclaim	sports	4	bts
 	3c2908b0	3145728	Final Fight 3 (USA) (Virtual Console)	USA		Virtual Console	1995	Capcom	action	2	bts
@@ -1165,7 +1165,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	4fa380a4	1048576	King of Rally, The - Paris-Moscow-Beijing (Japan)	Japan			1992	Meldac	racing	1	bts
 	4fa5fc25	1048576	Song Master (Japan)	Japan			1992	Yanoman Games	rpg	1	bts
 	4fd164d8	524288	Super Soccer (USA)	USA			1992	Nintendo	sports	2	bts
-	4fe6077a	524288	Goof Troop (France)	France			1993	Capcom	action	2	bts
+	4fe6077a	524288	Goof Troop (France)	France			1993	Capcom	action	2	ts
 	4ffd52a0	2097152	Wondrous Magic (Japan)	Japan			1993	ASCII Corporation	rpg	1	bts
 	4ffdc221	1048576	Spindizzy Worlds (Europe)	Europe			1992	ASCII Corporation	action	1	bts
 	500f57d3	1572864	NBA Live 95 (Japan)	Japan			1994	EA Sports	sports	5	bts
@@ -1303,7 +1303,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	573c8a65	1048576	NBA Pro Basketball '94 - Bulls vs Suns (Japan)	Japan			1993	Electronic Arts	sports	2	bts
 	57674647	3145728	Sangokushi IV (Japan) (Rev 1)	Japan	Rev 1		1994	Koei	strategy	1	bts
 	57753105	2097152	Koushien 4 (Japan)	Japan			1995	Magical Company (Mahou)	sports	4	bts
-	5796529e	1048576	Legend of the Mystical Ninja, The (Germany)	Germany				Konami	platformer	2	bts
+	5796529e	1048576	Legend of the Mystical Ninja, The (Germany)	Germany				Konami	platformer	2	ts
 	57bf1d3e	524288	Super Tennis - World Circuit (Japan) (En)	Japan			1991	Nintendo	sports	2	bts
 	57cbd9af	1048576	Duel, The - Test Drive II (Europe)	Europe			1993	Accolade	racing	1	bts
 	57d5f20b	1048576	Magical Quest Starring Mickey Mouse, The (Germany)	Germany				Capcom	action	2	bts
@@ -1325,7 +1325,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	58cbf2fe	65536	Game Genie (USA)	USA							b
 	58cd1f5a	1572864	Mr. Tuff (Europe) (En,Fr,De) (Proto 2)	Europe		Proto 2		Ocean	platformer	2	
 	58da330c	2097152	Shin Nihon Pro Wrestling - Chou Senshi in Tokyo Dome - Fantastic Story (Japan)	Japan			1993	Varie Corporation	sports	2	bts
-	59059d83	524288	Little Magic (Europe) (Proto)	Europe		Proto		Altron	puzzle	1	bts
+	59059d83	524288	Little Magic (Europe) (Proto)	Europe		Proto		Altron	puzzle	1	ts
 	59180f1c	524288	Universal Soldier (USA) (Proto)	USA		Proto		Accolade	platformer	1	bts
 	591cbb2d	524288	World League Soccer (USA)	USA			1992	Mindscape	sports	2	bts
 	592e68fa	2097152	Castlevania - Vampire's Kiss (Europe) (Castlevania Advance Collection)	Europe		Castlevania Advance Collection	1996	Konami	action	1	bts
@@ -1590,7 +1590,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6a4347ff	524288	Push-Over (Europe) (En,Fr,De,Es)	Europe				Ocean	strategy	1	bts
 	6a455ee2	1048576	Wolfenstein 3D (Europe)	Europe			1994	Imagineer	shooter	1	bts
 	6a53c658	1048576	Apocalypse II (Europe) (Proto 1)	Europe		Proto 1		Psygnosis	shooter	2	
-	6a6c2091	1048576	Legend of Zelda, The - A Link to the Past (Germany)	Germany				Nintendo	action	1	bts
+	6a6c2091	1048576	Legend of Zelda, The - A Link to the Past (Germany)	Germany				Nintendo	action	1	ts
 	6a7ff02d	524288	Troddlers (USA)	USA			1993	Nintendo	puzzle	2	bts
 	6aa46cfc	1048576	Power Rangers Zeo - Battle Racers (Europe)	Europe				Natsume	racing	2	bts
 	6aaaf617	2097152	Little Medusa (USA)	USA							b
@@ -2173,7 +2173,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	947b0355	1572864	Mega Man X2 (USA)	USA			1995	Capcom	action	1	bts
 	9485ec0f	2097152	Bokujou Monogatari (Japan) (Rev 1)	Japan	Rev 1		1996	Nintendo	simulation	1	bts
 	94945b50	524288	Super Bowling (USA)	USA			1992	American Technos	sports	4	bts
-	9499855e	2097152	Secret of Mana (World) (De) (Collection of Mana)	World		Collection of Mana		Square	rpg	3	bts
+	9499855e	2097152	Secret of Mana (World) (De) (Collection of Mana)	World		Collection of Mana		Square	rpg	3	ts
 	94afc86d	1048576	Dottie - Dreads Nought (World) (v1.1)	World	v1.1						bts
 	94b1c6b6	2097152	Street Fighter II (Japan) (Capcom Town)	Japan		Capcom Town					
 	94b93b25	3145728	Gakkou de Atta Kowai Hanashi (Japan)	Japan			1995	Banpresto	adventure	1	bts
@@ -2281,7 +2281,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	9cd27606	1572864	Battle Cars (World) (Evercade)	World		Evercade					bts
 	9cdbb2f8	2097152	FIFA Soccer 97 (USA) (En,Fr,De,Es,It,Sv)	USA							bts
 	9d0f5f98	2097152	Emerald Dragon (Japan)	Japan			1995	Media Works	rpg	5	bts
-	9d291732	1048576	Drakkhen (Germany)	Germany				Kemco	rpg	1	bts
+	9d291732	1048576	Drakkhen (Germany)	Germany				Kemco	rpg	1	ts
 	9d3e313f	2097152	Operation Starfi5h (Europe)	Europe			1994	Electronic Arts	action	1	bts
 	9d4e6d2f	524288	Sure Instinct (World) (v1.0.2)	World	v1.0.2						bts
 	9d4f7958	2097152	Zero the Kamikaze Squirrel (USA) (Switch)	USA		Switch					ts
@@ -2476,7 +2476,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	aa44287c	2097152	Speed Racer (USA)	USA			1992	Accolade	racing	2	bts
 	aa507855	1310720	Teitoku no Ketsudan (Japan)	Japan			1992	Koei	strategy	2	bts
 	aa58a166	3145728	Final Fight 3 (Europe)	Europe			1996	Capcom	action	2	bts
-	aa69ef05	524288	Goof Troop (Germany)	Germany				Capcom	action	2	bts
+	aa69ef05	524288	Goof Troop (Germany)	Germany				Capcom	action	2	ts
 	aa6ee29c	2097152	Lethal Enforcers (Europe)	Europe			1994	Konami	action	2	bts
 	aa760fec	524288	Super Baseball Simulator 1.000 (USA)	USA				Culture Brain	sports	2	bts
 	aa79fa33	1048576	Dungeon Master (Japan) (Rev 1)	Japan	Rev 1		1991	JVC	rpg	1	bts
@@ -2602,7 +2602,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b230bd11	1048576	Mario's Super Picross (Europe) (Ja) (Virtual Console)	Europe		Virtual Console	1995	Nintendo	strategy	1	bts
 	b249401b	524288	First Samurai (Japan)	Japan			1993	Kemco	action	1	bts
 	b24af648	1572864	Super Genjin (Japan)	Japan			1994	Hudson	platformer	1	bts
-	b24f5c0b	1048576	Lagoon (Germany)	Germany				Kemco	action	1	bts
+	b24f5c0b	1048576	Lagoon (Germany)	Germany				Kemco	action	1	ts
 	b2592eae	524288	Ka-blooey (USA)	USA			1992	Kemco	puzzle	2	bts
 	b25f606a	1048576	Starwing - Competition (Germany) (Competition Cart)	Germany		Competition Cart		Nintendo	shooter	1	
 	b264f6d0	3145728	Venom - Spider-Man - Separation Anxiety (World) (Marvel MaXimum Collection)	World		Marvel MaXimum Collection					
@@ -2890,7 +2890,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c5d12427	1572864	Super Genjin 2 (Japan)	Japan			1995	Hudson	action	1	bts
 	c5d1ddb3	524288	Puzzle Bobble - Bust-A-Move (Europe)	Europe			1995	Taito	puzzle	2	bts
 	c5dae9b9	1048576	Populous II - Trials of the Olympian Gods (Germany)	Germany				Bullfrog	strategy	1	bts
-	c5ffea78	2097152	Secret of Mana (World) (Fr) (Rev 1) (Collection of Mana)	World	Rev 1	Collection of Mana		Square	rpg	3	bts
+	c5ffea78	2097152	Secret of Mana (World) (Fr) (Rev 1) (Collection of Mana)	World	Rev 1	Collection of Mana		Square	rpg	3	ts
 	c60a4191	1048576	Super Bomberman 2 (Europe)	Europe			1995	Hudson	puzzle	4	bts
 	c6373743	524288	Super Off Road (Europe)	Europe			1993	Software Creations	racing	2	bts
 	c65e0e5b	1048576	Nigel Mansell's World Championship Racing (Europe) (Rev 1)	Europe	Rev 1		1993	Gremlin Interactive	racing	1	bts
@@ -3097,7 +3097,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d1dff807	1572864	Super Aoki Ookami to Shiroki Mejika - Genchou Hishi (Japan)	Japan			1993	Koei	strategy	2	bts
 	d1e14d4f	2097152	Monster Maker III - Hikari no Majutsushi (Japan)	Japan			1993	SOFEL Co., Ltd.	rpg	1	bts
 	d209fe59	2097152	Ronaldinho Soccer 97 (Brazil) (Pirate)	Brazil		Pirate					
-	d20d7701	1048576	Taekwon-Do (Korea)	Korea				Human	fighting	2	bts
+	d20d7701	1048576	Taekwon-Do (Korea)	Korea				Human	fighting	2	ts
 	d21c6e7e	2097152	Super Star Wars - Jedi no Fukushuu (Japan)	Japan			1995	JVC	action	1	bts
 	d239398f	1048576	Ardy Lightfoot (Europe)	Europe			1994	Titus	rpg	1	bts
 	d23ca2d7	524288	16 BIT XMAS 2011 - Christmas Craze (World)	World							bts

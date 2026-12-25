@@ -1826,8 +1826,8 @@ NSPE	437e3677	8388608	Superman - The New Superman Aventures (USA) (En,Fr,Es)	USA
 NSPE	f10d66f0	8388608	Superman - The New Superman Aventures (USA) (En,Fr,Es)	USA			1999	Titus	action	4	bts
 NSPP	9cef1753	8388608	Superman (Europe) (En,Fr,De,Es,It,Nl)	Europe			1999	Titus	action	4	bts
 NSPP	bca4ff8c	8388608	Superman (Europe) (En,Fr,De,Es,It,Nl)	Europe			1999	Titus	action	4	bts
-NSQD	2b1c9fe4	33554432	StarCraft 64 (Germany) (Proto)	Germany		Proto		Nintendo	strategy	2	bts
-NSQD	35f8c03c	33554432	StarCraft 64 (Germany) (Proto)	Germany		Proto		Nintendo	strategy	2	bts
+NSQD	2b1c9fe4	33554432	StarCraft 64 (Germany) (Proto)	Germany		Proto		Nintendo	strategy	2	ts
+NSQD	35f8c03c	33554432	StarCraft 64 (Germany) (Proto)	Germany		Proto		Nintendo	strategy	2	ts
 NSQE	14c77369	33554432	StarCraft 64 (USA)	USA			2000	Nintendo	strategy	2	bts
 NSQE	4e4c7ec9	33554432	StarCraft 64 (USA)	USA			2000	Nintendo	strategy	2	bts
 NSQP	2639dae2	33554432	StarCraft 64 (Australia)	Australia				Nintendo	strategy	2	bts
@@ -1844,8 +1844,8 @@ NSVE	0bcf3f2e	8388608	SpaceStation Silicon Valley (USA) (Rev 1)	USA	Rev 1						b
 NSVE	76db1da1	8388608	SpaceStation Silicon Valley (USA)	USA			1998	Take 2 Interactive	platformer	1	bts
 NSVE	a606e8ae	8388608	SpaceStation Silicon Valley (USA)	USA			1998	Take 2 Interactive	platformer	1	bts
 NSVE	e32d9e7b	8388608	SpaceStation Silicon Valley (USA) (Rev 1)	USA	Rev 1		1998	Take 2 Interactive	platformer	1	bts
-NSVJ	7abf7f2c	8388608	SpaceStation Silicon Valley (Japan) (Proto)	Japan		Proto		Take 2 Interactive	platformer	1	bts
-NSVJ	dcec9f8a	8388608	SpaceStation Silicon Valley (Japan) (Proto)	Japan		Proto		Take 2 Interactive	platformer	1	bts
+NSVJ	7abf7f2c	8388608	SpaceStation Silicon Valley (Japan) (Proto)	Japan		Proto		Take 2 Interactive	platformer	1	ts
+NSVJ	dcec9f8a	8388608	SpaceStation Silicon Valley (Japan) (Proto)	Japan		Proto		Take 2 Interactive	platformer	1	ts
 NSVP	6148b598	8388608	SpaceStation Silicon Valley (Europe) (En,Fr,De,Es,It,Nl,Pt)	Europe			1998	Take 2 Interactive	platformer	1	bts
 NSVP	63042e36	8388608	SpaceStation Silicon Valley (Europe) (En,Fr,De,Es,It,Nl,Pt)	Europe			1998	Take 2 Interactive	platformer	1	bts
 NSWE	02fae534	12582912	Star Wars - Shadows of the Empire (USA)	USA			1996	Nintendo	shooter	1	bts
@@ -2100,8 +2100,8 @@ NWGJ	485275ed	8388608	Wayne Gretzky's 3D Hockey (Japan)	Japan			1998	GT Interact
 NWGJ	694b3b0b	8388608	Wayne Gretzky's 3D Hockey (Japan)	Japan			1998	GT Interactive	sports	4	bts
 NWGP	0eff3f94	8388608	Wayne Gretzky's 3D Hockey (Europe) (En,Fr,De,Es)	Europe			1997	GT Interactive	sports	4	bts
 NWGP	442a4f5f	8388608	Wayne Gretzky's 3D Hockey (Europe) (En,Fr,De,Es)	Europe			1997	GT Interactive	sports	4	bts
-NWID	61503331	33554432	ECW Hardcore Revolution (Germany)	Germany							bt
-NWID	e9cf3d9f	33554432	ECW Hardcore Revolution (Germany)	Germany				Acclaim	sports	4	bt
+NWID	61503331	33554432	ECW Hardcore Revolution (Germany)	Germany							t
+NWID	e9cf3d9f	33554432	ECW Hardcore Revolution (Germany)	Germany				Acclaim	sports	4	t
 NWIE	36d368ef	33554432	ECW Hardcore Revolution (USA)	USA			2000	Acclaim	sports	4	bts
 NWIE	4ba40079	33554432	ECW Hardcore Revolution (USA)	USA			2000	Acclaim	sports	4	bts
 NWIP	2fac2c41	33554432	ECW Hardcore Revolution (Europe)	Europe			2000	Acclaim	sports	4	bts

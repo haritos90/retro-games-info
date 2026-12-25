@@ -330,7 +330,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0c02aee8	262144	Batman - The Video Game (Asia) (En) (NTDEC) (Pirate)	Asia		NTDEC|Pirate					ts
 	0c093472	524288	Shera and the 40 Thieves - Definitive Edition (World) (Demo 4)	World		Demo 4					
 	0c1792da	262144	Famista '90 (Japan)	Japan							bts
-	0c1fe23d	40960	Little Red Hood - Xiao Hong Mao (Taiwan) (En)	Taiwan							bts
+	0c1fe23d	40960	Little Red Hood - Xiao Hong Mao (Taiwan) (En)	Taiwan							
 	0c222495	2097152	Action 52 (USA)	USA							bts
 	0c2e7863	393216	Dirty Harry (USA)	USA							bts
 	0c30608b	524288	Adventures of Panzer 3, The (World) (Demo 2)	World		Demo 2					
@@ -674,7 +674,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	198f1c37	98304	Super Pang II (Asia) (En)	Asia							ts
 	1992d163	65536	Adventures of Lolo 2 (USA)	USA							bts
 	19b9e732	1048576	Tunshi Tiandi - Sanguo Waizhuan (China) (Waixing) (Pirate)	China		Waixing|Pirate					ts
-	19ce7f12	40960	Magical Mathematics (Asia) (En) (PAL)	Asia		PAL					ts
+	19ce7f12	40960	Magical Mathematics (Asia) (En) (PAL)	Asia		PAL					
 	19d1407c	131072	Digger Tom - V Poiskah Drevnego Goroda (Russia) (Pirate)	Russia		Pirate					ts
 	19d8da15	131072	Catmercs - Big Bug Invasion (World) (v1.1)	World	v1.1						
 	19e81461	262144	Dragon Ball Z - Gekitou Tenkaichi Budoukai (Japan) (Datach)	Japan		Datach					ts
@@ -1828,7 +1828,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	46a1ae7b	2097152	Golden Game 210-in-1 (Taiwan) (En) (Pirate)	Taiwan		Pirate					ts
 	46ab4e25	524288	Hey Reset (World) (Demo 3) (Byte-Off 2019)	World		Demo 3|Byte-Off 2019					
 	46b16c8c	524288	Hobo Albo's Halloween Adventure (World) (v1.3)	World	v1.3						
-	46b5751b	196608	Decathlon (Taiwan) (En)	Taiwan							bts
+	46b5751b	196608	Decathlon (Taiwan) (En)	Taiwan							
 	46be52e3	40960	Mr. Splash (France) (Omake Books Version)	France		Omake Books Version					ts
 	46e0d37d	131072	Legend of Zelda, The (USA) (Rev 1) (Animal Crossing)	USA	Rev 1	Animal Crossing					bts
 	46f30f2d	262144	Maison Ikkoku (Japan)	Japan							bts
@@ -1849,7 +1849,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	476e022b	196608	Rock 'n' Ball (USA)	USA							bts
 	477a7bdd	24576	Flappy Bird (Europe) (jwarby) (PAL)	Europe		jwarby|PAL					bs
 	477bb7f9	524288	Dragon Raid (World) (Demo 2)	World		Demo 2					
-	47918d84	98304	Auto-Upturn (Asia) (En)	Asia							ts
+	47918d84	98304	Auto-Upturn (Asia) (En)	Asia							
 	47970d05	524288	Guns and Dust (World) (En,Fr) (v1.2)	World	v1.2						
 	479c690b	40960	Eelectric (World)	World							
 	47a633b4	24576	BattleCity (World) (Namcot Collection, Namco Museum Archives Vol 2)	World		Namcot Collection, Namco Museum Archives Vol 2					bts
@@ -2336,8 +2336,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	5adbf660	262144	Gradius II (Japan) (En)	Japan							bts
 	5ae5f04f	524288	Pedal Masher (World) (Demo 3)	World		Demo 3					
 	5ae96c26	131072	Armana no Kiseki (Asia) (Ja) (Konami) (Pirate)	Asia		Konami|Pirate					
-	5aecc042	131072	Magic Bubble (Taiwan) (Ja)	Taiwan							bts
-	5aefbc94	98304	Jovial Race (Asia) (En)	Asia							ts
+	5aecc042	131072	Magic Bubble (Taiwan) (Ja)	Taiwan							
+	5aefbc94	98304	Jovial Race (Asia) (En)	Asia							
 	5af2334d	40960	Super Kid (Asia) (En) (Pirate)	Asia		Pirate					
 	5af637a4	24576	Basic Championship Wrestling (World)	World							ts
 	5b0378eb	524288	Star Retrievers (World) (Demo 2)	World		Demo 2					
@@ -2503,7 +2503,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	60e63537	196608	Super Mario Bros. + Duck Hunt + World Class Track Meet (USA) (Rev 1)	USA	Rev 1						bts
 	60ea98a0	262144	Maniac Mansion (Germany)	Germany							bts
 	61019eea	163840	Bubble Bobble (Korea) (En) (Virtual Console)	Korea		Virtual Console					ts
-	61061352	65536	Master Shooter (Taiwan) (En)	Taiwan							bts
+	61061352	65536	Master Shooter (Taiwan) (En)	Taiwan							
 	610d9d58	524288	Ashes and Dust of the Old World (World) (Proto 34)	World		Proto 34					
 	61179bfa	262144	Jungle Book, The (USA)	USA							bts
 	611ca3d9	131072	Dude - The Deck Swabber (World) (v1.1)	World	v1.1						
@@ -2692,7 +2692,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	67fc2e40	393216	Mr. Gimmick (USA) (Proto 1)	USA		Proto 1					bts
 	6800c5b3	262144	Tom Sawyer no Bouken (Japan)	Japan							bts
 	680ce1c0	65536	Spacegulls (World) (NESDev 2020-21)	World		NESDev 2020-21					bts
-	680d2eda	49152	Chess Academy (Taiwan) (En)	Taiwan							ts
+	680d2eda	49152	Chess Academy (Taiwan) (En)	Taiwan							
 	680da78d	131072	Bible Adventures (USA) (v1.4)	USA	v1.4						bts
 	681798a8	65536	City Connection (Europe)	Europe							bts
 	681f5c75	524288	Farpoint - Toys Matter (World) (Demo 3)	World		Demo 3					
@@ -3004,7 +3004,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	73e41ac7	262144	100 Man Dollar Kid - Maboroshi no Teiou Hen (Japan)	Japan							bts
 	73f7e5d8	262144	Deep Dungeon III - Yuushi e no Tabi (Japan)	Japan							bts
 	73f84410	131072	Contra (Asia) (En) (Pirate)	Asia		Pirate					
-	73fb55ac	131072	Lightgun Game 2 in 1 - Cosmocop + Cyber Monster (Taiwan) (En)	Taiwan							bts
+	73fb55ac	131072	Lightgun Game 2 in 1 - Cosmocop + Cyber Monster (Taiwan) (En)	Taiwan							
 	7414dfd8	524288	Kira Kira Star Night DX - Tournament Edition (Japan) (En)	Japan							ts
 	741592e3	1048576	Super Game 4-in-1 (Hengge 18003) (China) (Pirate)	China		Hengge 18003|Pirate					
 	7416903f	393216	Simpsons, The - Bart vs. the World (USA)	USA							bts
@@ -3189,7 +3189,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	7b5206af	262144	Meimon! Daisan Yakyuubu (Japan)	Japan							bts
 	7b55d481	262144	Ghostbusters II (Europe)	Europe							bts
 	7b5d3040	24576	Happy Hour (World)	World							ts
-	7b633ed2	262144	Akumajou Dracula (Asia) (En) (Kaiser) (Pirate)	Asia		Kaiser|Pirate					ts
+	7b633ed2	262144	Akumajou Dracula (Asia) (En) (Kaiser) (Pirate)	Asia		Kaiser|Pirate					
 	7b6aa2be	131072	Cold & Starving (World) (Proto 6) (PAL)	World		Proto 6|PAL					
 	7b6dc772	163840	Dragon Buster (Japan) (En)	Japan							bts
 	7b72fba4	262144	Thunderbirds (Japan)	Japan							bts
@@ -3433,7 +3433,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	843fa4d8	262144	Silk 2 (Asia) (En) (Pirate)	Asia		Pirate					ts
 	84455297	524288	Anna - The Magic of Words (World) (Demo 8)	World		Demo 8					
 	84461d48	262144	Contra Force (Asia) (En) (Pirate)	Asia		Pirate					
-	8457cd0c	24576	Warpman (World) (Namcot Collection)	World		Namcot Collection					bts
+	8457cd0c	24576	Warpman (World) (Namcot Collection)	World		Namcot Collection					
 	84771b5c	262144	Sheng Huo Lie Zhuan (China)	China							ts
 	847d672d	393216	Bill Elliott's NASCAR Challenge (USA)	USA							bts
 	848dc2a4	262144	Lion King, The (Asia) (En) (Pirate)	Asia		Pirate	1995				
@@ -4748,7 +4748,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b5920c03	196608	Super Game 4-in-1 (China) (En) (F-4006) (Pirate)	China		F-4006|Pirate					
 	b5925848	786432	Saiya Ren Miejue Jihua (China) (Pirate)	China		Pirate					ts
 	b5a3461a	262144	Indivisible (World)	World							ts
-	b5a87aa8	24576	Warpman (World) (Rev 1) (Namcot Collection)	World	Rev 1	Namcot Collection					bts
+	b5a87aa8	24576	Warpman (World) (Rev 1) (Namcot Collection)	World	Rev 1	Namcot Collection					ts
 	b5bae374	524288	Reign of Death (World) (Demo 2) (Byte-Off 2022)	World		Demo 2|Byte-Off 2022					
 	b5ca23be	131072	ShmupSpeed (World)	World							b
 	b5d10d5c	131072	Jeopardy! (USA)	USA							bts
@@ -4944,7 +4944,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	bcf1bec0	163840	Green Beret (Asia) (En) (Kaiser) (Pirate)	Asia		Kaiser|Pirate					ts
 	bcf68611	131072	Great Deal (Japan) (En)	Japan							bts
 	bcfdd7de	40960	Falling Tiles (World) (v1.1)	World	v1.1						
-	bd018f0f	40960	Dancing Blocks (Taiwan) (En)	Taiwan							ts
+	bd018f0f	40960	Dancing Blocks (Taiwan) (En)	Taiwan							
 	bd139be7	131072	Escape from Atlantis, The (USA) (Proto 1)	USA		Proto 1					bts
 	bd154c3e	262144	Big Nose the Caveman (USA)	USA							bts
 	bd2694f8	1048576	Brilliant Com Cocoma Pack 2 (Korea)	Korea							bts
@@ -5129,7 +5129,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c3c0811d	131072	Oeka Kids - Anpanman no Hiragana Daisuki (Japan)	Japan							bts
 	c3c7a568	65536	Tiger-Heli (USA)	USA							bts
 	c3ccc493	262144	Robin Hood - Prince of Thieves (USA) (Rev 1)	USA	Rev 1						bts
-	c3d4178f	262144	Pokemon 2000 (Asia) (En) (Charmander) (Pirate)	Asia		Charmander|Pirate					ts
+	c3d4178f	262144	Pokemon 2000 (Asia) (En) (Charmander) (Pirate)	Asia		Charmander|Pirate					
 	c3de7c69	262144	Best Play Pro Yakyuu Special (Japan) (Rev 1)	Japan	Rev 1						bts
 	c3e88745	24576	Tiny Golf (World)	World							b
 	c3f3a4a0	40960	City Trouble (USA, Europe)	USA,Europe							ts
@@ -5303,7 +5303,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	cade43fc	262144	Astro Boy (World) (Pirate)	World		Pirate					
 	cb0a3af4	262144	Captain Silver (Japan)	Japan							bts
 	cb0a76b1	262144	Square no Tom Sawyer (Japan)	Japan							bts
-	cb0cb24b	40960	KIRU! (World) (Ja)	World							ts
+	cb0cb24b	40960	KIRU! (World) (Ja)	World							
 	cb1bab3d	1048576	Sanguozhi - Shuhan Fengyun (China)	China							ts
 	cb1ef911	524288	Final Fantasy - Taikong Zhanshi V (China) (v1.1) (Pirate)	China	v1.1	Pirate					ts
 	cb2d3455	524288	Kick The Colonel! (World) (Demo 4)	World		Demo 4					
@@ -5453,7 +5453,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d0eb749f	262144	Lord of King, The (Japan)	Japan							bts
 	d0f70e36	262144	Batman - The Video Game (Europe)	Europe							bts
 	d0fbe052	40960	Falling Tiles (World) (NESDev 2019)	World		NESDev 2019					ts
-	d0fd4140	131072	Gyruss (Asia) (Ja) (Pirate)	Asia		Pirate					ts
+	d0fd4140	131072	Gyruss (Asia) (Ja) (Pirate)	Asia		Pirate					
 	d114f544	131072	AV Super Real Pachinko (Japan)	Japan							bts
 	d116052b	524288	Space Mutants (World) (v1.01) (JK)	World	v1.01	JK					
 	d138a1cb	393216	15-in-1 (Taiwan) (En) (Kaiser) (Pirate)	Taiwan		Kaiser|Pirate					
@@ -5761,7 +5761,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	dc731669	524288	400-in-1 (Asia) (En) (NTDEC) (Pirate)	Asia		NTDEC|Pirate					
 	dc735dfa	24576	Balloon Stand (World)	World							bts
 	dc75732f	393216	Cosmic Epsilon (Japan) (Famicom 3D System)	Japan		Famicom 3D System					ts
-	dc8e49bf	49152	Colorful Dragon (Taiwan) (En)	Taiwan							bts
+	dc8e49bf	49152	Colorful Dragon (Taiwan) (En)	Taiwan							
 	dcb7c0a1	131072	Wanpaku Duck Yume Bouken (Japan)	Japan							bts
 	dcb972ce	262144	Magical Taruruuto-kun - Fantastic World!! (Japan) (Rev 1)	Japan	Rev 1						bts
 	dcb9d7c1	1048576	Zhuoyue Zhi Jian (China)	China							ts
@@ -5793,7 +5793,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ddc122ed	1048576	Wangling Jueqi (China)	China							ts
 	ddc40a48	196608	Moero!! Pro Yakyuu (Japan) (Rev 3) (Virtual Console)	Japan	Rev 3	Virtual Console					bts
 	ddc6d9c9	262144	Alien 3 (Europe)	Europe							bts
-	ddcbda16	131072	Lightgun Game 2 in 1 - Tough Cop + Super Tough Cop (Taiwan) (En)	Taiwan							bts
+	ddcbda16	131072	Lightgun Game 2 in 1 - Tough Cop + Super Tough Cop (Taiwan) (En)	Taiwan							
 	ddcfb058	786432	Street Fighter Zero 2 '97 (Taiwan) (En) (Pirate)	Taiwan		Pirate					ts
 	ddd90c39	262144	Shadow of the Ninja (USA)	USA							bts
 	dddc56b8	262144	Sheng Huo Lie Zhuan (Taiwan)	Taiwan							ts
@@ -5824,7 +5824,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	df01da1e	131072	Godzilla - King of the Monsters (World) (Demo 3)	World		Demo 3					ts
 	df158e50	131072	Alwa's Awakening Soundtrack (World)	World							
 	df27b96c	1048576	Sanguo Daluan Dou - Zhanguo (Orochi) (China)	China		Orochi					ts
-	df31b364	131072	Cobra Mission (Taiwan) (En)	Taiwan							bts
+	df31b364	131072	Cobra Mission (Taiwan) (En)	Taiwan							
 	df343384	32768	Puteshestvie po Europe (Russia)	Russia							ts
 	df3776c6	262144	Sword Master (Japan)	Japan							bts
 	df39e73d	262144	Sword Master (USA) (Sample)	USA		Sample	1991				
@@ -6062,7 +6062,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	e840fd21	262144	Super Spike V'Ball (USA)	USA							bts
 	e8430fb3	524288	Boxgame (World) (Byte-Off 2020)	World		Byte-Off 2020					
 	e846de20	524288	Space Mutants 2 (World) (Demo 3)	World		Demo 3					
-	e85b4d3d	131072	Hit Marmot (Taiwan) (En)	Taiwan							bts
+	e85b4d3d	131072	Hit Marmot (Taiwan) (En)	Taiwan							
 	e865e125	73728	Sweet Dreams Nonogram (World)	World							
 	e87092b9	262144	Mendel Palace (USA, Europe) (Namco Museum Archives Vol 2)	USA,Europe		Namco Museum Archives Vol 2					bts
 	e87299d3	1048576	Xuanyuan Jian - Xian Zhi Yuan (China)	China							ts
@@ -6299,7 +6299,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f1c76aed	262144	Game Party (Japan)	Japan							bts
 	f1d40f5b	524288	Guaiwu Zhizao Zhe 2 (China) (Pirate)	China		Pirate					
 	f1e6b576	196608	Moero!! Pro Yakyuu (Japan) (Rev 3)	Japan	Rev 3						bts
-	f1e6f5e8	98304	Crystal Commando (Korea) (En)	Korea							bts
+	f1e6f5e8	98304	Crystal Commando (Korea) (En)	Korea							
 	f1fed9b8	131072	Flying Dragon - The Secret Scroll (USA)	USA							bts
 	f2072abe	524288	Sanguozhi - Yingjie Zhuan (China) (Traditional) (Pirate)	China		Traditional|Pirate					ts
 	f2096d9c	131072	California Raisins - The Grape Escape (USA) (Proto 2)	USA		Proto 2					bts
@@ -6382,7 +6382,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f5694b34	262144	Chaoren Duizhang (Super Man) (Asia) (En) (Pirate)	Asia		Super Man|Pirate					ts
 	f56c282b	65536	Dropzone (USA) (Proto)	USA		Proto	1992				
 	f58761d0	1048576	Subor V8.0 (China) (Subor Keyboard)	China		Subor Keyboard					ts
-	f597e3b4	65536	75 Bingo (Asia) (En)	Asia							bts
+	f597e3b4	65536	75 Bingo (Asia) (En)	Asia							
 	f59cfc3d	262144	Maniac Mansion (Europe)	Europe							bts
 	f5a1b8fb	262144	Street Gangs (Europe)	Europe							bts
 	f5a67117	24576	Cornball Cocksuckers (USA)	USA							ts
@@ -6584,7 +6584,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	fd2ac59f	262144	RoboCop 4 (Asia) (En) (Pirate)	Asia		Pirate					
 	fd4427af	524288	Doodle World 2 (World) (Demo 1)	World		Demo 1					
 	fd45e9c1	131072	Tetris 2 + Bombliss (Japan) (En) (Rev 1)	Japan	Rev 1						bts
-	fd55dd33	786432	Fighting Hero III (Taiwan) (En)	Taiwan							bts
+	fd55dd33	786432	Fighting Hero III (Taiwan) (En)	Taiwan							
 	fd58dd57	40960	Cursed Village (World) (Proto 1)	World		Proto 1					
 	fd63e7ac	196608	R.B.I. Baseball 3 (USA)	USA							bts
 	fd6c31af	81920	Lala the Magical (World)	World							ts
