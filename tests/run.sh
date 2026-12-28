@@ -72,6 +72,40 @@ listed=$(tail -n +2 "$index" | cut -f 1 | sort)
 tail -n +2 "$index" | cut -f 1 | sort -c 2> /dev/null && ok "the index is sorted" || bad "the index is sorted"
 ! grep -q '\.ranks' "$index" && ok "index.tsv stays backward-compatible with no .ranks entries" || bad "index.tsv stays backward-compatible with no .ranks entries"
 
+sigs_ok=true
+sig_count=0
+sig_detail=""
+[ -s "$root/table.pub" ] || { sigs_ok=false; sig_detail="missing table.pub;"; }
+for expected_signed in "$tables/index.tsv" "$tables"/*.sha256; do
+  [ -f "$expected_signed" ] || continue
+  if [ ! -f "$expected_signed.sig" ]; then
+    sigs_ok=false
+    sig_detail="$sig_detail missing $(basename "$expected_signed").sig;"
+  fi
+done
+if [ -f "$tables/ranks.index.tsv" ] && [ ! -f "$tables/ranks.index.tsv.sig" ]; then
+  sigs_ok=false
+  sig_detail="$sig_detail missing ranks.index.tsv.sig;"
+fi
+for sig in "$tables"/*.sig; do
+  [ -f "$sig" ] || continue
+  target=${sig%.sig}
+  if [ ! -f "$target" ]; then
+    sigs_ok=false
+    sig_detail="$sig_detail orphan $(basename "$sig");"
+    continue
+  fi
+  if openssl pkeyutl -verify -pubin -inkey "$root/table.pub" -rawin -in "$target" -sigfile "$sig" > /dev/null 2>&1; then
+    sig_count=$((sig_count + 1))
+  else
+    sigs_ok=false
+    sig_detail="$sig_detail invalid $(basename "$sig");"
+  fi
+done
+[ "$sig_count" -gt 0 ] || { sigs_ok=false; sig_detail="$sig_detail zero .sig files found;"; }
+$sigs_ok && ok "all $sig_count committed tables/*.sig files verify against table.pub" \
+  || bad "all committed tables/*.sig files verify against table.pub" "$sig_detail"
+
 if [ -f "$tables/ranks.index.tsv" ]; then
   ranks_ok=true
   rdetail=""
@@ -606,6 +640,37 @@ grep -q 'ranks\.index\.tsv' "$root/README.md" && grep -q '<key>\.ranks\.tsv' "$r
   && ok "the README documents psx serial lookup and per-system ranks tables" || bad "the README documents psx serial lookup and per-system ranks tables"
 grep -q 'tables/ranks\.index\.tsv' "$wf" \
   && ok "the workflow signs tables/ranks.index.tsv when present" || bad "the workflow signs tables/ranks.index.tsv when present"
+grep -Eq 'uses:[[:space:]]*actions/checkout@[0-9a-f]{40}\b' "$test_wf" \
+  && ! grep -Eq 'uses:[[:space:]]*actions/checkout@v[0-9]' "$test_wf" \
+  && grep -Eq 'uses:[[:space:]]*actions/checkout@[0-9a-f]{40}\b' "$wf" \
+  && ! grep -Eq 'uses:[[:space:]]*actions/checkout@v[0-9]' "$wf" \
+  && ok "both workflows pin actions/checkout to a 40-hex commit SHA" \
+  || bad "both workflows pin actions/checkout to a 40-hex commit SHA"
+awk '
+  /^permissions:/ { top = 1; next }
+  top && /^  contents: read$/ { top_read = 1; top = 0; next }
+  top && /^[^ ]/ { top = 0 }
+  /^  update:/ { in_update = 1; next }
+  in_update && /^  [^ ]/ { in_update = 0 }
+  in_update && /^    permissions:/ { upd_perm = 1; next }
+  upd_perm && /^      contents: write$/ { upd_write = 1; upd_perm = 0; next }
+  upd_perm && /^    [^ ]/ { upd_perm = 0 }
+  END { exit !(top_read && upd_write) }
+' "$wf" && ! grep -q '^  contents: write$' "$wf" \
+  && ok "update.yml sets top-level contents: read and scopes contents: write strictly to the update job" \
+  || bad "update.yml sets top-level contents: read and scopes contents: write strictly to the update job"
+grep -q 'openssl pkeyutl -verify -pubin -inkey table\.pub -rawin -in "\$file" -sigfile "\$file\.sig"' "$wf" \
+  && ! grep -q 'openssl pkeyutl -verify -inkey "\$key"' "$wf" \
+  && ok "update.yml verifies generated signatures against table.pub rather than the private key" \
+  || bad "update.yml verifies generated signatures against table.pub rather than the private key"
+awk '
+  /\.\/build\.sh/ { build_line = NR }
+  /bash tests\/run\.sh/ { test_line = NR }
+  /git push/ { push_line = NR }
+  END { exit !(build_line > 0 && test_line > build_line && push_line > test_line) }
+' "$wf" \
+  && ok "update.yml runs bash tests/run.sh after ./build.sh and before git push" \
+  || bad "update.yml runs bash tests/run.sh after ./build.sh and before git push"
 # Single-line markdown check on README.md: no hard-wrapped paragraphs or list items.
 wrapped=$(awk '
   /^```/ { fence = !fence; prev = ""; next }

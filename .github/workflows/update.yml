@@ -11,7 +11,7 @@ on:
         default: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: update-tables
@@ -22,10 +22,12 @@ jobs:
     uses: ./.github/workflows/test.yml
   update:
     needs: test
+    permissions:
+      contents: write
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       # No step here uses a personal token or the GitHub API: the lists come from raw.githubusercontent.com and the
       # picture lists from anonymous git clones. The workflow's own token is only the one checkout keeps for `git push`.
       # RetroAchievements' answers are not kept anywhere between runs: a run asks for the list of each system once, and
@@ -45,21 +47,18 @@ jobs:
           RA_MAX_CALLS: '300'
           GAMETDB: ${{ vars.GAMETDB || 'on' }}
         run: ./build.sh
-      - name: Sign and commit when a table changed
+      - name: Sign changed tables
         env:
           SIGNING_KEY: ${{ secrets.TABLE_SIGNING_KEY }}
         run: |
           to_sign=""
           for hash in tables/*.sha256; do
+            [ -f "$hash" ] || continue
             if [ ! -f "$hash.sig" ] || ! git diff --quiet -- "$hash"; then to_sign="$to_sign $hash"; fi
           done
           if [ ! -f tables/index.tsv.sig ] || ! git diff --quiet -- tables/index.tsv; then to_sign="$to_sign tables/index.tsv"; fi
           if [ -f tables/ranks.index.tsv ] && { [ ! -f tables/ranks.index.tsv.sig ] || ! git diff --quiet -- tables/ranks.index.tsv; }; then
             to_sign="$to_sign tables/ranks.index.tsv"
-          fi
-          if [ -z "$(git status --porcelain -- tables ra-state)" ] && [ -z "$to_sign" ]; then
-            echo "The tables are unchanged."
-            exit 0
           fi
           if [ -n "$to_sign" ]; then
             if [ -z "$SIGNING_KEY" ]; then
@@ -71,8 +70,16 @@ jobs:
             (umask 077 && printf '%s\n' "$SIGNING_KEY" > "$key")
             for file in $to_sign; do
               openssl pkeyutl -sign -inkey "$key" -rawin -in "$file" -out "$file.sig"
-              openssl pkeyutl -verify -inkey "$key" -rawin -in "$file" -sigfile "$file.sig"
+              openssl pkeyutl -verify -pubin -inkey table.pub -rawin -in "$file" -sigfile "$file.sig"
             done
+          fi
+      - name: Verify updated tables and signatures
+        run: bash tests/run.sh
+      - name: Commit and push when a table changed
+        run: |
+          if [ -z "$(git status --porcelain -- tables ra-state)" ]; then
+            echo "The tables are unchanged."
+            exit 0
           fi
           git add tables ra-state
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
