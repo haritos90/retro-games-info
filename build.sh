@@ -27,6 +27,8 @@ digits=${MD5_DIGITS:-12}
 hack_digits=${HACK_DIGITS:-12}
 gametdb=${GAMETDB:-on}
 state=${RA_STATE:-$(dirname "$out")/ra-state}
+limit_unpacked=1048576
+limit_packed=262144
 [ "$hack_digits" -le 12 ] || { echo "error: HACK_DIGITS cannot be more than 12" >&2; exit 1; }
 work=$(mktemp -d "${TMPDIR:-/tmp}/build.XXXXXX")
 trap 'rm -rf "$work"' EXIT
@@ -75,6 +77,18 @@ stage() {
   # Two rows with one key mean the lists disagree.
   if [ -n "$(tail -n +2 "$new" | cut -f "$keycol" | sort | uniq -d)" ]; then
     echo "error: two rows of the $label table share a key" >&2
+    exit 1
+  fi
+  local raw_bytes packed_bytes
+  raw_bytes=$(wc -c < "$new" | tr -d ' ')
+  if [ "$raw_bytes" -gt "$limit_unpacked" ]; then
+    echo "error: the $label table is $raw_bytes bytes unpacked, over the $limit_unpacked byte limit" >&2
+    exit 1
+  fi
+  gzip -9n -c "$new" > "$work/stage/$key.tsv.gz"
+  packed_bytes=$(wc -c < "$work/stage/$key.tsv.gz" | tr -d ' ')
+  if [ "$packed_bytes" -gt "$limit_packed" ]; then
+    echo "error: the $label table is $packed_bytes bytes packed, over the $limit_packed byte limit" >&2
     exit 1
   fi
   echo "$key: $rows rows"
@@ -178,7 +192,7 @@ for table in "$work"/stage/*.tsv; do
   sum=$(openssl dgst -sha256 -r "$table" | cut -d ' ' -f 1)
   if [ -f "$out/$key.sha256" ] && [ "$(cat "$out/$key.sha256")" = "$sum" ] && [ -f "$out/$key.tsv.gz" ]; then continue; fi
   cp "$table" "$out/$key.tsv"
-  gzip -9n -c "$table" > "$out/$key.tsv.gz"
+  cp "$work/stage/$key.tsv.gz" "$out/$key.tsv.gz"
   echo "$sum" > "$out/$key.sha256"
 done
 

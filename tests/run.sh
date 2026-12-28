@@ -248,6 +248,56 @@ if OUT="$scratch/dupout" SYSTEMS=gba "$root/build.sh" "$dup" > "$scratch/dup.log
   grep -q "share a key" "$scratch/dup.log" && ok "two rows with one key stop the build" || bad "two rows with one key stop the build" "$(tail -n 2 "$scratch/dup.log")"
 fi
 
+# Tables over the 1 MiB unpacked or 256 KiB packed cap stop the build and leave the last good tables untouched.
+cap_out=$scratch/cap-out
+cap_state=$scratch/cap-state
+mkdir -p "$cap_out"
+OUT=$cap_out RA_STATE=$cap_state SYSTEMS=gba "$root/build.sh" "$fixtures" > /dev/null 2>&1
+cap_before=$(cd "$cap_out" && find . -type f -exec openssl dgst -sha256 -r {} + | sort)
+
+over_raw=$scratch/over-raw
+cp -R "$fixtures" "$over_raw"
+awk 'BEGIN {
+  printf "clrmamepro (\n\tname \"over-raw\"\n)\n"
+  pad = sprintf("%0450d", 0)
+  for (i = 1; i <= 2500; i++) {
+    printf "game (\n\tname \"Raw Cap Game %04d %s (USA)\"\n\trom ( name \"g%04d.gba\" size 1024 crc %08x )\n)\n", i, pad, i, i
+  }
+}' > "$over_raw/gba/list.dat"
+if OUT=$cap_out RA_STATE=$cap_state SYSTEMS=gba "$root/build.sh" "$over_raw" > "$scratch/over-raw.log" 2>&1; then
+  bad "a table over 1 MiB unpacked stops the build" "build.sh unexpectedly succeeded"
+else
+  grep -q "1048576" "$scratch/over-raw.log" \
+    && [ "$(cd "$cap_out" && find . -type f -exec openssl dgst -sha256 -r {} + | sort)" = "$cap_before" ] \
+    && ok "a table over 1 MiB unpacked stops the build and leaves the last good tables" \
+    || bad "a table over 1 MiB unpacked stops the build and leaves the last good tables" "$(tail -n 2 "$scratch/over-raw.log")"
+fi
+
+over_packed=$scratch/over-packed
+cp -R "$fixtures" "$over_packed"
+awk 'BEGIN {
+  printf "clrmamepro (\n\tname \"over-packed\"\n)\n"
+  alpha = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+  s = 1234567
+  for (i = 1; i <= 1500; i++) {
+    tok = ""
+    for (j = 1; j <= 300; j++) {
+      s = (s * 48271) % 2147483647
+      c = s % 62 + 1
+      tok = tok substr(alpha, c, 1)
+    }
+    printf "game (\n\tname \"Pack %04d %s (USA)\"\n\trom ( name \"p%04d.gba\" size 1024 crc %08x )\n)\n", i, tok, i, i
+  }
+}' > "$over_packed/gba/list.dat"
+if OUT=$cap_out RA_STATE=$cap_state SYSTEMS=gba "$root/build.sh" "$over_packed" > "$scratch/over-packed.log" 2>&1; then
+  bad "a table over 256 KiB packed stops the build" "build.sh unexpectedly succeeded"
+else
+  grep -q "262144" "$scratch/over-packed.log" \
+    && [ "$(cd "$cap_out" && find . -type f -exec openssl dgst -sha256 -r {} + | sort)" = "$cap_before" ] \
+    && ok "a table over 256 KiB packed stops the build and leaves the last good tables" \
+    || bad "a table over 256 KiB packed stops the build and leaves the last good tables" "$(tail -n 2 "$scratch/over-packed.log")"
+fi
+
 # A table packed by another tool is not packed again while its text is unchanged.
 out2=$scratch/out2
 state=$scratch/state2
