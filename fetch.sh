@@ -27,7 +27,7 @@ get() { curl -fsSL --retry 3 --max-time 180 --compressed -A "$client" "$@"; }
 list() {
   local path=${1// /%20}
   if [ ! -s "$2" ]; then
-    get -o "$2.part" "$raw/$path"
+    get -o "$2.part" "$raw/$path" || { echo "error: cannot fetch $raw/$path" >&2; rm -f "$2.part"; exit 1; }
     mv "$2.part" "$2"
     sleep 0.3
   fi
@@ -137,4 +137,4 @@ done
 if [ -z "${RA_API_KEY:-}" ]; then
   echo "RA_API_KEY is empty: RetroAchievements is not asked, and the lists already in $in/ra are used as they are"
 fi
-if [ "${GAMETDB:-on}" = on ]; then list "dat/Nintendo - Nintendo DS.dat" "$in/gametdb.dat"; fi
+if [ "${GAMETDB:-on}" = on ]; then list "metadat/gametdb/Nintendo - Nintendo DS.dat" "$in/gametdb.dat"; fi
