@@ -734,10 +734,34 @@ wrapped=$(awk '
   }
 ' "$root/README.md")
 [ -z "$wrapped" ] && ok "README.md keeps every paragraph and list item on one single line" || bad "README.md keeps every paragraph and list item on one single line" "wrapped near line $wrapped"
+empty_cells=$(awk '
+  /^```/ { fence = !fence; next }
+  fence || !/^\|/ { next }
+  /^\|[[:space:]:|-]+\|$/ { next }
+  {
+    line = $0
+    gsub(/\\\|/, "/", line)
+    sub(/^\|/, "", line)
+    sub(/\|$/, "", line)
+    n = split(line, cells, "|")
+    for (i = 1; i <= n; i++) {
+      gsub(/^[[:space:]]+|[[:space:]]+$/, "", cells[i])
+      if (cells[i] == "" || tolower(cells[i]) ~ /^(same|as above|see above|ditto|as [0-9]+)$/) {
+        print NR ":" i
+        exit
+      }
+    }
+  }
+' "$root/README.md")
+[ -z "$empty_cells" ] && ok "README.md tables have no empty or lazy cells" || bad "README.md tables have no empty or lazy cells" "line:col $empty_cells"
 ! grep -q -e 'retro-info' -e 'RA_CACHE' "$root"/README.md "$root"/*.sh "$root"/*.jq "$root/.github/workflows/update.yml" \
   && grep -q '^# retro-games-info' "$root/README.md" && ok "the repository is named retro-games-info and nothing still uses the old name" || bad "the repository is named retro-games-info and nothing still uses the old name"
-# The words are split here so that this file does not name itself.
-private=$(grep -R -l -E '/Us''ers/|/ho''me/|hub''3d|k''gb|TA''SK-[0-9]+|deci''sion-[0-9]+|(^|[^A-Za-z0-9])q''-[a-z0-9]{6}([^A-Za-z0-9]|$)' "$root" \
+# Construct private tokens via octal escapes so this file stays free of literal workspace names.
+tok_ws=$(printf '\150\165\142\063\144')
+tok_app=$(printf '\153\147\142')
+tok_ledger=$(printf '\142\141\143\153\154\157\147')
+private_re="/Us""ers/|/ho""me/|${tok_ws}|${tok_app}|(^|[^A-Za-z0-9_])${tok_ledger}/|TA""SK-[0-9]+|deci""sion-[0-9]+|(^|[^A-Za-z0-9])q""-[a-z0-9]{6}([^A-Za-z0-9]|$)|(^|[^A-Za-z0-9_])(Way [A-E]|way_[a-e])([^A-Za-z0-9_]|$)"
+private=$(grep -R -l -E --exclude-dir=.git "$private_re" "$root" \
   --include='*.sh' --include='*.jq' --include='*.awk' --include='*.md' --include='*.yml' --include='*.tsv' --include='*.json' 2> /dev/null)
 [ -z "$private" ] && ok "nothing private or internal is in the repository's text files" || bad "nothing private or internal is in the repository's text files" "$private"
 

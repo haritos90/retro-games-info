@@ -82,85 +82,85 @@ AX4E	d4c13ac3	8388608	Super Mario Advance 4 - Super Mario Bros. 3 (USA) (Rev 1) 
 
 | Key | System | Hacks | Libretro list |
 | --- | --- | --- | --- |
-| `32x` | Sega 32X | | Sega - 32X |
-| `a2600` | Atari 2600 | | Atari - 2600 |
-| `a5200` | Atari 5200 | | Atari - 5200 |
-| `a7800` | Atari 7800 | | Atari - 7800 |
-| `a8` | Atari 8-bit family | | Atari - 8-bit Family |
-| `advision` | Adventure Vision | | Entex - Adventure Vision |
-| `amiga` | Amiga | | Commodore - Amiga |
-| `arcadia` | Arcadia 2001 | | Emerson - Arcadia 2001 |
-| `arduboy` | Arduboy | | Arduboy Inc - Arduboy |
-| `atarist` | Atari ST | | Atari - ST |
-| `beena` | Beena | | Sega - Beena |
-| `c64` | Commodore 64 | | Commodore - 64 |
-| `channelf` | Fairchild Channel F | | Fairchild - Channel F |
-| `coleco` | ColecoVision | | Coleco - ColecoVision |
-| `creativision` | CreatiVision | | VTech - CreatiVision |
-| `dsi` | Nintendo DSi (DSiWare) | | Nintendo - Nintendo DSi |
-| `ereader` | e-Reader | | Nintendo - e-Reader |
-| `fbneo` | Arcade, FBNeo sets | | fbneo-split/FBNeo - Arcade Games |
-| `fds` | Famicom Disk System | | Nintendo - Family Computer Disk System |
-| `gamecom` | Game.com | | Tiger - Game.com |
-| `gamemaster` | Game Master | | Hartung - Game Master |
+| `32x` | Sega 32X | — | Sega - 32X |
+| `a2600` | Atari 2600 | — | Atari - 2600 |
+| `a5200` | Atari 5200 | — | Atari - 5200 |
+| `a7800` | Atari 7800 | — | Atari - 7800 |
+| `a8` | Atari 8-bit family | — | Atari - 8-bit Family |
+| `advision` | Adventure Vision | — | Entex - Adventure Vision |
+| `amiga` | Amiga | — | Commodore - Amiga |
+| `arcadia` | Arcadia 2001 | — | Emerson - Arcadia 2001 |
+| `arduboy` | Arduboy | — | Arduboy Inc - Arduboy |
+| `atarist` | Atari ST | — | Atari - ST |
+| `beena` | Beena | — | Sega - Beena |
+| `c64` | Commodore 64 | — | Commodore - 64 |
+| `channelf` | Fairchild Channel F | — | Fairchild - Channel F |
+| `coleco` | ColecoVision | — | Coleco - ColecoVision |
+| `creativision` | CreatiVision | — | VTech - CreatiVision |
+| `dsi` | Nintendo DSi (DSiWare) | — | Nintendo - Nintendo DSi |
+| `ereader` | e-Reader | — | Nintendo - e-Reader |
+| `fbneo` | Arcade, FBNeo sets | — | fbneo-split/FBNeo - Arcade Games |
+| `fds` | Famicom Disk System | — | Nintendo - Family Computer Disk System |
+| `gamecom` | Game.com | — | Tiger - Game.com |
+| `gamemaster` | Game Master | — | Hartung - Game Master |
 | `gb` | Game Boy | yes | Nintendo - Game Boy |
 | `gba` | Game Boy Advance | yes | Nintendo - Game Boy Advance |
 | `gbc` | Game Boy Color | yes | Nintendo - Game Boy Color |
 | `gg` | Game Gear | yes | Sega - Game Gear |
-| `gp32` | GP32 | | GamePark - GP32 |
+| `gp32` | GP32 | — | GamePark - GP32 |
 | `intv` | Intellivision | yes | Mattel - Intellivision |
-| `j2me` | Java ME | | Mobile - J2ME |
-| `jaguar` | Jaguar | | Atari - Jaguar |
-| `leappad` | LeapPad | | LeapFrog - LeapPad |
-| `leapster` | Leapster Learning Game System | | LeapFrog - Leapster Learning Game System |
-| `loopy` | Loopy | | Casio - Loopy |
-| `lynx` | Atari Lynx | | Atari - Lynx |
-| `mame2000` | Arcade, MAME 2000 sets | | mame-split/MAME 2000 |
-| `mame2003` | Arcade, MAME 2003 sets | | mame-split/MAME 2003 |
+| `j2me` | Java ME | — | Mobile - J2ME |
+| `jaguar` | Jaguar | — | Atari - Jaguar |
+| `leappad` | LeapPad | — | LeapFrog - LeapPad |
+| `leapster` | Leapster Learning Game System | — | LeapFrog - Leapster Learning Game System |
+| `loopy` | Loopy | — | Casio - Loopy |
+| `lynx` | Atari Lynx | — | Atari - Lynx |
+| `mame2000` | Arcade, MAME 2000 sets | — | mame-split/MAME 2000 |
+| `mame2003` | Arcade, MAME 2003 sets | — | mame-split/MAME 2003 |
 | `md` | Mega Drive / Genesis | yes | Sega - Mega Drive - Genesis |
-| `msx` | MSX | | Microsoft - MSX |
+| `msx` | MSX | — | Microsoft - MSX |
 | `msx2` | MSX2 | yes | Microsoft - MSX2 |
 | `n64` | Nintendo 64 | yes | Nintendo - Nintendo 64 |
-| `n64dd` | Nintendo 64DD | | Nintendo - Nintendo 64DD |
+| `n64dd` | Nintendo 64DD | — | Nintendo - Nintendo 64DD |
 | `nds` | Nintendo DS | yes | Nintendo - Nintendo DS |
-| `ndsdp` | Nintendo DS Download Play | | Nintendo - Nintendo DS (Download Play) |
+| `ndsdp` | Nintendo DS Download Play | — | Nintendo - Nintendo DS (Download Play) |
 | `nes` | Nintendo Entertainment System | yes | Nintendo - Nintendo Entertainment System |
-| `nes-headerless` | Nintendo Entertainment System (no 16-byte header) | | Nintendo - Nintendo Entertainment System |
-| `ngp` | Neo Geo Pocket | | SNK - Neo Geo Pocket |
+| `nes-headerless` | Nintendo Entertainment System (no 16-byte header) | — | Nintendo - Nintendo Entertainment System |
+| `ngp` | Neo Geo Pocket | — | SNK - Neo Geo Pocket |
 | `ngpc` | Neo Geo Pocket Color | yes | SNK - Neo Geo Pocket Color |
-| `o2` | Magnavox Odyssey2 | | Magnavox - Odyssey2 |
-| `palmos` | Palm OS | | Mobile - Palm OS |
+| `o2` | Magnavox Odyssey2 | — | Magnavox - Odyssey2 |
+| `palmos` | Palm OS | — | Mobile - Palm OS |
 | `pce` | PC Engine / TurboGrafx-16 | yes | NEC - PC Engine - TurboGrafx 16 |
-| `pcv2` | Pocket Challenge V2 | | Benesse - Pocket Challenge V2 |
-| `pico` | Sega PICO | | Sega - PICO |
-| `picno` | Picno | | Konami - Picno |
-| `plus4` | Commodore Plus/4 | | Commodore - Plus-4 |
+| `pcv2` | Pocket Challenge V2 | — | Benesse - Pocket Challenge V2 |
+| `pico` | Sega PICO | — | Sega - PICO |
+| `picno` | Picno | — | Konami - Picno |
+| `plus4` | Commodore Plus/4 | — | Commodore - Plus-4 |
 | `pokemini` | Pokemon mini | yes | Nintendo - Pokemon Mini |
-| `psx` | PlayStation | | redump/Sony - PlayStation |
-| `pv1000` | PV-1000 | | Casio - PV-1000 |
-| `satellaview` | Satellaview | | Nintendo - Satellaview |
-| `scv` | Super Cassette Vision | | Epoch - Super Cassette Vision |
-| `sg1000` | SG-1000 | | Sega - SG-1000 |
-| `sgx` | PC Engine SuperGrafx | | NEC - PC Engine SuperGrafx |
+| `psx` | PlayStation | — | redump/Sony - PlayStation |
+| `pv1000` | PV-1000 | — | Casio - PV-1000 |
+| `satellaview` | Satellaview | — | Nintendo - Satellaview |
+| `scv` | Super Cassette Vision | — | Epoch - Super Cassette Vision |
+| `sg1000` | SG-1000 | — | Sega - SG-1000 |
+| `sgx` | PC Engine SuperGrafx | — | NEC - PC Engine SuperGrafx |
 | `sms` | Master System | yes | Sega - Master System - Mark III |
 | `snes` | Super Nintendo Entertainment System | yes | Nintendo - Super Nintendo Entertainment System |
-| `studioii` | Studio II | | RCA - Studio II |
-| `sufami` | Sufami Turbo | | Nintendo - Sufami Turbo |
-| `superacan` | Super Acan | | Funtech - Super Acan |
-| `supervision` | Watara Supervision | | Watara - Supervision |
-| `symbian` | Symbian | | Mobile - Symbian |
-| `vb` | Virtual Boy | | Nintendo - Virtual Boy |
-| `vc4000` | VC 4000 | | Interton - VC 4000 |
+| `studioii` | Studio II | — | RCA - Studio II |
+| `sufami` | Sufami Turbo | — | Nintendo - Sufami Turbo |
+| `superacan` | Super Acan | — | Funtech - Super Acan |
+| `supervision` | Watara Supervision | — | Watara - Supervision |
+| `symbian` | Symbian | — | Mobile - Symbian |
+| `vb` | Virtual Boy | — | Nintendo - Virtual Boy |
+| `vc4000` | VC 4000 | — | Interton - VC 4000 |
 | `vectrex` | Vectrex | yes | GCE - Vectrex |
-| `vic20` | Commodore VIC-20 | | Commodore - VIC-20 |
-| `videopac` | Philips Videopac+ | | Philips - Videopac+ |
-| `vsmile` | V.Smile | | VTech - V.Smile |
+| `vic20` | Commodore VIC-20 | — | Commodore - VIC-20 |
+| `videopac` | Philips Videopac+ | — | Philips - Videopac+ |
+| `vsmile` | V.Smile | — | VTech - V.Smile |
 | `ws` | WonderSwan | yes | Bandai - WonderSwan |
 | `wsc` | WonderSwan Color | yes | Bandai - WonderSwan Color |
-| `x1` | Sharp X1 | | Sharp - X1 |
-| `x68000` | X68000 | | Sharp - X68000 |
-| `zeebo` | Zeebo | | Mobile - Zeebo |
-| `zxs3` | ZX Spectrum +3 | | Sinclair - ZX Spectrum +3 |
+| `x1` | Sharp X1 | — | Sharp - X1 |
+| `x68000` | X68000 | — | Sharp - X68000 |
+| `zeebo` | Zeebo | — | Mobile - Zeebo |
+| `zxs3` | ZX Spectrum +3 | — | Sinclair - ZX Spectrum +3 |
 
 </details>
 
