@@ -1,0 +1,13 @@
+clrmamepro (
+	name "releaseyear"
+)
+
+game (
+	releaseyear "1997"
+	rom ( serial "SLUS-00067" )
+)
+
+game (
+	releaseyear "1998"
+	rom ( serial "SLUS-00594" )
+)

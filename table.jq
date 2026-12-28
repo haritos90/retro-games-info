@@ -32,6 +32,34 @@ def genres: split(" / ") | map(genre_key | select(. != null)) as $keys | [genre_
 # A game code is four capitals or digits; any other serial is no code.
 def code: if test("^[A-Z0-9]{4}$") then . else "" end;
 
+# Canonical optical disc serial: first listed serial, uppercase, XXXX_NNN.NN / XXXXNNNNN / XXXX NNNNN -> XXXX-NNNNN.
+def norm_serial:
+  tidy | ((split(",")[0] // "") | (split("/")[0] // "") | strip | ascii_upcase)
+  | if test("^[A-Z]{4}_[0-9]{2,3}\\.[0-9]{2,3}(-[0-9A-Z]+)?$") then
+      sub("_"; "-") | sub("\\."; "")
+    elif test("^[A-Z]{4}[0-9]{5}$") then
+      "\(.[:4])-\(.[4:])"
+    elif test("^[A-Z]{2,6} [0-9A-Z]{3,8}$") then
+      sub(" "; "-")
+    else . end;
+
+def valid_serial:
+  test("^[A-Z0-9]{2,6}-[A-Z0-9]{3,8}(-[A-Z0-9]+)?$") and (test("^(0+-0+|X+-X+)$") | not);
+
+# Base serial without a trailing multi-disc suffix ("-0", "-1", "-d2").
+def base_serial:
+  if test("^[A-Z0-9]+-[A-Z0-9]+-d?[0-9]+$") then sub("-d?[0-9]+$"; "") else . end;
+
+# A disc number from "(Disc 2)" or "(Disk 2)" in the name.
+def disc_num:
+  ([match("\\((Disc|Disk) ([0-9A-Za-z]+)\\)"; "g").captures[1].string] | first) // "";
+
+def disc_tag: test("^(Disc|Disk) [0-9A-Za-z]+$");
+
+# Whether a parenthetical tag is a Redump region list (used when a Redump DAT omits a top-level region field).
+def redump_region:
+  (. != "") and (split(", ") | all(test("^(USA|Europe|Japan|World|Asia|Australia|Brazil|Canada|China|France|Germany|Italy|Korea|Netherlands|Poland|Portugal|Russia|Scandinavia|Spain|Sweden|Taiwan|UK|Latin America|Hong Kong)$")));
+
 # A tag in the name that names a revision: "Rev 1", "Rev A", "v1.1".
 def revision: test("^(Rev [0-9A-Za-z]+|[vV][0-9][0-9A-Za-z.]*)$");
 
@@ -62,25 +90,62 @@ def wanted($only):
   def by($list; $key; $field): reduce ($list[] | select(.[$key] != "" and .[$field] != "")) as $e ({}; if has($e[$key]) then . else .[$e[$key]] = $e[$field] end);
   ([["genre", "genre"], ["publisher", "publisher"], ["releaseyear", "year"], ["maxusers", "users"]]
      | map({key: .[1], value: by(field(.[0]); "crc"; .[1])}) | from_entries) as $by_crc
+  | ([["genre", "genre"], ["publisher", "publisher"], ["releaseyear", "year"], ["maxusers", "users"]]
+     | map(. as [$lbl, $fld] | {key: $fld, value: by(field($lbl) | map(.serial |= norm_serial); "serial"; $fld)}) | from_entries) as $by_serial
   # GameTDB's file, when it is given, joins by game code.
   | (field("gametdb")) as $tdb
   | ($tdb | map(select(.crc != "")) | INDEX(.crc)) as $tdb_by_crc
   | (["genre", "publisher", "year", "users"] | map({key: ., value: by($tdb; "serial"; .)}) | from_entries) as $by_code
+  | (($c | index("serial")) != null) as $has_serial
+  | (($c | index("disc")) != null) as $has_disc
   | $games | map(
       . as $g
       | ($g.serial | code) as $code0
       | (if ($shared | index($code0)) then "" else $code0 end) as $code
-      | def pick($f): $by_crc[$f][$g.crc] // $by_code[$f][$g.serial] // $tdb_by_crc[$g.crc][$f] // "";
+      | ($g.serial | norm_serial) as $norm_serial
+      | ($norm_serial | base_serial) as $base_serial
+      | def pick($f): $by_crc[$f][$g.crc] // $by_serial[$f][$norm_serial] // $by_serial[$f][$base_serial] // $by_code[$f][$g.serial] // $tdb_by_crc[$g.crc][$f] // "";
         ($g.name | [match("\\(([^()]*)\\)"; "g").captures[0].string]) as $parens
-      | ($g.region | split(" / ") | join(",")) as $region
+      | (if $g.region != "" then ($g.region | split(" / ") | join(", "))
+         elif $has_serial and (($parens[0] // "") | redump_region) then $parens[0]
+         else "" end) as $region_tag
+      | ($region_tag | split(", ") | join(",")) as $region
+      | ($g.name | disc_num) as $disc
       | ($parens | map(select(revision)) | first // "") as $rev
-      | ([$parens[] | select(. != ($g.region | split(" / ") | join(", ")) and (languages | not) and (revision | not))] | join("|")) as $tags
+      | ([$parens[] | select(. != $region_tag and (languages | not) and (revision | not) and (($has_disc and disc_tag) | not))] | join("|")) as $tags
       | ([folders[] | . as [$kind, $folder] | select($index[$folder][$g.name | clean]) | $kind] | join("")) as $kinds
-      | {code: $code, crc: $g.crc, romset: ($g.rom | sub("\\.[^.]*$"; "") | ascii_downcase), md5: $g.md5[:$digits], size: $g.size, name: $g.name,
+      | {code: $code, serial: $norm_serial, disc: $disc, crc: $g.crc, romset: ($g.rom | sub("\\.[^.]*$"; "") | ascii_downcase), md5: $g.md5[:$digits], size: $g.size, name: $g.name,
          region: $region, rev: $rev, tags: $tags,
          year: (pick("year") | if . == "" then $g.year else . end),
          publisher: (pick("publisher") | if . == "" then $g.publisher else . end), genres: (pick("genre") | genres), players: pick("users"), kinds: $kinds,
          valid: ((($g.crc | test("^[0-9a-f]{8}$")) or ($c | index("crc") | not)) and (($g.md5 | test("^[0-9a-f]{32}$")) or ($c | index("md5") | not))
-                 and (($g.rom != "") or ($c | index("romset") | not)))})
-  | .[] | select(.valid)
+                 and (($g.rom != "") or ($c | index("romset") | not)) and (($norm_serial | valid_serial) or ($has_serial | not)))})
+  | map(select(.valid))
+  | (if $has_serial and ($c | index("crc") | not) then
+      group_by(.serial)
+      | map(
+          ([.[].disc | select(. != "")] | unique) as $discs
+          | if ($discs | length) > 1 then
+              map(if .disc != "" and .disc != "1" then .serial = "\(.serial)-d\(.disc)" else . end)
+            else . end)
+      | add // []
+      | group_by(.serial)
+      | map(
+          sort_by([
+            (if (.tags | test("(^|\\|)(Alt|Beta|Proto|Demo|Sample)(\\||$)")) then 1 else 0 end),
+            (if .kinds != "" then 0 else 1 end),
+            (if .rev == "" then 0 else 1 end),
+            (.tags | length),
+            .name
+          ])
+          | . as $grp
+          | $grp[0]
+          | .year = (if .year != "" then .year else ([$grp[].year | select(. != "")] | first // "") end)
+          | .publisher = (if .publisher != "" then .publisher else ([$grp[].publisher | select(. != "")] | first // "") end)
+          | .genres = (if .genres != "" then .genres else ([$grp[].genres | select(. != "")] | first // "") end)
+          | .players = (if .players != "" then .players else ([$grp[].players | select(. != "")] | first // "") end)
+          | .kinds = (if .kinds != "" then .kinds else ([$grp[].kinds | select(. != "")] | first // "") end)
+        )
+    else . end)
+  | .[]
   | . as $row | [$c[] as $k | $row[$k] | tostring] | join("\t")

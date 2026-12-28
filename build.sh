@@ -39,17 +39,18 @@ if [ -z "$in" ]; then
   GAMETDB=$gametdb RA_STATE=$state "$here/fetch.sh" "$in" > /dev/null
 fi
 list=$here/systems.tsv
-# The columns of a system come from where its main list is from: arcade sets are keyed by the name of the set, the rest
-# by the CRC32. COLUMNS, when set, replaces all three.
+# The columns of a system come from where its main list is from: arcade sets are keyed by romset, Redump optical discs by
+# serial, and cartridge dumps by CRC32. COLUMNS, when set, replaces all three.
 columns_of() {
   case $1 in
     mame-split/* | fbneo-split/*) echo "${COLUMNS:-romset name year publisher kinds}" ;;
+    redump/*) echo "${COLUMNS:-serial disc name region rev tags year publisher genres players kinds}" ;;
     *) echo "$cols" ;;
   esac
 }
-# The column that identifies a row: the CRC32, else the MD5, else the name of the set.
+# The column that identifies a row: the CRC32, else the MD5, else the set name, else the disc serial or rank key.
 key_column() {
-  echo "$1" | tr ' ' '\n' | grep -n -x -e crc -e md5 -e romset | head -n 1 | cut -d: -f1
+  echo "$1" | tr ' ' '\n' | grep -n -x -e crc -e md5 -e romset -e serial -e key | head -n 1 | cut -d: -f1
 }
 systems=${SYSTEMS:-$(tail -n +2 "$list" | cut -f 1)}
 echo '{"games": null, "hashes": {}}' > "$work/none.json"
@@ -99,8 +100,8 @@ for key in $systems; do
     --slurpfile tree "$tree" -f "$here/table.jq" |
     stage "$key" "$(echo "$syscols" | tr ' ' '\t')" "$key" "$keycol"
 
-  # The hacks table: libretro's lists and the rows built from RetroAchievements, for systems that have either.
-  if [ "$from" = - ] && { [[ ",$lists," == *,hacks,* ]] || [[ ",$lists," == *,homebrew,* ]] || [ "$ra" != - ]; }; then
+  # The hacks table: libretro's lists and RetroAchievements' rows, for systems that carry hacks or homebrew lists.
+  if [ "$from" = - ] && { [[ ",$lists," == *,hacks,* ]] || [[ ",$lists," == *,homebrew,* ]]; }; then
     rafile=$work/none.json
     if [ "$ra" != - ] && [ -f "$in/ra/$key.json" ]; then
       rafile=$work/ra-$key.json

@@ -59,10 +59,10 @@ AX4E	d4c13ac3	8388608	Super Mario Advance 4 - Super Mario Bros. 3 (USA) (Rev 1) 
 
 ## Supported systems
 
-78 systems are indexed (listed in [`systems.tsv`](systems.tsv)); 18 also publish a `<key>-hacks` table.
+79 systems are indexed (listed in [`systems.tsv`](systems.tsv)); 18 also publish a `<key>-hacks` table.
 
 <details>
-<summary><strong>All 78 systems</strong></summary>
+<summary><strong>All 79 systems</strong></summary>
 
 | Key | System | Hacks | Libretro list |
 | --- | --- | --- | --- |
@@ -120,6 +120,7 @@ AX4E	d4c13ac3	8388608	Super Mario Advance 4 - Super Mario Bros. 3 (USA) (Rev 1) 
 | `picno` | Picno | | Konami - Picno |
 | `plus4` | Commodore Plus/4 | | Commodore - Plus-4 |
 | `pokemini` | Pokemon mini | yes | Nintendo - Pokemon Mini |
+| `psx` | PlayStation | | redump/Sony - PlayStation |
 | `pv1000` | PV-1000 | | Casio - PV-1000 |
 | `satellaview` | Satellaview | | Nintendo - Satellaview |
 | `scv` | Super Cassette Vision | | Epoch - Super Cassette Vision |

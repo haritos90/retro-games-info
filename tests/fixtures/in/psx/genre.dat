@@ -1,0 +1,21 @@
+clrmamepro (
+	name "genre"
+)
+
+game (
+	comment "Castle Night (USA)"
+	genre "Action / Adventure"
+	rom ( serial "SLUS-00067" )
+)
+
+game (
+	comment "Chronicle Seven (USA) (Disc 1)"
+	genre "Role-playing (RPG)"
+	rom ( crc 11110101 )
+)
+
+game (
+	comment "Twin Tale (Europe)"
+	genre "Strategy"
+	rom ( serial "SLES-05555" )
+)

@@ -1,0 +1,109 @@
+clrmamepro (
+	name "Sony - PlayStation"
+	description "Sony - PlayStation"
+	version "2000.01.01"
+)
+
+game (
+	name "Castle Night (USA)"
+	description "Castle Night (USA)"
+	region "USA"
+	serial "SLUS-00067"
+	rom ( name "Castle Night (USA).cue" size 279 crc aaaa0001 md5 11111111111111111111111111110001 sha1 0000000000000000000000000000000000000001 )
+	rom ( name "Castle Night (USA) (Track 1).bin" size 452014656 crc 11110067 md5 11111111111111111111111111110067 sha1 0000000000000000000000000000000000000067 serial "SLUS-00067" )
+	rom ( name "Castle Night (USA) (Track 2).bin" size 47000000 crc 22220067 md5 22222222222222222222222222220067 sha1 0000000000000000000000000000000000000068 )
+)
+
+game (
+	name "Castle Night (USA) (Rev 1)"
+	description "Castle Night (USA) (Rev 1)"
+	region "USA"
+	serial "SLUS-00067"
+	rom ( name "Castle Night (USA) (Rev 1) (Track 1).bin" size 452014656 crc 11110068 md5 11111111111111111111111111110068 sha1 0000000000000000000000000000000000000069 )
+)
+
+game (
+	name "Castle Night (USA) (Alt)"
+	description "Castle Night (USA) (Alt)"
+	region "USA"
+	serial "SLUS-00067"
+	rom ( name "Castle Night (USA) (Alt) (Track 1).bin" size 452014656 crc 11110069 md5 11111111111111111111111111110069 sha1 0000000000000000000000000000000000000070 )
+)
+
+game (
+	name "Chronicle Seven (USA) (Disc 1)"
+	description "Chronicle Seven (USA) (Disc 1)"
+	region "USA"
+	rom ( name "Chronicle Seven (USA) (Disc 1).cue" size 112 crc aaaa0002 md5 11111111111111111111111111110002 sha1 0000000000000000000000000000000000000002 )
+	rom ( name "Chronicle Seven (USA) (Disc 1).bin" size 740605536 crc 11110101 md5 11111111111111111111111111110101 sha1 0000000000000000000000000000000000000101 serial "SCUS-94101" )
+)
+
+game (
+	name "Chronicle Seven (USA) (Disc 2)"
+	description "Chronicle Seven (USA) (Disc 2)"
+	region "USA"
+	rom ( name "Chronicle Seven (USA) (Disc 2).bin" size 732000000 crc 11110102 md5 11111111111111111111111111110102 sha1 0000000000000000000000000000000000000102 serial "SCUS-94102" )
+)
+
+game (
+	name "Euro Quest (Europe) (En,Fr,De) (Disc 1)"
+	description "Euro Quest (Europe) (En,Fr,De) (Disc 1)"
+	region "Europe"
+	serial "SLES-01234"
+	rom ( name "Euro Quest (Europe) (En,Fr,De) (Disc 1).bin" size 500000000 crc 11110201 md5 11111111111111111111111111110201 sha1 0000000000000000000000000000000000000201 )
+)
+
+game (
+	name "Euro Quest (Europe) (En,Fr,De) (Disc 2)"
+	description "Euro Quest (Europe) (En,Fr,De) (Disc 2)"
+	region "Europe"
+	serial "SLES-01234"
+	rom ( name "Euro Quest (Europe) (En,Fr,De) (Disc 2).bin" size 510000000 crc 11110202 md5 11111111111111111111111111110202 sha1 0000000000000000000000000000000000000202 )
+)
+
+game (
+	name "Twin Tale (Europe) (Disc 1)"
+	region "Europe"
+	serial "SLES-05555-0"
+	rom ( name "Twin Tale (Europe) (Disc 1).bin" size 400000000 crc 11110301 md5 11111111111111111111111111110301 sha1 0000000000000000000000000000000000000301 )
+)
+
+game (
+	name "Twin Tale (Europe) (Disc 2)"
+	region "Europe"
+	serial "SLES-05555-1"
+	rom ( name "Twin Tale (Europe) (Disc 2).bin" size 410000000 crc 11110302 md5 11111111111111111111111111110302 sha1 0000000000000000000000000000000000000302 )
+)
+
+game (
+	name "Stealth Solid (USA) (Rev 1)"
+	region "USA"
+	serial "SLUS_005.94"
+	rom ( name "Stealth Solid (USA) (Rev 1).bin" size 600000000 crc 11110401 md5 11111111111111111111111111110401 sha1 0000000000000000000000000000000000000401 )
+)
+
+game (
+	name "Bandicoot Run (USA)"
+	region "USA"
+	serial "SCUS94900"
+	rom ( name "Bandicoot Run (USA).bin" size 520000000 crc 11110501 md5 11111111111111111111111111110501 sha1 0000000000000000000000000000000000000501 )
+)
+
+game (
+	name "Star Blade (Japan)"
+	serial "SLPS-01057, SLPS-91057"
+	rom ( name "Star Blade (Japan).bin" size 380000000 crc 11110601 md5 11111111111111111111111111110601 sha1 0000000000000000000000000000000000000601 )
+)
+
+game (
+	name "No Serial Test (World)"
+	region "World"
+	rom ( name "No Serial Test (World).bin" size 1000000 crc 11110701 md5 11111111111111111111111111110701 sha1 0000000000000000000000000000000000000701 )
+)
+
+game (
+	name "Placeholder Serial Test (World)"
+	region "World"
+	serial "0000-00000"
+	rom ( name "Placeholder Serial Test (World).bin" size 1000000 crc 11110702 md5 11111111111111111111111111110702 sha1 0000000000000000000000000000000000000702 )
+)

@@ -1,0 +1,13 @@
+clrmamepro (
+	name "maxusers"
+)
+
+game (
+	users 1
+	rom ( serial "SLUS-00067" )
+)
+
+game (
+	users 2
+	rom ( serial "SLPS-01057" )
+)

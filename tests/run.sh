@@ -51,7 +51,7 @@ while IFS=$'\t' read -r table rows sha bytes packed; do
   if [ "$size" -gt "$limit_unpacked" ] || [ "$gzsize" -gt "$limit_packed" ]; then under_limits=false; detail="$detail $table: $size/$gzsize bytes;"; fi
   tail -n +2 "$tsv" | sort -c 2> /dev/null || { sorted=false; detail="$detail $table: not sorted;"; }
   # The key is the first of these columns the table has.
-  keycol=$(head -n 1 "$tsv" | tr '\t' '\n' | grep -n -x -e crc -e md5 -e romset | head -n 1 | cut -d: -f1)
+  keycol=$(head -n 1 "$tsv" | tr '\t' '\n' | grep -n -x -e crc -e md5 -e romset -e serial -e key | head -n 1 | cut -d: -f1)
   if [ -n "$(tail -n +2 "$tsv" | cut -f "$keycol" | sort | uniq -d | head -n 1)" ]; then unique=false; detail="$detail $table: a key twice;"; fi
   if [ "$(awk -F '\t' 'NR == 1 { n = NF } NF != n { bad++ } END { print bad + 0 }' "$tsv")" != 0 ]; then rectangular=false; detail="$detail $table: ragged rows;"; fi
   [ "$rows" = "$(($(wc -l < "$tsv") - 1))" ] && [ "$bytes" = "$size" ] && [ "$packed" = "$gzsize" ] || { agrees=false; detail="$detail $table: index line differs;"; }
@@ -73,10 +73,12 @@ tail -n +2 "$index" | cut -f 1 | sort -c 2> /dev/null && ok "the index is sorted
 
 missing=""
 while IFS=$'\t' read -r key _; do
-  grep -q -x "$key" <<< "$listed" || missing="$missing $key"
+  if ! grep -q -x "$key" <<< "$listed" && [ ! -f "$fixtures/$key/list.dat" ]; then missing="$missing $key"; fi
   grep -q "^| \`$key\` |" "$root/README.md" || missing="$missing README:$key"
 done < <(tail -n +2 "$root/systems.tsv")
-[ -z "$missing" ] && ok "every system of systems.tsv has a table and a line in the README" || bad "every system of systems.tsv has a table and a line in the README" "$missing"
+[ -z "$missing" ] && ok "every system of systems.tsv has a published table (or fixture pending first build) and a line in the README" || bad "every system of systems.tsv has a published table (or fixture pending first build) and a line in the README" "$missing"
+orphans=$(grep -v -x '.*-hacks' <<< "$listed" | while read -r key; do awk -F '\t' -v key="$key" '$1 == key { found = 1 } END { exit !found }' "$root/systems.tsv" || echo "$key"; done)
+[ -z "$orphans" ] && ok "every published game table belongs to a system in systems.tsv" || bad "every published game table belongs to a system in systems.tsv" "$orphans"
 orphans=$(grep -x '.*-hacks' <<< "$listed" | sed 's/-hacks$//' | while read -r key; do awk -F '\t' -v key="$key" '$1 == key { found = 1 } END { exit !found }' "$root/systems.tsv" || echo "$key"; done)
 [ -z "$orphans" ] && ok "every hacks table belongs to a system" || bad "every hacks table belongs to a system" "$orphans"
 
@@ -305,6 +307,72 @@ else
   else
     bad "fetch.sh reports the failing URL and cleans up .part when a DAT fetch fails" "$(cat "$scratch/dat-fail.log")"
   fi
+fi
+
+# --- PlayStation (psx) Redump DAT parsing, serial/disc keys and auxiliary fetch paths -----------------------------------
+
+psx_out=$scratch/psx-out
+mkdir -p "$psx_out"
+if OUT=$psx_out SYSTEMS=psx "$root/build.sh" "$fixtures" > "$scratch/psx.log" 2>&1; then
+  ok "build.sh builds the psx Redump fixture"
+else
+  bad "build.sh builds the psx Redump fixture" "$(tail -n 3 "$scratch/psx.log")"
+fi
+if [ -f "$psx_out/psx.tsv" ]; then
+  [ "$(head -n 1 "$psx_out/psx.tsv")" = "$(printf 'serial\tdisc\tname\tregion\trev\ttags\tyear\tpublisher\tgenres\tplayers\tkinds')" ] \
+    && ok "psx fixture: header uses serial and disc key columns" || bad "psx fixture: header uses serial and disc key columns" "$(head -n 1 "$psx_out/psx.tsv")"
+  [ "$(wc -l < "$psx_out/psx.tsv" | tr -d ' ')" = 11 ] \
+    && ok "psx fixture: ten unique serial rows after revision dedup and invalid-serial filtering" || bad "psx fixture: ten unique serial rows after revision dedup and invalid-serial filtering" "$(wc -l < "$psx_out/psx.tsv") rows"
+  expect "$psx_out/psx.tsv" name serial SLUS-00067 "Castle Night (USA)" \
+    && expect "$psx_out/psx.tsv" year serial SLUS-00067 1997 \
+    && expect "$psx_out/psx.tsv" publisher serial SLUS-00067 "Example Studios" \
+    && expect "$psx_out/psx.tsv" genres serial SLUS-00067 "action|adventure" \
+    && expect "$psx_out/psx.tsv" players serial SLUS-00067 1 \
+    && expect "$psx_out/psx.tsv" kinds serial SLUS-00067 bts \
+    && ok "psx fixture: multi-track entry deduplicates revisions and joins serial metadata" || bad "psx fixture: multi-track entry deduplicates revisions and joins serial metadata" "$(grep SLUS-00067 "$psx_out/psx.tsv")"
+  expect "$psx_out/psx.tsv" disc serial SCUS-94101 1 \
+    && expect "$psx_out/psx.tsv" genres serial SCUS-94101 rpg \
+    && expect "$psx_out/psx.tsv" publisher serial SCUS-94101 "Seven Works" \
+    && expect "$psx_out/psx.tsv" tags serial SCUS-94101 "" \
+    && expect "$psx_out/psx.tsv" disc serial SCUS-94102 2 \
+    && ok "psx fixture: dat.awk prefers Track 1 bin over cue for CRC joins and extracts distinct disc serials" || bad "psx fixture: dat.awk prefers Track 1 bin over cue for CRC joins and extracts distinct disc serials" "$(grep SCUS-9410 "$psx_out/psx.tsv")"
+  expect "$psx_out/psx.tsv" disc serial SLES-01234 1 \
+    && expect "$psx_out/psx.tsv" disc serial SLES-01234-d2 2 \
+    && expect "$psx_out/psx.tsv" tags serial SLES-01234 "" \
+    && ok "psx fixture: multi-disc game sharing one serial disambiguates Disc 2 as -d2" || bad "psx fixture: multi-disc game sharing one serial disambiguates Disc 2 as -d2" "$(grep SLES-01234 "$psx_out/psx.tsv")"
+  expect "$psx_out/psx.tsv" genres serial SLES-05555-0 strategy \
+    && expect "$psx_out/psx.tsv" genres serial SLES-05555-1 strategy \
+    && ok "psx fixture: pre-suffixed disc serials stay intact and inherit base-serial metadata" || bad "psx fixture: pre-suffixed disc serials stay intact and inherit base-serial metadata" "$(grep SLES-05555 "$psx_out/psx.tsv")"
+  expect "$psx_out/psx.tsv" rev serial SLUS-00594 "Rev 1" \
+    && expect "$psx_out/psx.tsv" year serial SLUS-00594 1998 \
+    && expect "$psx_out/psx.tsv" name serial SCUS-94900 "Bandicoot Run (USA)" \
+    && expect "$psx_out/psx.tsv" region serial SLPS-01057 Japan \
+    && expect "$psx_out/psx.tsv" tags serial SLPS-01057 "" \
+    && expect "$psx_out/psx.tsv" players serial SLPS-01057 2 \
+    && ok "psx fixture: normalizes underscore, compact, and multi-serial formats and derives missing Redump region" || bad "psx fixture: normalizes underscore, compact, and multi-serial formats and derives missing Redump region" "$(grep -E 'SLUS-00594|SCUS-94900|SLPS-01057' "$psx_out/psx.tsv")"
+  [ ! -e "$psx_out/psx-hacks.tsv" ] \
+    && ok "psx fixture: no empty hacks table is written for a Redump system without hacks lists" || bad "psx fixture: no empty hacks table is written for a Redump system without hacks lists"
+else
+  bad "psx fixture: psx.tsv was created"
+fi
+
+psx_datroot=$scratch/psx-datroot
+mkdir -p "$psx_datroot/metadat/redump" "$psx_datroot/metadat/genre" "$psx_datroot/metadat/publisher" \
+  "$psx_datroot/metadat/releaseyear" "$psx_datroot/metadat/maxusers" "$scratch/psx-stub" "$scratch/psx-fetch-in/psx"
+cp "$fixtures/psx/list.dat" "$psx_datroot/metadat/redump/Sony - PlayStation.dat"
+cp "$fixtures/psx/genre.dat" "$psx_datroot/metadat/genre/Sony - PlayStation.dat"
+cp "$fixtures/psx/publisher.dat" "$psx_datroot/metadat/publisher/Sony - PlayStation.dat"
+cp "$fixtures/psx/releaseyear.dat" "$psx_datroot/metadat/releaseyear/Sony - PlayStation.dat"
+cp "$fixtures/psx/maxusers.dat" "$psx_datroot/metadat/maxusers/Sony - PlayStation.dat"
+cp "$fixtures/psx/tree.json" "$scratch/psx-fetch-in/psx/tree.json"
+if env PATH="$stub:$PATH" STUB_DAT_ROOT="$psx_datroot" STUB_TMP="$scratch/psx-stub" RA_API_KEY= GAMETDB=off \
+  SYSTEMS=psx "$root/fetch.sh" "$scratch/psx-fetch-in" > "$scratch/psx-fetch.log" 2>&1 \
+  && grep -q 'metadat/redump/Sony%20-%20PlayStation.dat' "$scratch/psx-stub/urls" \
+  && grep -q 'metadat/genre/Sony%20-%20PlayStation.dat' "$scratch/psx-stub/urls" \
+  && ! grep -q 'metadat/genre/redump/' "$scratch/psx-stub/urls"; then
+  ok "fetch.sh downloads psx Redump DAT from metadat/redump and auxiliary DATs without redump prefix"
+else
+  bad "fetch.sh downloads psx Redump DAT from metadat/redump and auxiliary DATs without redump prefix" "$(cat "$scratch/psx-stub/urls" 2> /dev/null) $(cat "$scratch/psx-fetch.log" 2> /dev/null)"
 fi
 
 # --- The workflow and the scripts ---------------------------------------------------------------------------------------

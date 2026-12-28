@@ -1,0 +1,15 @@
+clrmamepro (
+	name "publisher"
+)
+
+game (
+	comment "Castle Night (USA)"
+	publisher "Example Studios"
+	rom ( serial "SLUS-00067" )
+)
+
+game (
+	comment "Chronicle Seven (USA) (Disc 1)"
+	publisher "Seven Works"
+	rom ( serial "SCUS-94101" )
+)
