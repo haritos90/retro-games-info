@@ -1,6 +1,6 @@
 # retro-games-info - a concise collection about retro games
 
-This repository holds information about retro-games, collected and updated from several sources regularly. A ROM file data can be found by the file's CRC32 and size. Collected info includes name, region, revision, year, publisher, genres, number of players and which pictures exist for it. A second table per system lists hacks, translations and homebrew by the file's hash. This repo only has metadata, you won't find ROMs here. See [Credits](#credits) for data sources.
+This repository holds information about retro-games, collected and updated from several sources regularly. Cartridge ROMs are matched by CRC32 and size, arcade sets by zip stem, and PlayStation discs by serial. Collected info includes name, region, revision, year, publisher, genres, number of players, and which pictures exist for it. Additional per-system tables list hacks, translations, and homebrew by MD5 hash and RetroAchievements popularity and difficulty metrics by table key. This repo only has metadata, you won't find ROMs here. See [Credits](#credits) for data sources.
 
 ## Files
 
@@ -8,10 +8,12 @@ Everything lives in [`tables/`](tables/) (served raw from `https://raw.githubuse
 
 | File | Contents |
 | --- | --- |
-| `index.tsv` | Manifest of every table (`rows`, `sha256`, `bytes`, `packed`) — check this first |
+| `index.tsv` | Manifest of every game and hacks table (`rows`, `sha256`, `bytes`, `packed`) — check this first |
+| `ranks.index.tsv` | Separate manifest of per-system RetroAchievements ranks tables (`rows`, `sha256`, `bytes`, `packed`), keeping `index.tsv` backward-compatible |
 | `<key>.tsv` / `<key>.tsv.gz` | Tab-separated game table, sorted, header on line 1 (`.gz` for small clients) |
-| `<key>-hacks.tsv` / `.tsv.gz` | Hacks, translations, and homebrew for systems that have them (18 systems) |
-| `<key>.sha256` | SHA-256 of `<key>.tsv` (64 hex digits + newline) |
+| `<key>-hacks.tsv` / `<key>-hacks.tsv.gz` | Hacks, translations, and homebrew for systems that have them (18 systems) |
+| `<key>.ranks.tsv` / `<key>.ranks.tsv.gz` | Deterministic RetroAchievements ranking metrics per system (sorted, `gzip -9n` with `mtime=0`) |
+| `<key>.sha256` | SHA-256 of the corresponding `.tsv` file (64 hex digits + newline) |
 | `*.sig` | Ed25519 signatures verified with [`table.pub`](table.pub) |
 
 ## Lookup & schema
@@ -19,8 +21,10 @@ Everything lives in [`tables/`](tables/) (served raw from `https://raw.githubuse
 | Table type | Key | Notes |
 | --- | --- | --- |
 | Official ROMs (`<key>.tsv`) | `crc` + `size` | 8-digit lowercase CRC32 and file size in bytes. NES has both `nes` (16-byte header) and `nes-headerless`. |
+| Optical discs (`psx`) | `serial` | Canonical Redump disc serial (such as `SLUS-00067` or `SLES-01234-d2` when multi-disc entries share a base serial) with a `disc` column for multi-disc titles. |
 | Arcade (`mame2000`, `mame2003`, `fbneo`) | `romset` | Zip stem without `.zip`; columns are `romset`, `name`, `year`, `publisher`, `kinds`. |
 | Hacks & homebrew (`<key>-hacks.tsv`) | `md5` | First 12 lowercase hex digits of the file's MD5 (DS rows from `ra` use RetroAchievements' DS hash). |
+| Ranks (`<key>.ranks.tsv`) | `key` | Primary key matching `<key>.tsv` (`crc`, `serial`, or `romset`) paired with RetroAchievements metrics (`ra_game_id`, `players`, `achievements`, `points`, `true_ratio`, `hardcore_players`). |
 
 <details>
 <summary><strong>Column definitions &amp; examples</strong></summary>
@@ -55,11 +59,23 @@ AX4E	d4c13ac3	8388608	Super Mario Advance 4 - Super Mario Bros. 3 (USA) (Rev 1) 
 | `name` | Up to 64 characters |
 | `src` | `lr` (libretro, takes precedence on overlap) or `ra` (RetroAchievements) |
 
+### Ranks table columns
+
+| Column | Notes |
+| --- | --- |
+| `key` | Primary key from `<key>.tsv` (`crc` for cartridges, `serial` for `psx`, `romset` for arcade) |
+| `ra_game_id` | Numeric RetroAchievements game ID |
+| `players` | Distinct player count (`NumDistinctPlayers`) when fetched, otherwise empty |
+| `achievements` | Official RetroAchievements achievement count (`NumAchievements`) |
+| `points` | Official RetroAchievements total points (`Points`) |
+| `true_ratio` | Difficulty ratio (`TrueRatio`, formatted to two decimal places) when available, otherwise empty |
+| `hardcore_players` | Distinct hardcore player count (`NumDistinctPlayersHardcore`) when present, otherwise empty |
+
 </details>
 
 ## Supported systems
 
-79 systems are indexed (listed in [`systems.tsv`](systems.tsv)); 18 also publish a `<key>-hacks` table.
+79 systems are indexed (listed in [`systems.tsv`](systems.tsv)); 18 also publish a `<key>-hacks` table and 22 core systems carry verified RetroAchievements console IDs for `<key>.ranks.tsv.gz`.
 
 <details>
 <summary><strong>All 79 systems</strong></summary>
@@ -160,11 +176,12 @@ gunzip -c tables/gba.tsv.gz | openssl dgst -sha256 -r | cut -d ' ' -f 1
 
 ## Credits
 
-- **libretro-database** (<https://github.com/libretro/libretro-database>, CC BY-SA 4.0) — ROM metadata, genres, publishers, years, player counts, hacks, arcade & DS lists.
+- **libretro-database** (<https://github.com/libretro/libretro-database>, CC BY-SA 4.0) — ROM metadata, genres, publishers, years, player counts, hacks, arcade, Redump & DS lists.
 - **No-Intro** (<https://no-intro.org>) — dump lists behind libretro's `no-intro` databases.
+- **Redump** (<http://redump.org>) — optical disc dump lists behind libretro's `redump` PlayStation database.
 - **MAME** (<https://www.mamedev.org>, GPL-2.0-or-later) & **FinalBurn Neo** (<https://github.com/finalburnneo/FBNeo>) — arcade sets.
 - **GameTDB** (<https://www.gametdb.com>) — DS metadata via libretro (submit new DS entries and fixes there).
-- **RetroAchievements** (<https://retroachievements.org>) — GBA & DS hack/translation/homebrew hashes (`src=ra`).
+- **RetroAchievements** (<https://retroachievements.org>) — hack/translation/homebrew hashes (`src=ra`) and per-system ranking metrics (`<key>.ranks.tsv.gz`).
 - **libretro-thumbnails** (<https://github.com/libretro-thumbnails/libretro-thumbnails>) — artwork filenames for `kinds`.
 
 ## License

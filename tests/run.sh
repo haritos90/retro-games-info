@@ -598,15 +598,33 @@ done
 [ "$(wc -c < "$root/LICENSE" | tr -d ' ')" = 35149 ] && ok "LICENSE is the GPL-3.0 text" || bad "LICENSE is the GPL-3.0 text"
 credits=$(awk '/^## Credits/ { on = 1; next } /^## / { on = 0 } on' "$root/README.md")
 missing=""
-for source in 'libretro-database' 'No-Intro' 'GameTDB' 'RetroAchievements' 'libretro-thumbnails'; do
+for source in 'libretro-database' 'No-Intro' 'Redump' 'GameTDB' 'RetroAchievements' 'libretro-thumbnails'; do
   grep -q "^- \*\*$source\*\*.*https*://" <<< "$credits" || missing="$missing $source"
 done
 [ -z "$missing" ] && grep -q 'https://www.gametdb.com>' <<< "$credits" && ok "the README credits each source with its address, and links GameTDB" || bad "the README credits each source with its address, and links GameTDB" "$missing"
+grep -q 'ranks\.index\.tsv' "$root/README.md" && grep -q '<key>\.ranks\.tsv' "$root/README.md" && grep -q 'Optical discs (`psx`)' "$root/README.md" \
+  && ok "the README documents psx serial lookup and per-system ranks tables" || bad "the README documents psx serial lookup and per-system ranks tables"
+grep -q 'tables/ranks\.index\.tsv' "$wf" \
+  && ok "the workflow signs tables/ranks.index.tsv when present" || bad "the workflow signs tables/ranks.index.tsv when present"
+# Single-line markdown check on README.md: no hard-wrapped paragraphs or list items.
+wrapped=$(awk '
+  /^```/ { fence = !fence; prev = ""; next }
+  fence { next }
+  /^[ \t]*$/ { prev = ""; next }
+  /^(#|\||<)/ { prev = ""; next }
+  {
+    if (prev == "para") { print NR; exit }
+    if (prev == "list" && $0 !~ /^(- |\* |[0-9]+\. )/) { print NR; exit }
+    prev = ($0 ~ /^(- |\* |[0-9]+\. )/) ? "list" : "para"
+  }
+' "$root/README.md")
+[ -z "$wrapped" ] && ok "README.md keeps every paragraph and list item on one single line" || bad "README.md keeps every paragraph and list item on one single line" "wrapped near line $wrapped"
 ! grep -q -e 'retro-info' -e 'RA_CACHE' "$root"/README.md "$root"/*.sh "$root"/*.jq "$root/.github/workflows/update.yml" \
   && grep -q '^# retro-games-info' "$root/README.md" && ok "the repository is named retro-games-info and nothing still uses the old name" || bad "the repository is named retro-games-info and nothing still uses the old name"
 # The words are split here so that this file does not name itself.
-private=$(grep -R -l -E '/Us''ers/|hub''3d|k''gb' "$root" --include='*.sh' --include='*.jq' --include='*.awk' --include='*.md' --include='*.yml' --include='*.tsv' 2> /dev/null)
-[ -z "$private" ] && ok "nothing private is in the repository's text files" || bad "nothing private is in the repository's text files" "$private"
+private=$(grep -R -l -E '/Us''ers/|/ho''me/|hub''3d|k''gb|TA''SK-[0-9]+|deci''sion-[0-9]+|(^|[^A-Za-z0-9])q''-[a-z0-9]{6}([^A-Za-z0-9]|$)' "$root" \
+  --include='*.sh' --include='*.jq' --include='*.awk' --include='*.md' --include='*.yml' --include='*.tsv' --include='*.json' 2> /dev/null)
+[ -z "$private" ] && ok "nothing private or internal is in the repository's text files" || bad "nothing private or internal is in the repository's text files" "$private"
 
 echo
 echo "$passed passed, $failed failed"
