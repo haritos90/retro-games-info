@@ -1,0 +1,15 @@
+[
+ {"Title": "Castle Night | Nocturne", "ID": 5001, "ConsoleID": 12, "NumAchievements": 44, "Points": 412,
+  "DateModified": "2026-06-01 12:00:00", "Hashes": ["deadbeef000000000000000000005001"]},
+ {"Title": "Chronicle Seven", "ID": 5002, "ConsoleID": 12, "NumAchievements": 80, "Points": 800,
+  "NumDistinctPlayers": 25400, "NumDistinctPlayersHardcore": 19100, "TrueRatio": 2.35,
+  "DateModified": "2026-06-02 12:00:00", "Hashes": ["deadbeef000000000000000000005002"]},
+ {"Title": "Chronicle Seven [Subset - Low Level]", "ID": 5003, "ConsoleID": 12, "NumAchievements": 20, "Points": 200,
+  "NumDistinctPlayers": 900, "TrueRatio": 4.5,
+  "DateModified": "2026-06-02 12:00:00", "Hashes": ["deadbeef000000000000000000005003"]},
+ {"Title": "~Hack~ Castle Night Randomizer", "ID": 5004, "ConsoleID": 12, "NumAchievements": 12, "Points": 100,
+  "NumDistinctPlayers": 500, "TrueRatio": 1.8,
+  "DateModified": "2026-06-02 12:00:00", "Hashes": ["deadbeef000000000000000000005004"]},
+ {"Title": "Star Blade", "ID": 5005, "ConsoleID": 12, "NumAchievements": 0, "Points": 0,
+  "DateModified": null, "Hashes": ["deadbeef000000000000000000005005"]}
+]

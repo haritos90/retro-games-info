@@ -54,6 +54,9 @@ jobs:
             if [ ! -f "$hash.sig" ] || ! git diff --quiet -- "$hash"; then to_sign="$to_sign $hash"; fi
           done
           if [ ! -f tables/index.tsv.sig ] || ! git diff --quiet -- tables/index.tsv; then to_sign="$to_sign tables/index.tsv"; fi
+          if [ -f tables/ranks.index.tsv ] && { [ ! -f tables/ranks.index.tsv.sig ] || ! git diff --quiet -- tables/ranks.index.tsv; }; then
+            to_sign="$to_sign tables/ranks.index.tsv"
+          fi
           if [ -z "$(git status --porcelain -- tables ra-state)" ] && [ -z "$to_sign" ]; then
             echo "The tables are unchanged."
             exit 0

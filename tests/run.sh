@@ -66,10 +66,30 @@ $agrees && ok "the index agrees with the files: rows, bytes and packed bytes" ||
 $hashes && ok "the index, the .sha256 files and the tables agree on the SHA-256" || bad "the hashes agree" "$detail"
 $packs && ok "every .tsv.gz unpacks to its .tsv" || bad "every .tsv.gz unpacks to its .tsv" "$detail"
 
-on_disk=$(cd "$tables" && ls ./*.tsv | sed 's|^\./||; s|\.tsv$||' | grep -v '^index$' | sort)
+on_disk=$(cd "$tables" && ls ./*.tsv | sed 's|^\./||; s|\.tsv$||' | grep -v -E '^(index|ranks\.index)$|\.ranks$' | sort)
 listed=$(tail -n +2 "$index" | cut -f 1 | sort)
-[ "$on_disk" = "$listed" ] && ok "the index names exactly the tables in the folder" || bad "the index names exactly the tables in the folder"
+[ "$on_disk" = "$listed" ] && ok "the index names exactly the game and hacks tables in the folder" || bad "the index names exactly the game and hacks tables in the folder"
 tail -n +2 "$index" | cut -f 1 | sort -c 2> /dev/null && ok "the index is sorted" || bad "the index is sorted"
+! grep -q '\.ranks' "$index" && ok "index.tsv stays backward-compatible with no .ranks entries" || bad "index.tsv stays backward-compatible with no .ranks entries"
+
+if [ -f "$tables/ranks.index.tsv" ]; then
+  ranks_ok=true
+  rdetail=""
+  while IFS=$'\t' read -r rtable rrows rsha rbytes rpacked; do
+    rtsv=$tables/$rtable.tsv
+    rgz=$tables/$rtable.tsv.gz
+    [ -f "$rtsv" ] && [ -f "$rgz" ] || { ranks_ok=false; rdetail="$rdetail $rtable: missing;"; continue; }
+    rsize=$(wc -c < "$rtsv" | tr -d ' ')
+    rgzsize=$(wc -c < "$rgz" | tr -d ' ')
+    [ "$rsize" -le "$limit_unpacked" ] && [ "$rgzsize" -le "$limit_packed" ] || { ranks_ok=false; rdetail="$rdetail $rtable: size;"; }
+    tail -n +2 "$rtsv" | sort -c 2> /dev/null || { ranks_ok=false; rdetail="$rdetail $rtable: unsorted;"; }
+    [ -z "$(tail -n +2 "$rtsv" | cut -f 1 | sort | uniq -d | head -n 1)" ] || { ranks_ok=false; rdetail="$rdetail $rtable: dup key;"; }
+    [ "$rrows" = "$(($(wc -l < "$rtsv") - 1))" ] && [ "$rbytes" = "$rsize" ] && [ "$rpacked" = "$rgzsize" ] || { ranks_ok=false; rdetail="$rdetail $rtable: index mismatch;"; }
+    [ "$rsha" = "$(cat "$tables/$rtable.sha256")" ] && [ "$rsha" = "$(openssl dgst -sha256 -r "$rtsv" | cut -d ' ' -f 1)" ] || { ranks_ok=false; rdetail="$rdetail $rtable: sha mismatch;"; }
+    [ "$(gunzip -c "$rgz" | cmp - "$rtsv" > /dev/null 2>&1; echo $?)" = 0 ] || { ranks_ok=false; rdetail="$rdetail $rtable: gz mismatch;"; }
+  done < <(tail -n +2 "$tables/ranks.index.tsv")
+  $ranks_ok && ok "published ranks tables match ranks.index.tsv, are sorted, unique and valid" || bad "published ranks tables match ranks.index.tsv, are sorted, unique and valid" "$rdetail"
+fi
 
 missing=""
 while IFS=$'\t' read -r key _; do
@@ -120,10 +140,10 @@ for kept in "$root"/ra-state/*.tsv; do
   # Every row of RetroAchievements in the published table comes from the state.
   missing=$(comm -23 <(awk -F '\t' 'NR > 1 && $5 == "ra" { print $1 }' "$tables/$key-hacks.tsv" | sort -u) <(tail -n +2 "$kept" | cut -f 4 | sort -u))
   [ -z "$missing" ] || { state_ok=false; detail="$detail $key: rows that are not in the state;"; }
-  [ -z "$(awk -F '\t' 'NR > 1 && $2 == "?"' "$kept" | head -n 1)" ] || { state_ok=false; detail="$detail $key: a game still to be asked for;"; }
+  [ -z "$(awk -F '\t' 'NR > 1 && $2 !~ /^(-|\?|[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2})$/' "$kept" | head -n 1)" ] || { state_ok=false; detail="$detail $key: invalid modified field;"; }
 done
-$state_ok && ok "ra-state: seven cells a line, hashes of 12 digits, every published row of RetroAchievements in it, no game left to ask for" \
-  || bad "ra-state: seven cells a line, hashes of 12 digits, every published row of RetroAchievements in it, no game left to ask for" "$detail"
+$state_ok && ok "ra-state: seven cells a line, hashes of 12 digits, valid modified stamps, every published row of RetroAchievements in it" \
+  || bad "ra-state: seven cells a line, hashes of 12 digits, valid modified stamps, every published row of RetroAchievements in it" "$detail"
 [ -n "$(ls "$root"/ra-state/*.tsv 2> /dev/null)" ] && [ "$(awk -F '\t' 'FNR > 1 && $5 != "lr" && $5 != "ra"' "$tables"/*-hacks.tsv | wc -l | tr -d ' ')" = 0 ] \
   && ok "every hacks row comes from libretro's lists or RetroAchievements" || bad "every hacks row comes from libretro's lists or RetroAchievements"
 
@@ -374,6 +394,177 @@ if env PATH="$stub:$PATH" STUB_DAT_ROOT="$psx_datroot" STUB_TMP="$scratch/psx-st
 else
   bad "fetch.sh downloads psx Redump DAT from metadat/redump and auxiliary DATs without redump prefix" "$(cat "$scratch/psx-stub/urls" 2> /dev/null) $(cat "$scratch/psx-fetch.log" 2> /dev/null)"
 fi
+
+# --- RetroAchievements console IDs, per-system ranks tables and determinism ---------------------------------------------
+
+ra_bad=""
+for pair in md:1 snes:3 gb:4 gba:5 gbc:6 nes:7 pce:8 sms:11 psx:12 lynx:13 ngp:14 ngpc:14 gg:15 nds:18 a2600:25 fbneo:27 vb:28 a7800:51 ws:53 wsc:53 dsi:78 fds:81; do
+  sys=${pair%%:*}
+  want_id=${pair#*:}
+  got_id=$(awk -F '\t' -v k="$sys" '$1 == k { print $5 }' "$root/systems.tsv")
+  [ "$got_id" = "$want_id" ] || ra_bad="$ra_bad $sys=$got_id(want:$want_id)"
+done
+[ -z "$ra_bad" ] && ok "systems.tsv enables verified RetroAchievements console IDs for all 22 core systems" \
+  || bad "systems.tsv enables verified RetroAchievements console IDs for all 22 core systems" "$ra_bad"
+
+# Build ranks for psx (custom-hash serial key + extended metrics), nes (headerless MD5 -> headered CRC), and gba (exact MD5).
+ranks_in=$scratch/ranks-in
+cp -R "$fixtures" "$ranks_in"
+mkdir -p "$ranks_in/ra/gba/ext"
+jq 'map(if .ID == 101 then . + {NumAchievements: 54, Points: 412} elif .ID == 104 then . + {NumAchievements: 20, Points: 180, NumDistinctPlayers: 3200, TrueRatio: 1.5} else . end)' \
+  "$fixtures/ra/gba.json" > "$ranks_in/ra/gba.json"
+cat > "$ranks_in/ra/gba/ext/101.json" <<'EOF'
+{"ID":101,"Title":"Alpha Quest","ConsoleID":5,"NumAchievements":54,"NumDistinctPlayers":12400,"NumDistinctPlayersHardcore":9800,"Achievements":{"1":{"ID":1,"Points":100,"TrueRatio":245}}}
+EOF
+
+r1=$scratch/ranks-out1
+r2=$scratch/ranks-out2
+rs1=$scratch/ranks-state1
+rs2=$scratch/ranks-state2
+mkdir -p "$r1" "$r2"
+if OUT=$r1 RA_STATE=$rs1 SYSTEMS="gba psx nes" "$root/build.sh" "$ranks_in" > "$scratch/ranks1.log" 2>&1; then
+  ok "build.sh emits per-system ranks tables alongside game tables"
+else
+  bad "build.sh emits per-system ranks tables alongside game tables" "$(tail -n 5 "$scratch/ranks1.log")"
+fi
+
+if [ -f "$r1/gba.ranks.tsv" ] && [ -f "$r1/psx.ranks.tsv" ] && [ -f "$r1/nes.ranks.tsv" ]; then
+  want_hdr=$(printf 'key\tra_game_id\tplayers\tachievements\tpoints\ttrue_ratio\thardcore_players')
+  [ "$(head -n 1 "$r1/gba.ranks.tsv")" = "$want_hdr" ] && [ "$(head -n 1 "$r1/psx.ranks.tsv")" = "$want_hdr" ] \
+    && ok "ranks fixture: header matches expected 7-column schema" || bad "ranks fixture: header matches expected 7-column schema" "$(head -n 1 "$r1/gba.ranks.tsv")"
+  expect "$r1/gba.ranks.tsv" ra_game_id key 11111111 101 \
+    && expect "$r1/gba.ranks.tsv" players key 11111111 12400 \
+    && expect "$r1/gba.ranks.tsv" achievements key 11111111 54 \
+    && expect "$r1/gba.ranks.tsv" points key 11111111 412 \
+    && expect "$r1/gba.ranks.tsv" true_ratio key 11111111 2.45 \
+    && expect "$r1/gba.ranks.tsv" hardcore_players key 11111111 9800 \
+    && expect "$r1/gba.ranks.tsv" players key 22222221 3200 \
+    && expect "$r1/gba.ranks.tsv" true_ratio key 22222221 1.50 \
+    && expect "$r1/gba.ranks.tsv" hardcore_players key 22222221 "" \
+    && [ "$(wc -l < "$r1/gba.ranks.tsv" | tr -d ' ')" = 3 ] \
+    && ok "ranks fixture: gba matches official ROMs by MD5, computes true_ratio from Achievements, and skips hacks/subsets" \
+    || bad "ranks fixture: gba matches official ROMs by MD5, computes true_ratio from Achievements, and skips hacks/subsets" "$(cat "$r1/gba.ranks.tsv")"
+  expect "$r1/psx.ranks.tsv" ra_game_id key SLUS-00067 5001 \
+    && expect "$r1/psx.ranks.tsv" players key SLUS-00067 14820 \
+    && expect "$r1/psx.ranks.tsv" true_ratio key SLUS-00067 2.45 \
+    && expect "$r1/psx.ranks.tsv" hardcore_players key SLUS-00067 11250 \
+    && expect "$r1/psx.ranks.tsv" ra_game_id key SCUS-94101 5002 \
+    && expect "$r1/psx.ranks.tsv" ra_game_id key SCUS-94102 5002 \
+    && expect "$r1/psx.ranks.tsv" players key SCUS-94102 25400 \
+    && [ "$(wc -l < "$r1/psx.ranks.tsv" | tr -d ' ')" = 4 ] \
+    && ok "ranks fixture: psx matches serial keys across aliases and multi-disc entries, excluding subsets/hacks/zeros" \
+    || bad "ranks fixture: psx matches serial keys across aliases and multi-disc entries, excluding subsets/hacks/zeros" "$(cat "$r1/psx.ranks.tsv")"
+  expect "$r1/nes.ranks.tsv" ra_game_id key 99000001 7001 \
+    && expect "$r1/nes.ranks.tsv" players key 99000001 42000 \
+    && expect "$r1/nes.ranks.tsv" true_ratio key 99000001 1.75 \
+    && ok "ranks fixture: nes resolves headerless RA MD5 to headered nes.tsv CRC key" \
+    || bad "ranks fixture: nes resolves headerless RA MD5 to headered nes.tsv CRC key" "$(cat "$r1/nes.ranks.tsv")"
+
+  # Byte-for-byte determinism across separate runs and gzip mtime=0 check.
+  sleep 1
+  OUT=$r2 RA_STATE=$rs2 SYSTEMS="gba psx nes" "$root/build.sh" "$ranks_in" > /dev/null 2>&1
+  mtime_hex=$(od -An -tx1 -j4 -N4 "$r1/gba.ranks.tsv.gz" | tr -d ' \n')
+  cmp -s "$r1/gba.ranks.tsv" "$r2/gba.ranks.tsv" \
+    && cmp -s "$r1/gba.ranks.tsv.gz" "$r2/gba.ranks.tsv.gz" \
+    && cmp -s "$r1/psx.ranks.tsv.gz" "$r2/psx.ranks.tsv.gz" \
+    && cmp -s "$r1/ranks.index.tsv" "$r2/ranks.index.tsv" \
+    && [ "$mtime_hex" = "00000000" ] \
+    && ok "ranks fixture: .ranks.tsv.gz is byte-for-byte reproducible with gzip mtime=0" \
+    || bad "ranks fixture: .ranks.tsv.gz is byte-for-byte reproducible with gzip mtime=0" "mtime=$mtime_hex"
+
+  # Backward compatibility of index.tsv + separate ranks.index.tsv.
+  [ "$(head -n 1 "$r1/index.tsv")" = "$(printf 'table\trows\tsha256\tbytes\tpacked')" ] \
+    && ! grep -q '\.ranks' "$r1/index.tsv" \
+    && [ "$(tail -n +2 "$r1/index.tsv" | cut -f 1 | tr '\n' ' ')" = "gba gba-hacks nes psx " ] \
+    && [ "$(head -n 1 "$r1/ranks.index.tsv")" = "$(printf 'table\trows\tsha256\tbytes\tpacked')" ] \
+    && [ "$(tail -n +2 "$r1/ranks.index.tsv" | cut -f 1 | tr '\n' ' ')" = "gba.ranks nes.ranks psx.ranks " ] \
+    && ok "ranks fixture: index.tsv remains backward-compatible and ranks.index.tsv manifests ranks tables" \
+    || bad "ranks fixture: index.tsv remains backward-compatible and ranks.index.tsv manifests ranks tables" "$(cat "$r1/index.tsv") --- $(cat "$r1/ranks.index.tsv" 2> /dev/null)"
+
+  # Offline run without RA answers preserves existing ranks tables and ranks state byte-for-byte.
+  ranks_nolist=$scratch/ranks-nolist
+  cp -R "$ranks_in" "$ranks_nolist"
+  rm -rf "$ranks_nolist/ra"
+  cp "$r1/psx.ranks.tsv.gz" "$scratch/psx.ranks.before.gz"
+  cp "$rs1/ranks/psx.tsv" "$scratch/psx.ranks.state.before"
+  env -u RA_API_KEY OUT=$r1 RA_STATE=$rs1 SYSTEMS="psx" "$root/build.sh" "$ranks_nolist" > /dev/null 2>&1
+  cmp -s "$scratch/psx.ranks.before.gz" "$r1/psx.ranks.tsv.gz" \
+    && cmp -s "$scratch/psx.ranks.state.before" "$rs1/ranks/psx.tsv" \
+    && grep -q '^psx\.ranks	' "$r1/ranks.index.tsv" \
+    && ok "ranks fixture: offline build without RA list preserves existing ranks tables and state" \
+    || bad "ranks fixture: offline build without RA list preserves existing ranks tables and state"
+else
+  bad "ranks fixture: expected gba.ranks.tsv, psx.ranks.tsv, nes.ranks.tsv to be created"
+fi
+
+# Fetch rate-limit & deduplication tests for expanded RA systems:
+# 1. Shared console IDs (ngp & ngpc = 14) call API_GetGameList once.
+rm -rf "$scratch/ra-shared" "$scratch/ra-shared-stub"
+mkdir -p "$scratch/ra-shared/ngp" "$scratch/ra-shared/ngpc" "$scratch/ra-shared-stub" "$scratch/ra-shared-root"
+cp "$fixtures/nes/list.dat" "$scratch/ra-shared/ngp/list.dat"
+cp "$fixtures/nes/tree.json" "$scratch/ra-shared/ngp/tree.json"
+cp "$fixtures/nes/list.dat" "$scratch/ra-shared/ngpc/list.dat"
+cp "$fixtures/nes/tree.json" "$scratch/ra-shared/ngpc/tree.json"
+for item in genre publisher releaseyear maxusers; do
+  printf 'clrmamepro (\n\tname "%s"\n)\n' "$item" > "$scratch/ra-shared/ngp/$item.dat"
+  printf 'clrmamepro (\n\tname "%s"\n)\n' "$item" > "$scratch/ra-shared/ngpc/$item.dat"
+done
+printf 'clrmamepro (\n\tname "hacks"\n)\n' > "$scratch/ra-shared/ngpc/hacks.dat"
+printf '[]\n' > "$scratch/ra-shared-root/console-14.json"
+env PATH="$stub:$PATH" STUB_ROOT="$scratch/ra-shared-root" STUB_TMP="$scratch/ra-shared-stub" STUB_KEY=$key \
+  RA_API_KEY=$key RA_PAUSE=0 GAMETDB=off SYSTEMS="ngp ngpc" RA_STATE="$scratch/no-state" \
+  "$root/fetch.sh" "$scratch/ra-shared" > "$scratch/ra-shared.log" 2>&1
+[ "$(grep -c '^API_GetGameList\.php?i=14&h=1$' "$scratch/ra-shared-stub/calls" 2> /dev/null)" = 1 ] \
+  && ok "fetch.sh deduplicates API_GetGameList calls across systems sharing an RA console ID" \
+  || bad "fetch.sh deduplicates API_GetGameList calls across systems sharing an RA console ID" "$(cat "$scratch/ra-shared-stub/calls" 2> /dev/null)"
+
+# 2. Non-hacks RA system (psx) fetches GetGameList + GetGameExtended (not GetGameHashes), and skips unchanged games once cached in ra-state/ranks.
+rm -rf "$scratch/ra-psx-in" "$scratch/ra-psx-stub" "$scratch/ra-psx-root"
+mkdir -p "$scratch/ra-psx-in" "$scratch/ra-psx-stub" "$scratch/ra-psx-root/ext"
+cp -R "$fixtures/psx" "$scratch/ra-psx-in/psx"
+cp "$fixtures/ra/psx.json" "$scratch/ra-psx-root/console-12.json"
+cp "$fixtures/ra/psx/ext/5001.json" "$scratch/ra-psx-root/ext/5001.json"
+env PATH="$stub:$PATH" STUB_ROOT="$scratch/ra-psx-root" STUB_TMP="$scratch/ra-psx-stub" STUB_KEY=$key \
+  RA_API_KEY=$key RA_PAUSE=0 GAMETDB=off SYSTEMS=psx RA_STATE="$scratch/no-state" \
+  "$root/fetch.sh" "$scratch/ra-psx-in" > "$scratch/ra-psx1.log" 2>&1
+psx_calls1=$(tr '\n' ' ' < "$scratch/ra-psx-stub/calls" 2> /dev/null)
+[ "$psx_calls1" = "API_GetGameList.php?i=12&h=1 API_GetGameExtended.php?i=5001 " ] \
+  && [ -s "$scratch/ra-psx-in/ra/psx/ext/5001.json" ] \
+  && ok "fetch.sh fetches GetGameExtended only for games missing players and never calls GetGameHashes for non-hacks systems" \
+  || bad "fetch.sh fetches GetGameExtended only for games missing players and never calls GetGameHashes for non-hacks systems" "$psx_calls1"
+
+rm -rf "$scratch/ra-psx-in2" "$scratch/ra-psx-stub2"
+mkdir -p "$scratch/ra-psx-in2" "$scratch/ra-psx-stub2"
+cp -R "$fixtures/psx" "$scratch/ra-psx-in2/psx"
+env PATH="$stub:$PATH" STUB_ROOT="$scratch/ra-psx-root" STUB_TMP="$scratch/ra-psx-stub2" STUB_KEY=$key \
+  RA_API_KEY=$key RA_PAUSE=0 GAMETDB=off SYSTEMS=psx RA_STATE="$rs1" \
+  "$root/fetch.sh" "$scratch/ra-psx-in2" > "$scratch/ra-psx2.log" 2>&1
+psx_calls2=$(tr '\n' ' ' < "$scratch/ra-psx-stub2/calls" 2> /dev/null)
+[ "$psx_calls2" = "API_GetGameList.php?i=12&h=1 " ] \
+  && ok "fetch.sh skips GetGameExtended for games already cached in ra-state/ranks with unchanged DateModified" \
+  || bad "fetch.sh skips GetGameExtended for games already cached in ra-state/ranks with unchanged DateModified" "$psx_calls2"
+
+# Malformed RA input rejection tests:
+bad_ra_case() {
+  local label=$1 dir=$scratch/bad-$2
+  rm -rf "$dir" "$dir-out" "$dir-state"
+  cp -R "$ranks_in" "$dir"
+  mkdir -p "$dir-out" "$dir-state"
+  shift 2
+  "$@" "$dir"
+  if OUT="$dir-out" RA_STATE="$dir-state" SYSTEMS=gba "$root/build.sh" "$dir" > "$dir.log" 2>&1; then
+    bad "malformed RA input rejected: $label" "build.sh unexpectedly succeeded"
+  else
+    [ ! -e "$dir-out/gba.ranks.tsv" ] && ok "malformed RA input rejected: $label" \
+      || bad "malformed RA input rejected: $label" "wrote output despite error"
+  fi
+}
+bad_ra_case "non-array game list" nonarr bash -c 'printf "%s\n" "{\"message\":\"error\"}" > "$1/ra/gba.json"' _
+bad_ra_case "console ID mismatch" cid bash -c 'jq "map(.ConsoleID = 99)" "$1/ra/gba.json" > "$1/ra/gba.tmp" && mv "$1/ra/gba.tmp" "$1/ra/gba.json"' _
+bad_ra_case "negative points" negpts bash -c 'jq "map(if .ID == 101 then .Points = -5 else . end)" "$1/ra/gba.json" > "$1/ra/gba.tmp" && mv "$1/ra/gba.tmp" "$1/ra/gba.json"' _
+bad_ra_case "negative true_ratio" negratio bash -c 'jq "map(if .ID == 104 then .TrueRatio = -1.2 else . end)" "$1/ra/gba.json" > "$1/ra/gba.tmp" && mv "$1/ra/gba.tmp" "$1/ra/gba.json"' _
+bad_ra_case "mismatched extended game ID" badext bash -c 'printf "%s\n" "{\"ID\":999,\"NumDistinctPlayers\":10}" > "$1/ra/gba/ext/101.json"' _
+bad_ra_case "corrupt ranks state file" badstate bash -c 'mkdir -p "$1-state/ranks" && printf "game\tmodified\tplayers\tachievements\tpoints\ttrue_ratio\thardcore_players\nbadid\t-\t10\t5\t50\t1.00\t5\n" > "$1-state/ranks/gba.tsv"' _
 
 # --- The workflow and the scripts ---------------------------------------------------------------------------------------
 

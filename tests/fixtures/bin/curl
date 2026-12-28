@@ -42,11 +42,24 @@ if [ "${STUB_429:-}" = once ] && [ ! -f "$STUB_TMP/paused" ]; then
 fi
 : > "$headers"
 case $path in
-  *API_GetGameList.php\?i=5\&h=1) cp "$STUB_ROOT/gba.json" "$out" ;;
+  *API_GetGameList.php\?i=*\&h=1)
+    cid=${path#*i=}
+    cid=${cid%%&*}
+    if [ -f "$STUB_ROOT/console-$cid.json" ]; then
+      cp "$STUB_ROOT/console-$cid.json" "$out"
+    elif [ "$cid" = 5 ] && [ -f "$STUB_ROOT/gba.json" ]; then
+      cp "$STUB_ROOT/gba.json" "$out"
+    else
+      printf '%s' '[]' > "$out"
+    fi ;;
   *API_GetGameHashes.php\?i=*)
     id=${path#*i=}
-    found=$(ls "$STUB_ROOT"/gba/"$id".json 2> /dev/null | head -n 1)
+    found=$(ls "$STUB_ROOT"/*/"$id".json 2> /dev/null | head -n 1)
     if [ -n "$found" ]; then cp "$found" "$out"; else printf '%s' '{"Results":[]}' > "$out"; fi ;;
+  *API_GetGameExtended.php\?i=*)
+    id=${path#*i=}
+    found=$(ls "$STUB_ROOT"/ext/"$id".json "$STUB_ROOT"/*/ext/"$id".json 2> /dev/null | head -n 1)
+    if [ -n "$found" ]; then cp "$found" "$out"; else printf '%s' '{}' > "$out"; fi ;;
   *) printf '%s' '[]' > "$out" ;;
 esac
 printf 200

@@ -1,0 +1,12 @@
+{
+ "ID": 5001,
+ "Title": "Castle Night | Nocturne",
+ "ConsoleID": 12,
+ "NumAchievements": 44,
+ "NumDistinctPlayers": 14820,
+ "NumDistinctPlayersHardcore": 11250,
+ "Achievements": {
+  "1": {"ID": 1, "Points": 10, "TrueRatio": 20},
+  "2": {"ID": 2, "Points": 10, "TrueRatio": 29}
+ }
+}

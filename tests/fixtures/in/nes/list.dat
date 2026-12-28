@@ -1,0 +1,15 @@
+clrmamepro (
+	name "Nintendo - Nintendo Entertainment System"
+)
+
+game (
+	name "Plumber Bros (USA)"
+	region "USA"
+	rom ( name "Plumber Bros (USA).nes" size 40976 crc 99000001 md5 99990001999900019999000199990001 )
+)
+
+game (
+	name "Plumber Bros (USA)"
+	region "USA"
+	rom ( name "Plumber Bros (USA).unh" size 40960 crc 99000002 md5 88880001888800018888000188880001 )
+)

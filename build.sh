@@ -30,7 +30,7 @@ state=${RA_STATE:-$(dirname "$out")/ra-state}
 [ "$hack_digits" -le 12 ] || { echo "error: HACK_DIGITS cannot be more than 12" >&2; exit 1; }
 work=$(mktemp -d "${TMPDIR:-/tmp}/build.XXXXXX")
 trap 'rm -rf "$work"' EXIT
-mkdir -p "$out" "$work/stage" "$work/stage-state"
+mkdir -p "$out" "$work/stage" "$work/stage-state" "$work/stage-ranks-state"
 
 in=${1:-}
 if [ -z "$in" ]; then
@@ -53,8 +53,9 @@ key_column() {
   echo "$1" | tr ' ' '\n' | grep -n -x -e crc -e md5 -e romset -e serial -e key | head -n 1 | cut -d: -f1
 }
 systems=${SYSTEMS:-$(tail -n +2 "$list" | cut -f 1)}
-echo '{"games": null, "hashes": {}}' > "$work/none.json"
+echo '{"games": null, "hashes": {}, "extended": {}}' > "$work/none.json"
 printf 'game\tmodified\thashes\tmd5\tcode\tkind\tname\n' > "$work/no-state.tsv"
+printf 'game\tmodified\tplayers\tachievements\tpoints\ttrue_ratio\thardcore_players\n' > "$work/no-ranks-state.tsv"
 unlisted=""
 echo '{"truncated":false,"tree":[]}' > "$work/empty-tree.json"
 
@@ -85,6 +86,7 @@ for key in $systems; do
   IFS=$'\t' read -r _ name thumbs _ ra lists only from _ _ <<< "$row"
   syscols=$(columns_of "$name")
   keycol=$(key_column "$syscols")
+  keycol_name=$(echo "$syscols" | tr ' ' '\n' | sed -n "${keycol}p")
   folder=$in/$key
   if [ "$from" != - ]; then folder=$in/$from; fi
   [ -s "$folder/list.dat" ] || { echo "error: no list for $key in $in" >&2; exit 1; }
@@ -100,25 +102,39 @@ for key in $systems; do
     --slurpfile tree "$tree" -f "$here/table.jq" |
     stage "$key" "$(echo "$syscols" | tr ' ' '\t')" "$key" "$keycol"
 
-  # The hacks table: libretro's lists and RetroAchievements' rows, for systems that carry hacks or homebrew lists.
-  if [ "$from" = - ] && { [[ ",$lists," == *,hacks,* ]] || [[ ",$lists," == *,homebrew,* ]]; }; then
-    rafile=$work/none.json
-    if [ "$ra" != - ] && [ -f "$in/ra/$key.json" ]; then
+  # Load RetroAchievements responses once for systems with an RA console ID.
+  rafile=$work/none.json
+  has_ra_list=false
+  if [ "$from" = - ] && [ "$ra" != - ]; then
+    if [ -f "$in/ra/$key.json" ]; then
+      has_ra_list=true
       rafile=$work/ra-$key.json
       singles='{}'
       if compgen -G "$in/ra/$key/*.json" > /dev/null; then
         singles=$(jq -n 'reduce inputs as $r ({}; .[(input_filename | capture("(?<id>[0-9]+)\\.json$").id)] = $r)' "$in/ra/$key"/*.json)
       fi
-      jq -n --slurpfile games "$in/ra/$key.json" --argjson hashes "$singles" '{games: $games[0], hashes: $hashes}' > "$rafile"
-    elif [ "$ra" != - ]; then
+      extended='{}'
+      if compgen -G "$in/ra/$key/ext/*.json" > /dev/null; then
+        extended=$(jq -n 'reduce inputs as $r ({}; .[(input_filename | capture("(?<id>[0-9]+)\\.json$").id)] = $r)' "$in/ra/$key/ext"/*.json)
+      fi
+      jq -n --slurpfile games "$in/ra/$key.json" --argjson hashes "$singles" --argjson extended "$extended" \
+        '{games: $games[0], hashes: $hashes, extended: $extended}' > "$rafile"
+    else
       unlisted="$unlisted $key"
     fi
+  fi
+
+  # The hacks table: libretro's lists and RetroAchievements' rows, for systems that carry hacks or homebrew lists.
+  if [ "$from" = - ] && { [[ ",$lists," == *,hacks,* ]] || [[ ",$lists," == *,homebrew,* ]]; }; then
     kept=$state/$key.tsv
     [ -f "$kept" ] || kept=$work/no-state.tsv
     jq -n -r --argjson digits "$hack_digits" --rawfile dats "$work/$key.lines" --slurpfile ra "$rafile" --rawfile state "$kept" \
       -f "$here/hacks.jq" > "$work/$key.hacks"
-    awk -F '\t' '$1 == "R"' "$work/$key.hacks" | cut -f 2- |
-      stage "$key-hacks" "$(printf 'md5\tcode\tkind\tname\tsrc')" "$key hacks" 1
+    hack_rows=$(awk -F '\t' '$1 == "R"' "$work/$key.hacks" | wc -l | tr -d ' ')
+    if [ "$hack_rows" -gt 0 ] || [ -f "$out/$key-hacks.tsv" ]; then
+      awk -F '\t' '$1 == "R"' "$work/$key.hacks" | cut -f 2- |
+        stage "$key-hacks" "$(printf 'md5\tcode\tkind\tname\tsrc')" "$key hacks" 1
+    fi
     # What RetroAchievements gave is kept as rows: the state file of the system, written with the tables.
     if [ "$ra" != - ]; then
       { printf 'game\tmodified\thashes\tmd5\tcode\tkind\tname\n'; awk -F '\t' '$1 == "S"' "$work/$key.hacks" | cut -f 2-; } \
@@ -130,6 +146,28 @@ for key in $systems; do
       && [ -z "$(awk -F '\t' '$5 == "ra"' "$work/stage/$key-hacks.tsv" | head -n 1)" ]; then
       echo "error: the $key hacks table would lose its RetroAchievements rows; DROP_RA=true accepts that" >&2
       exit 1
+    fi
+  fi
+
+  # Per-system RetroAchievements ranking metrics (<key>.ranks.tsv / .tsv.gz) and incremental ranks state.
+  if [ "$from" = - ] && [ "$ra" != - ]; then
+    kept_ranks=$state/ranks/$key.tsv
+    [ -f "$kept_ranks" ] || kept_ranks=$work/no-ranks-state.tsv
+    jq -n -r --arg keycol_name "$keycol_name" --argjson console_id "$ra" \
+      --rawfile dats "$work/$key.lines" --rawfile table "$work/stage/$key.tsv" \
+      --slurpfile ra "$rafile" --rawfile state "$kept_ranks" \
+      -f "$here/ranks.jq" > "$work/$key.ranks"
+    if $has_ra_list; then
+      rank_rows=$(awk -F '\t' '$1 == "R"' "$work/$key.ranks" | wc -l | tr -d ' ')
+      if [ "$rank_rows" -gt 0 ] || { [ -f "$out/$key.ranks.tsv" ] && [ "${DROP_RA:-}" != true ]; }; then
+        awk -F '\t' '$1 == "R"' "$work/$key.ranks" | cut -f 2- |
+          stage "$key.ranks" "$(printf 'key\tra_game_id\tplayers\tachievements\tpoints\ttrue_ratio\thardcore_players')" "$key ranks" 1
+      fi
+      state_rows=$(awk -F '\t' '$1 == "S"' "$work/$key.ranks" | wc -l | tr -d ' ')
+      if [ "$state_rows" -gt 0 ] || [ -f "$state/ranks/$key.tsv" ]; then
+        { printf 'game\tmodified\tplayers\tachievements\tpoints\ttrue_ratio\thardcore_players\n'; awk -F '\t' '$1 == "S"' "$work/$key.ranks" | cut -f 2-; } \
+          > "$work/stage-ranks-state/$key.tsv"
+      fi
     fi
   fi
 done
@@ -144,24 +182,45 @@ for table in "$work"/stage/*.tsv; do
   echo "$sum" > "$out/$key.sha256"
 done
 
-# The state files of RetroAchievements' rows, where they changed.
+# The state files of RetroAchievements' rows and ranks metrics, where they changed.
 for kept in "$work"/stage-state/*.tsv; do
   [ -f "$kept" ] || continue
   mkdir -p "$state"
   if ! cmp -s "$kept" "$state/$(basename "$kept")" 2> /dev/null; then cp "$kept" "$state/$(basename "$kept")"; fi
 done
+for kept in "$work"/stage-ranks-state/*.tsv; do
+  [ -f "$kept" ] || continue
+  mkdir -p "$state/ranks"
+  if ! cmp -s "$kept" "$state/ranks/$(basename "$kept")" 2> /dev/null; then cp "$kept" "$state/ranks/$(basename "$kept")"; fi
+done
 if [ -n "$unlisted" ]; then
   echo "RetroAchievements: no list in this run for$unlisted, so its rows stay as the last run left them"
 fi
 
-# The index: each table with its rows, hash and sizes, for every table in place.
+# The index: each game and hacks table with its rows, hash and sizes, kept backward-compatible with existing clients.
 index=$work/index.tsv
 printf 'table\trows\tsha256\tbytes\tpacked\n' > "$index"
 for hash in "$out"/*.sha256; do
+  [ -f "$hash" ] || continue
   key=$(basename "$hash" .sha256)
+  case $key in *.ranks) continue ;; esac
   [ -f "$out/$key.tsv" ] || continue
   printf '%s\t%s\t%s\t%s\t%s\n' "$key" "$(($(wc -l < "$out/$key.tsv") - 1))" "$(cat "$hash")" \
     "$(wc -c < "$out/$key.tsv" | tr -d ' ')" "$(wc -c < "$out/$key.tsv.gz" | tr -d ' ')"
 done | sort >> "$index"
 if ! cmp -s "$index" "$out/index.tsv" 2> /dev/null; then cp "$index" "$out/index.tsv"; fi
 echo "index: $(($(wc -l < "$index") - 1)) tables"
+
+# The ranks index: each per-system RetroAchievements ranks table, when any is present.
+if compgen -G "$out"/*.ranks.sha256 > /dev/null; then
+  rindex=$work/ranks.index.tsv
+  printf 'table\trows\tsha256\tbytes\tpacked\n' > "$rindex"
+  for hash in "$out"/*.ranks.sha256; do
+    key=$(basename "$hash" .sha256)
+    [ -f "$out/$key.tsv" ] || continue
+    printf '%s\t%s\t%s\t%s\t%s\n' "$key" "$(($(wc -l < "$out/$key.tsv") - 1))" "$(cat "$hash")" \
+      "$(wc -c < "$out/$key.tsv" | tr -d ' ')" "$(wc -c < "$out/$key.tsv.gz" | tr -d ' ')"
+  done | sort >> "$rindex"
+  if ! cmp -s "$rindex" "$out/ranks.index.tsv" 2> /dev/null; then cp "$rindex" "$out/ranks.index.tsv"; fi
+  echo "ranks index: $(($(wc -l < "$rindex") - 1)) tables"
+fi
