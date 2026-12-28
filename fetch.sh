@@ -126,7 +126,7 @@ for key in $systems; do
   # The main list is No-Intro's unless the name says another folder of libretro-database's metadat, as in "redump/Sega - Saturn".
   if [[ "$name" == */* ]]; then list "metadat/$name.dat" "$in/$key/list.dat"; else list "metadat/no-intro/$name.dat" "$in/$key/list.dat"; fi
   for item in $(echo "$lists" | tr ',' ' '); do
-    [ "$item" = - ] || list "metadat/$item/$name.dat" "$in/$key/$item.dat"
+    [ "$item" = - ] || list "metadat/$item/${name#*/}.dat" "$in/$key/$item.dat"
   done
   if [ "$thumbs" != - ]; then tree "$thumbs" "$in/$key/tree.json"; fi
   if [ "$ra" != - ] && [ -n "${RA_API_KEY:-}" ]; then

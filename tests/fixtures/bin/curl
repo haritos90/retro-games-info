@@ -14,7 +14,22 @@ for ((i = 0; i < ${#args[@]}; i++)); do
     -K) config=true ;;
   esac
 done
-if ! $config; then echo "unexpected call: $*" >&2; exit 22; fi
+if ! $config; then
+  if [ -n "${STUB_DAT_ROOT:-}" ]; then
+    url=${args[${#args[@]} - 1]}
+    echo "$url" >> "$STUB_TMP/urls"
+    rel=${url#https://raw.githubusercontent.com/libretro/libretro-database/master/}
+    rel=${rel//%20/ }
+    if [ -f "$STUB_DAT_ROOT/$rel" ]; then
+      cp "$STUB_DAT_ROOT/$rel" "$out"
+      exit 0
+    fi
+    echo "curl: (22) The requested URL returned error: 404" >&2
+    exit 22
+  fi
+  echo "unexpected call: $*" >&2
+  exit 22
+fi
 url=$(sed -e 's/^url = "//' -e 's/"$//')
 case $url in
   *"&y=$STUB_KEY") ;;

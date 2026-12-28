@@ -275,9 +275,37 @@ calls "$scratch/fetch7" "$scratch/no-state" RA_API_KEY= > /dev/null
 [ ! -e "$scratch/fetch7/ra" ] && grep -q '^RA_API_KEY is empty' "$scratch/calls.log" && [ ! -s "$scratch/stub/calls" ] \
   && ok "with no key no call is made and one line says so" || bad "with no key no call is made and one line says so" "$(cat "$scratch/calls.log")"
 
-# GameTDB's data is part of the build unless GAMETDB=off.
+# GameTDB's data is part of the build unless GAMETDB=off, at its current metadat/gametdb path, and failed DAT fetches print the URL.
 grep -q 'GAMETDB:-on' "$root/build.sh" && grep -q 'GAMETDB:-on' "$root/fetch.sh" \
   && ok "libretro's DS file made from GameTDB is used unless GAMETDB=off" || bad "libretro's DS file made from GameTDB is used unless GAMETDB=off"
+
+datroot=$scratch/datroot
+mkdir -p "$datroot/metadat/gametdb" "$scratch/dat-stub" "$scratch/dat-in"
+cp -R "$fixtures/gba" "$scratch/dat-in/gba"
+printf 'clrmamepro (\n\tname "gametdb"\n)\n' > "$datroot/metadat/gametdb/Nintendo - Nintendo DS.dat"
+if env PATH="$stub:$PATH" STUB_DAT_ROOT="$datroot" STUB_TMP="$scratch/dat-stub" RA_API_KEY= GAMETDB=on \
+  SYSTEMS=gba "$root/fetch.sh" "$scratch/dat-in" > "$scratch/dat-ok.log" 2>&1 \
+  && grep -q 'metadat/gametdb/Nintendo%20-%20Nintendo%20DS.dat' "$scratch/dat-stub/urls" \
+  && [ -s "$scratch/dat-in/gametdb.dat" ]; then
+  ok "fetch.sh downloads GameTDB DS metadata from metadat/gametdb"
+else
+  bad "fetch.sh downloads GameTDB DS metadata from metadat/gametdb" "$(cat "$scratch/dat-stub/urls" 2> /dev/null) $(cat "$scratch/dat-ok.log" 2> /dev/null)"
+fi
+
+rm -rf "$scratch/dat-fail-stub" "$scratch/dat-fail-in"
+mkdir -p "$scratch/dat-fail-stub" "$scratch/dat-fail-in"
+cp -R "$fixtures/gba" "$scratch/dat-fail-in/gba"
+if env PATH="$stub:$PATH" STUB_DAT_ROOT="$scratch/empty-datroot" STUB_TMP="$scratch/dat-fail-stub" RA_API_KEY= GAMETDB=on \
+  SYSTEMS=gba "$root/fetch.sh" "$scratch/dat-fail-in" > "$scratch/dat-fail.log" 2>&1; then
+  bad "fetch.sh reports the failing URL when a DAT returns 404" "fetch.sh exited 0"
+else
+  if grep -q 'https://raw.githubusercontent.com/libretro/libretro-database/master/metadat/gametdb/Nintendo%20-%20Nintendo%20DS.dat' "$scratch/dat-fail.log" \
+    && [ ! -e "$scratch/dat-fail-in/gametdb.dat.part" ]; then
+    ok "fetch.sh reports the failing URL and cleans up .part when a DAT fetch fails"
+  else
+    bad "fetch.sh reports the failing URL and cleans up .part when a DAT fetch fails" "$(cat "$scratch/dat-fail.log")"
+  fi
+fi
 
 # --- The workflow and the scripts ---------------------------------------------------------------------------------------
 
