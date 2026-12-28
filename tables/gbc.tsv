@@ -1,5 +1,5 @@
 code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
-	001f4754	1048576	NBA 3 on 3 Featuring Kobe Bryant (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	1999	Nintendo	sports	2	
+	001f4754	1048576	NBA 3 on 3 Featuring Kobe Bryant (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	1999	Nintendo	sports	2	bts
 	00733c77	1048576	MetaFight EX (Japan)	Japan			2000	Sunsoft	platformer	1	bts
 	00865161	1048576	Super Real Fishing (Japan) (Rumble Version)	Japan		Rumble Version	1999	Bottom Up Interactive	sports		bts
 	00a14d18	1048576	TNN Outdoors Fishing Champ (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible		American Softworks	sports		bts
@@ -27,7 +27,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	043a17b3	524288	Megaman X4 (Taiwan) (En) (Rumble Version)	Taiwan		Rumble Version					
 	047bdf80	2097152	Wario Land II (USA, Europe) (SGB Enhanced) (GB Compatible)	USA,Europe		SGB Enhanced|GB Compatible	1999	Nintendo	platformer	1	bts
 	04b0c5d6	2097152	Metal Gear Solid (USA)	USA			2000	Konami	action	2	bts
-	04c8c858	131072	Action Replay Online (Europe)	Europe							
+	04c8c858	131072	Action Replay Online (Europe)	Europe							ts
 	04fe7790	1048576	Cool Bricks (Europe) (En,Fr,De,Es,It)	Europe			1999	SCi Games	action	1	bts
 	0503e567	1048576	Monopoly (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1998	Majesco	board	4	bts
 	050caa5e	262144	Expiration Date (World) (GB Compatible)	World		GB Compatible					
@@ -39,10 +39,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	05dcbd55	1048576	Honkaku Hanafuda GB (Japan)	Japan			2000	Altron	board		bts
 	0601bef6	4194304	Perfect Dark (USA, Europe) (En,Fr,De,Es,It) (Rumble Version)	USA,Europe		Rumble Version		Rareware	adventure	2	bts
 	0602dbe1	262144	Dragon Dance (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	2000	Crave Entertainment	action	2	bts
-	0634c196	524288	Full Time Soccer & Hang Time Basketball (Europe)	Europe			2001	Rocket Games			
+	0634c196	524288	Full Time Soccer & Hang Time Basketball (Europe)	Europe			2001	Rocket Games			ts
 	0639f43f	32768	GB-Wordyl - Latin (World) (v1.0.3) (SGB Enhanced) (GB Compatible)	World	v1.0.3	SGB Enhanced|GB Compatible					
 	06575da1	524288	Stratacombo (World) (v1.0) (Proto) (GB Compatible)	World	v1.0	Proto|GB Compatible					
-	065a3bf5	262144	Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP	2002	Success	puzzle		ts
+	065a3bf5	262144	Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP	2002	Success	puzzle		bts
 	066a2196	2097152	Winnie the Pooh - Adventures in the 100 Acre Wood (USA)	USA			2000	Disney Interactive	adventure	1	bts
 	06c8e50a	1048576	Fort Boyard (Europe) (En,Fr,De,Es,It,Nl,Pt)	Europe				Microïds	platformer	1	bts
 	06eb7a01	1048576	Puzzle Master (USA) (GB Compatible)	USA		GB Compatible	1999	Metro 3D	puzzle	1	bts
@@ -66,7 +66,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	090c7dac	1048576	NFL Blitz 2000 (USA)	USA			1998	Midway	sports		bts
 	09196a32	262144	Ravenia (World) (GB Compatible)	World		GB Compatible					
 	094494e9	1048576	Razmoket a Paris, Les - Le Film (France)	France			2001	THQ	platformer	1	bts
-	094ffd1e	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		ts
+	094ffd1e	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		bts
 	096d0c27	1048576	Toonsylvania (USA)	USA			2000	Ubisoft	platformer	1	bts
 	099d6555	1048576	Catz (Europe)	Europe				Mindscape	simulation	1	bts
 	09d03ee2	4194304	Yu-Gi-Oh! Duel Monsters III - Tri Holy God Advent (World) (Ja) (Early Days Collection)	World		Early Days Collection					
@@ -79,7 +79,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0a421839	1048576	Magical Tetris Challenge (Europe) (En,Fr,De,Es,It,Nl,Sv)	Europe				Capcom	puzzle	2	bts
 	0a504426	524288	4 in 1 + 8 in 1 (World) (4B-007, 4B-008, 8B-004, Sachen)	World		4B-007, 4B-008, 8B-004, Sachen					
 	0aa8d0cc	2097152	Dinosaur (Europe) (En,Fr,De,Es,It)	Europe				Digital Eclipse	adventure	1	bts
-	0ad5b775	524288	Pocket Smash Out & Race Time (Europe)	Europe			2001	Rocket Games			
+	0ad5b775	524288	Pocket Smash Out & Race Time (Europe)	Europe			2001	Rocket Games			ts
 	0aea5383	1048576	Pocket Monsters Gin (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)	Japan	Rev 1	SGB Enhanced|GB Compatible	1999	Nintendo	rpg	1	bts
 	0aeae8fb	4194304	Totsugeki! Papparatai (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2000	J-Wing	strategy		bts
 	0af32baa	1048576	Mission - Impossible (Europe) (En,Fr,De,Es,It)	Europe				Infogrames	platformer	1	bts
@@ -218,7 +218,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	1a369dd5	2097152	Donkey Kong 5 - The Journey of Over Time and Space (Taiwan) (En)	Taiwan							
 	1a631bab	1048576	Pachinko Hisshou Guide - Data no Ousama (Japan) (GB Compatible)	Japan		GB Compatible	1999	Boss Communications	board		bts
 	1a6fe765	1048576	Jieba Tianwang 4 (Taiwan)	Taiwan							
-	1a719ead	262144	Thunder Blast Man (Europe) (Sachen)	Europe		Sachen		Sachen	platformer	1	
+	1a719ead	262144	Thunder Blast Man (Europe) (Sachen)	Europe		Sachen		Sachen	platformer	1	ts
 	1aab415d	1048576	Checkmate (Japan) (En,Ja) (GB Compatible)	Japan		GB Compatible		Altron	board	1	bts
 	1abcedbe	1048576	Burger Burger Pocket - Hamburger Simulation (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Gaps	simulation		bts
 	1ac625da	1048576	Game & Watch Gallery 3 (USA, Europe) (SGB Enhanced) (GB Compatible)	USA,Europe		SGB Enhanced|GB Compatible		Nintendo		2	bts
@@ -322,15 +322,15 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	256d166f	2097152	Powerpuff Girls, The - L'Affreux Mojo Jojo (France)	France				Bam Entertainment	platformer	1	bts
 	257d9201	262144	Tamarindo's Freaking Dinner DX (World)	World							
 	25a857af	2097152	Shaolin Shisan Gun - Ying Xiong Jiu Zhu (Taiwan) (Zh)	Taiwan							
-	25b480c3	1048576	Geheimnis der Happy Hippo-Insel, Das (Germany)	Germany				JoWood Produtions	platformer	1	ts
+	25b480c3	1048576	Geheimnis der Happy Hippo-Insel, Das (Germany)	Germany				JoWood Produtions	platformer	1	bts
 	25ba9231	4194304	Grand Theft Auto (Europe) (En,Fr,De,Es,It) (GB Compatible)	Europe		GB Compatible	1999	Take 2 Interactive	racing	1	bts
 	25efa1d7	1048576	Kanji de Puzzle (Japan) (GB Compatible)	Japan		GB Compatible	2000	MTO Co	puzzle		bts
 	260eed04	524288	Trouballs (USA)	USA			2001	Capcom	puzzle	1	bts
 	2611fa3d	1048576	Pro Pool (USA) (En,Fr,De)	USA				Codemasters	sports	1	bts
 	2612f8c4	1048576	Woody Woodpecker (Europe) (En,Fr,De,Es,It)	Europe			2001	Nintendo	platformer	1	bts
 	2648ce84	2097152	Delia - The Traveling Witch (World) (v2.0) (SGB Enhanced) (GB Compatible)	World	v2.0	SGB Enhanced|GB Compatible					
-	26589b79	524288	Pocket Bowling (Japan) (En) (GB Compatible)	Japan		GB Compatible	1998	Jaleco	sports	2	
-	267b5253	262144	Loppi Puzzle Magazine - Hirameku Puzzle Soukangou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		ts
+	26589b79	524288	Pocket Bowling (Japan) (En) (GB Compatible)	Japan		GB Compatible	1998	Jaleco	sports	2	bts
+	267b5253	262144	Loppi Puzzle Magazine - Hirameku Puzzle Soukangou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		bts
 	269f0852	4194304	Tomb Raider (Taiwan)	Taiwan				Eidos Interactive	action	1	
 	26d3fe7a	262144	Daisu-ki (World) (v1.2)	World	v1.2						
 	26f8e1a0	4194304	Cannon Fodder (USA) (En,Fr,De,Es,It)	USA			2000	Codemasters	strategy	1	bts
@@ -342,8 +342,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	27632f4f	1048576	Jimmy White's Cueball (Europe)	Europe			2000	Virgin	sports		bts
 	276ecaae	2097152	Dinosaur (USA)	USA			2000	Digital Eclipse	adventure	1	bts
 	279be0cc	2097152	Chaoji Jiqiren Dazhan X - Super Robot War X (Taiwan)	Taiwan							
-	27a53965	1048576	Hole in One Golf (USA) (Rumble Version) (SGB Enhanced) (GB Compatible)	USA		Rumble Version|SGB Enhanced|GB Compatible		Natsume	sports		
-	27ab2187	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP		Success	puzzle		ts
+	27a53965	1048576	Hole in One Golf (USA) (Rumble Version) (SGB Enhanced) (GB Compatible)	USA		Rumble Version|SGB Enhanced|GB Compatible		Natsume	sports		bts
+	27ab2187	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP		Success	puzzle		bts
 	27b87354	262144	Gods of the Universe (World)	World							
 	280937cc	262144	Cat Boy's Stellar Journey (World) (GB Compatible)	World		GB Compatible					
 	28114b89	65536	Where's My Cake (World) (GB Compatible)	World		GB Compatible					
@@ -374,7 +374,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2a86d386	524288	Auto Zone (World)	World							
 	2ac77c5a	1048576	Pocket GT (Japan)	Japan			1999	Interplay	racing	2	bts
 	2b2acb79	524288	Emo Dao (Taiwan)	Taiwan							
-	2b2d9868	131072	Space Invasion (Europe)	Europe			2001	Rocket Games	shooter	1	
+	2b2d9868	131072	Space Invasion (Europe)	Europe			2001	Rocket Games	shooter	1	ts
 	2b7abba4	2097152	Macross 7 - Ginga no Heart o Furuwasero!! (Japan)	Japan			2000	Epoch	shooter	1	bts
 	2bb01aad	1048576	Daikatana GB (Japan) (NP)	Japan		NP	2001	Kemco	rpg	1	bts
 	2bcb5f78	4194304	Dungeon Savior (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2000	J-Wing	rpg		bts
@@ -382,7 +382,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2c0d43a9	2097152	Spider-Man 3 - Movie Version (USA)	USA							
 	2c27c61f	2097152	Tony Hawk's Pro Skater 2 (USA, Europe)	USA,Europe				Activision	sports	1	bts
 	2c3d5cbf	262144	What's Updog (World) (GB Compatible)	World		GB Compatible	2022				
-	2c428a87	4194304	Dragon Quest Monsters 2 - Maruta no Fushigina Kagi - Ruka no Tabidachi (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2001	Enix	rpg	2	
+	2c428a87	4194304	Dragon Quest Monsters 2 - Maruta no Fushigina Kagi - Ruka no Tabidachi (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2001	Enix	rpg	2	bts
 	2c4c2a5f	262144	Sesame Street - The Adventures of Elmo in Grouchland (USA) (GB Compatible)	USA		GB Compatible	1999	NewKidCo	platformer	1	bts
 	2c6bdcfa	1048576	Hexcite (Europe) (En,Fr,De) (Proto) (SGB Enhanced) (GB Compatible)	Europe		Proto|SGB Enhanced|GB Compatible		Ubisoft	puzzle	2	
 	2c922ed6	4194304	Quan Ba Tianxia (Taiwan)	Taiwan							
@@ -443,7 +443,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	31ce3f27	2097152	Silent Hill 2 - 20th Anniversary Demake (World) (Proto) (GB Compatible)	World		Proto|GB Compatible	2021				
 	31f14d99	2097152	Mingzhu Koudai Guaishou 2 (Taiwan)	Taiwan							
 	3204b92c	4194304	Jim Henson's Muppets (Europe) (En,Fr,De,Es,It,Nl,Sv) (GB Compatible)	Europe		GB Compatible	2000	Take 2 Interactive	platformer	1	bts
-	3207b7d9	262144	Hang Time Basketball (Europe)	Europe			2001	Rocket Games	sports		
+	3207b7d9	262144	Hang Time Basketball (Europe)	Europe			2001	Rocket Games	sports		ts
 	32083abd	1048576	EuroSport Pro Champ Fishing (Europe) (Proto) (GB Compatible)	Europe		Proto|GB Compatible					
 	32158e04	4194304	Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (World) (Es) (Early Days Collection) (SGB Enhanced) (GB Compatible)	World		Early Days Collection|SGB Enhanced|GB Compatible					
 	322c3816	2097152	Xiao Taiji - Shenhua Lixian (Taiwan)	Taiwan							
@@ -510,7 +510,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	38273bdd	524288	Golf de Ohasuta (Japan) (GB Compatible)	Japan		GB Compatible	1999	Natsume	sports		bts
 	38282614	262144	Zork + Harris (World) (v0.0.1.0) (Proto)	World	v0.0.1.0	Proto					
 	388c6760	1048576	Taito Memorial - Bubble Bobble (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2000	Metro 3D	platformer	1	bts
-	389cf56f	131072	Pocket Color Block (Japan) (En) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Crave Entertainment	action	2	
+	389cf56f	131072	Pocket Color Block (Japan) (En) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Crave Entertainment	action	2	bts
 	38b022be	1048576	Roadsters (USA) (En,Fr,De,Es,It,Nl) (GB Compatible)	USA		GB Compatible	2000	Titus	racing		bts
 	38c11949	4194304	Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck (World) (Ja) (Early Days Collection)	World		Early Days Collection					
 	38ce3f76	2097152	Tom and Jerry in - Mouse Attacks! (USA)	USA			2000	NewKidCo	platformer	1	bts
@@ -621,7 +621,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	44767443	1048576	Kawaii Pet Shop Monogatari (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Taito	rpg		bts
 	4476e79f	1048576	Diva Starz (Europe)	Europe			2001	Universal	education	4	bts
 	44a9ddfb	1048576	Samurai Kid (Japan)	Japan			2001	Koei	action	1	bts
-	44d30b7a	1048576	SWiV (Europe) (En,Fr,De,Es,It)	Europe			2001	Codemasters	shooter	1	b
+	44d30b7a	1048576	SWiV (Europe) (En,Fr,De,Es,It)	Europe			2001	Codemasters	shooter	1	bts
 	44deeab3	524288	Capybara Village (World) (v1.0) (Proto) (Cozy Spring Jam)	World	v1.0	Proto|Cozy Spring Jam					
 	44fcdab6	4194304	Yu-Gi-Oh! Duel Monsters 4 - Combat de Grand Duelliste - Deck Kaiba (World) (Fr) (v1.1) (Early Days Collection)	World	v1.1	Early Days Collection					
 	4523376e	2097152	Pokemon Trading Card Game (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)	Europe		SGB Enhanced|GB Compatible	2000	Nintendo	board	1	bts
@@ -701,7 +701,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	4be4a8ed	4194304	Tokimeki Memorial Pocket - Culture Hen - Komorebi no Melody (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Konami	simulation		bts
 	4be9b159	1048576	Sweet Ange (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Koei	strategy		bts
 	4c184ce3	2097152	Pokemon - Versione Oro (Italy) (SGB Enhanced) (GB Compatible)	Italy		SGB Enhanced|GB Compatible		Nintendo	rpg	1	bts
-	4c1ececb	1048576	Midway Presents Arcade Hits - Joust & Defender (USA, Europe) (GB Compatible)	USA,Europe		GB Compatible		Midway		2	
+	4c1ececb	1048576	Midway Presents Arcade Hits - Joust & Defender (USA, Europe) (GB Compatible)	USA,Europe		GB Compatible		Midway		2	b
 	4c6c9eaf	1048576	Rockman DX8 (China) (En)	China							
 	4c7258d9	1048576	Kaitei Densetsu!! Treasure World (Japan) (GB Compatible)	Japan		GB Compatible	2000	Dazz	strategy	1	bts
 	4c76d4d8	2097152	2003 Koudai Guaishou - Lanbaoshi (Taiwan)	Taiwan							
@@ -766,7 +766,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	524478d4	1048576	Pocket Monsters Kin (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Nintendo	rpg	1	bts
 	52cf7153	524288	Don't Forget About Me (World) (GB Compatible)	World		GB Compatible					
 	52efcc35	262144	Ghost Town (World)	World							
-	52f51cb5	1048576	Super Breakout (USA) (GB Compatible)	USA		GB Compatible	1998	Majesco	action	2	
+	52f51cb5	1048576	Super Breakout (USA) (GB Compatible)	USA		GB Compatible	1998	Majesco	action	2	bts
 	530705a1	2097152	Zoids - Shirogane no Juukishin Liger Zero (Japan)	Japan			2001	Tomy	rpg		bts
 	53155e60	1048576	Bugs Bunny in - Crazy Castle 4 (Europe)	Europe			2000	Kemco	strategy	1	bts
 	53156d4d	1048576	Heroes of Might and Magic II (USA) (En,Fr,De)	USA			2000	The 3DO Company	strategy	1	bts
@@ -836,7 +836,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	597f4957	2097152	Brookwood Pocket Tactics (World) (GB Compatible)	World		GB Compatible					
 	59822b31	524288	Luke Yingxiong 2 - Zook Hero 2 (Taiwan)	Taiwan							
 	599132ec	2097152	Silent Hill 2 - 20th Anniversary Demake (World) (Proto) (GB Compatible)	World		Proto|GB Compatible	2021				
-	599c867d	262144	Race Time (Europe)	Europe			2001	Rocket Games	racing		
+	599c867d	262144	Race Time (Europe)	Europe			2001	Rocket Games	racing		ts
 	59beb372	1048576	Beatmania GB 2 - Gotcha Mix (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Konami	music	1	bts
 	59f67529	1048576	Mr. Nutz (USA) (En,Fr,Es)	USA			1999	Infogrames	platformer	1	bts
 	5a0b7c72	1048576	European Super League (Europe) (En,Fr,De,Es,It)	Europe			2001	Virgin	sports	1	bts
@@ -845,7 +845,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	5a5453f6	262144	Gridtrap (World)	World							
 	5a83dfc4	1048576	Spider-Man (Japan)	Japan			2001	Activision	platformer	1	bts
 	5a9b9ae6	2097152	Bomberman Quest (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)	Europe		SGB Enhanced|GB Compatible	1999	Electro Brain Corp.	rpg	2	bts
-	5acea4a9	1048576	Qix Adventure (Japan)	Japan			1999	Nintendo	puzzle	1	b
+	5acea4a9	1048576	Qix Adventure (Japan)	Japan			1999	Nintendo	puzzle	1	bts
 	5ad815ee	4194304	Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Deck di Kaiba (World) (It) (Early Days Collection)	World		Early Days Collection					
 	5b4507d9	1048576	Daffy Duck - Subette Koron de Oogane Mochi (Japan) (GB Compatible)	Japan		GB Compatible	2000	Sunsoft	platformer	1	bts
 	5b72bab5	4194304	Yu-Gi-Oh! - Duel des Tenebres (France)	France			2002	Konami	board	2	bts
@@ -909,7 +909,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6215c5b3	1048576	Wetrix GB (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Infogrames	puzzle	1	bts
 	622690da	2097152	Pooh and Tigger's Hunny Safari (USA)	USA			2001	Electronic Arts	platformer	1	bts
 	623c1516	4194304	Cross Hunter - Treasure Hunter Version (Japan)	Japan			2001	Game Village	rpg	1	bts
-	626dfadb	1048576	Worms Armageddon (World) (Limited Run Games)	World		Limited Run Games					
+	626dfadb	1048576	Worms Armageddon (World) (Limited Run Games)	World		Limited Run Games					b
 	626f978f	1048576	Equestriad 2001 (Europe) (Proto)	Europe		Proto					
 	62b5a15f	32768	Paku Paku GB (World) (GB Compatible)	World		GB Compatible					
 	62bbae83	1048576	Super Mario Bros. Deluxe (Europe) (Rev 2)	Europe	Rev 2			Nintendo	platformer	2	bts
@@ -928,7 +928,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6467fba0	1048576	Roi Lion, Le - La Formidable Aventure de Simba (France)	France			2001	Activision	platformer	2	bts
 	6471622c	1048576	DryMouth (USA)	USA							
 	64921bb1	1048576	Swordbird Song - The Iron Owl Tower (World) (v3.1) (GB Compatible)	World	v3.1	GB Compatible					
-	649e8d97	4194304	Dragon Quest Monsters 2 - Maruta no Fushigina Kagi - Ruka no Tabidachi (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)	Japan	Rev 1	SGB Enhanced|GB Compatible		Enix	rpg	2	
+	649e8d97	4194304	Dragon Quest Monsters 2 - Maruta no Fushigina Kagi - Ruka no Tabidachi (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)	Japan	Rev 1	SGB Enhanced|GB Compatible		Enix	rpg	2	bts
 	64b479fa	262144	Shougi 3 (Japan) (GB Compatible)	Japan		GB Compatible	2001	Pony Canyon	board		bts
 	64db799a	2097152	Super Fighters S (Taiwan) (GB Compatible)	Taiwan		GB Compatible					
 	6555b740	1048576	Sanrio Timenet - Kako Hen (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)	Japan	Rev 1	SGB Enhanced|GB Compatible		Imagineer	rpg		bts
@@ -962,19 +962,19 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	67f5a155	1048576	Lee Carvallo's Putting Challenge II (World) (v1.1) (GB Compatible)	World	v1.1	GB Compatible					
 	6830b7af	1048576	Who Wants to Be a Millionaire - 2nd Edition (USA)	USA			2000	THQ	puzzle		bts
 	6832f38a	1048576	Tintin au Tibet (Europe) (En,Fr,De,Es,It,Nl,Sv)	Europe			2001	Infogrames	platformer	1	bts
-	6833923d	524288	Super Breakout (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)	Europe		GB Compatible		Majesco	action	2	
+	6833923d	524288	Super Breakout (Europe) (En,Fr,De,Es,It,Nl) (GB Compatible)	Europe		GB Compatible		Majesco	action	2	bts
 	683752a0	1048576	Tasmanian Devil - Munching Madness (Europe) (En,Fr,De,Es,It) (GB Compatible)	Europe		GB Compatible	1999	Sunsoft	platformer	1	bts
 	685cafcc	1048576	Hugo - Black Diamond Fever (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)	Europe			2001	ITE Media	platformer	1	bts
 	685e76df	2097152	Digimon Crystal II (USA)	USA							
 	68610203	2097152	Grand Theft Auto 2 (USA)	USA			2000	Rockstar Games	racing	1	bts
-	68ba18d7	4194304	Dragon Quest Monsters 2 - Maruta no Fushigina Kagi - Iru no Bouken (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2001	Enix	rpg	2	
+	68ba18d7	4194304	Dragon Quest Monsters 2 - Maruta no Fushigina Kagi - Iru no Bouken (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2001	Enix	rpg	2	bts
 	68ceec9c	262144	Xzap (World)	World							
-	6908f4af	524288	ATV Racing & Karate Joe (Europe)	Europe			2001	Rocket Games			
+	6908f4af	524288	ATV Racing & Karate Joe (Europe)	Europe			2001	Rocket Games			ts
 	690c0373	1048576	LEGO Alpha Team (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)	Europe			2000	Lego Media	action	1	bts
 	6910ff3a	1048576	Koushien Pocket (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Magical Company LTD	simulation		bts
 	692d6794	1048576	Daikaijuu Monogatari - The Miracle of the Zone II (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Hudson			bts
 	6935fea1	1048576	Game Boy Gallery 3 (Australia) (SGB Enhanced) (GB Compatible)	Australia		SGB Enhanced|GB Compatible		Nintendo		1	bts
-	693f50da	4194304	Austin Powers - Welcome to My Underground Lair! (Europe) (En,Fr,De,Es,It)	Europe				Take 2 Interactive	platformer	2	
+	693f50da	4194304	Austin Powers - Welcome to My Underground Lair! (Europe) (En,Fr,De,Es,It)	Europe				Take 2 Interactive	platformer	2	bts
 	69483f81	524288	Pacifist, The (World) (GB Showdown) (GB Compatible)	World		GB Showdown|GB Compatible					
 	698d7be4	1048576	Looney Tunes - Twouble! (USA) (En,Fr,Es) (GB Compatible)	USA		GB Compatible	1998	Infogrames	platformer	1	bts
 	69989152	524288	Tetris DX (World) (SGB Enhanced) (GB Compatible)	World		SGB Enhanced|GB Compatible		Nintendo	puzzle	2	bts
@@ -984,7 +984,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	69e35940	32768	Mega Memory Card (USA) (GB Compatible)	USA		GB Compatible					
 	69f08c89	1048576	K.O. - The Pro Boxing (Japan)	Japan			2000	Altron	sports		bts
 	6a0c272d	1048576	Taito Memorial - Chase H.Q. - Secret Police (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2000	Metro 3D	racing	2	bts
-	6a184c55	524288	Space Invasion & Karate Joe (Europe)	Europe			2001	Rocket Games			
+	6a184c55	524288	Space Invasion & Karate Joe (Europe)	Europe			2001	Rocket Games			ts
 	6a2666aa	1048576	Frogger 2 (USA)	USA				Majesco	action	1	bts
 	6a29b9d8	4194304	Medarot 4 - Kuwagata Version (Japan)	Japan			2001	Imagineer	rpg	1	bts
 	6a5c73ff	4194304	Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (World) (Early Days Collection) (SGB Enhanced) (GB Compatible)	World		Early Days Collection|SGB Enhanced|GB Compatible					
@@ -1090,10 +1090,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	7348bb32	524288	Opossum Country (World) (GB Compatible)	World		GB Compatible					
 	7361d6bc	1048576	Tweety's High-Flying Adventure (Europe) (En,Fr,De)	Europe			2000	Kemco	platformer	2	bts
 	73762d53	262144	Heebie Jeebies (World)	World							
-	7384cfcc	4194304	Infinity (World) (v1.1) (Incube8 Games)	World	v1.1	Incube8 Games					
+	7384cfcc	4194304	Infinity (World) (v1.1) (Incube8 Games)	World	v1.1	Incube8 Games					bts
 	73ed3042	1048576	Puzzle de Shoubuyo! - Wootama-chan (Japan) (GB Compatible)	Japan		GB Compatible	2000	Naxat Soft	puzzle		bts
 	73f4f6da	1048576	Jay und die Spielzeugdiebe (Germany)	Germany					platformer		bts
-	744561f3	1048576	MTV Sports - Skateboarding Featuring Andy MacDonald (USA, Europe)	USA,Europe				THQ	sports	1	
+	744561f3	1048576	MTV Sports - Skateboarding Featuring Andy MacDonald (USA, Europe)	USA,Europe				THQ	sports	1	bts
 	7455782e	262144	Harbour Attack (World)	World							
 	746936c6	1048576	Barbie - Ocean Discovery (USA) (GB Compatible)	USA		GB Compatible	1999	Mattel Electronics	action	1	bts
 	748564ae	1048576	NBA Pro 99 (Europe) (SGB Enhanced) (GB Compatible)	Europe		SGB Enhanced|GB Compatible		Konami	sports		bts
@@ -1118,7 +1118,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	776fc18e	524288	What Friends Are For (World) (v2.0) (GB Compatible)	World	v2.0	GB Compatible					
 	77a4dc63	1048576	Rescue Heroes - Fire Frenzy (USA)	USA			2001	Mattel	action	1	bts
 	77b8b43b	524288	Dork's Dilemma (World)	World							
-	77bee0c7	2097152	Tyrannosaurus Tex (World) (Piko Interactive)	World		Piko Interactive					
+	77bee0c7	2097152	Tyrannosaurus Tex (World) (Piko Interactive)	World		Piko Interactive					b
 	77d7e5b7	1048576	Hollywood Pinball (Japan) (GB Compatible)	Japan		GB Compatible	1999	Take 2 Interactive	arcade		bts
 	77e13dbe	1048576	Kaept'n Blaubaer - Die verrueckte Schatzsuche (Germany)	Germany					puzzle		bts
 	77f76ebc	1048576	Hyper Olympic Series - Track & Field GB (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Konami	sports		bts
@@ -1135,9 +1135,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	78f9a1b1	524288	Egg (World)	World							
 	795a9992	1048576	TG Rally 2 (United Kingdom)	United Kingdom			2000	Kemco	racing	2	bts
 	7967320e	2097152	Elie no Atelier GB (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2000	Imagineer	rpg	1	bts
-	7987d5cd	262144	ATV Racing (Europe)	Europe			2001	Datel	racing		
+	7987d5cd	262144	ATV Racing (Europe)	Europe			2001	Datel	racing		ts
 	79a35284	524288	Puzzle Bobble 4 (Japan) (GB Compatible)	Japan		GB Compatible	2000	Taito	puzzle	2	bts
-	79a417db	2097152	Powerpuff Girls, The - Panique a Townsville (France)	France				Bam Entertainment	fighting	1	
+	79a417db	2097152	Powerpuff Girls, The - Panique a Townsville (France)	France				Bam Entertainment	fighting	1	bts
 	79ceef4e	2097152	Hamster Club - Oshiema Chuu (Japan)	Japan			2001	Jorudan			bts
 	79ea53f4	2097152	Shin Megami Tensei Devil Children - Shiro no Sho (Japan) (Rev 1) (Proto)	Japan	Rev 1	Proto		Atlus	rpg	1	
 	7a1c9a9f	262144	Downer (World) (GB Compatible)	World		GB Compatible					
@@ -1194,7 +1194,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	800efb3d	1048576	Tiny Toon Adventures - Buster Saves the Day (USA)	USA			2001	Conspiracy Entertainment	platformer	1	bts
 	803a56ae	4194304	Yu-Gi-Oh! - Dark Duel Stories (USA)	USA			2002	Konami	board	2	bts
 	803d5d57	1048576	International Track & Field (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	2000	Konami	sports	2	bts
-	80444a86	2097152	Golf Daisuki! (Japan) (En) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Kindle Imagine Develop	sports		
+	80444a86	2097152	Golf Daisuki! (Japan) (En) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Kindle Imagine Develop	sports		bts
 	8059e009	2097152	Feng Kuang A Gei III - Chaoji Zhadan Ren (Taiwan)	Taiwan							
 	8067298a	2097152	Tynesoft Commodore 16 Classics (World)	World							
 	806d493a	524288	Pierrot a la Mode (World) (v1.3)	World	v1.3						
@@ -1281,7 +1281,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	88198db7	2097152	Yu-Gi-Oh! - Monster Capsule GB (World) (Early Days Collection) (SGB Enhanced) (GB Compatible)	World		Early Days Collection|SGB Enhanced|GB Compatible					
 	8874acd4	1048576	Bibi und Tina - Fohlen Felix in Gefahr (Germany)	Germany							bts
 	88bb855c	524288	Fillo - Crystal Version (World)	World							
-	88ce5c13	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP		Success	puzzle		ts
+	88ce5c13	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Soukangou (Japan) (Rev 1) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	SGB Enhanced, GB Compatible|NP		Success	puzzle		bts
 	89140949	1048576	Honkaku Taisen Shougi Ayumu (Japan) (GB Compatible)	Japan		GB Compatible	2000	Culture Brain	board	1	bts
 	894d88f2	2097152	Power Pro Kun Pocket (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)	Japan	Rev 1	SGB Enhanced|GB Compatible	1999	Konami	sports		bts
 	898151c9	1048576	Croc - 25th Anniversary Edition (World) (v1.2) (ModRetro Chromatic)	World	v1.2	ModRetro Chromatic					
@@ -1374,7 +1374,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	9507e5d3	524288	Shuma Baolong - Koudai Ban (Taiwan)	Taiwan							
 	952b0028	262144	PaZeek (USA) (Proto)	USA		Proto					
 	952b94e5	1048576	All Star Tennis 2000 (Europe) (AZTP) (GB Compatible)	Europe		AZTP|GB Compatible	1999	Ubisoft	sports	2	bts
-	95310c8b	1048576	Taisen Tsume Shougi (Japan) (NP) (GB Compatible)	Japan		NP|GB Compatible	2000	Athena	board		ts
+	95310c8b	1048576	Taisen Tsume Shougi (Japan) (NP) (GB Compatible)	Japan		NP|GB Compatible	2000	Athena	board		bts
 	955bc6ad	2097152	Guiwu Zhe 2 (Taiwan)	Taiwan							
 	9562e7e8	2097152	Cruis'n Exotica (USA)	USA			2000	Midway	racing	1	bts
 	956f1e5d	524288	Hunt the Gwumbus (World) (v2.1)	World	v2.1						
@@ -1390,7 +1390,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	96b1ceec	2097152	RunieStory (World) (GB Showdown)	World		GB Showdown					
 	96b929e8	1048576	Gifty (Germany) (En) (Rev 1) (Proto)	Germany	Rev 1	Proto					
 	96c9db95	2097152	Pokemon - Silberne Edition (Germany) (SGB Enhanced) (GB Compatible)	Germany		SGB Enhanced|GB Compatible		Nintendo	rpg	1	bts
-	96d2774e	4194304	Shantae (World) (Limited Run Games)	World		Limited Run Games					
+	96d2774e	4194304	Shantae (World) (Limited Run Games)	World		Limited Run Games					bts
 	96efbfb9	1048576	Smickeonn - The Game Boy Adventure (World)	World							
 	97280455	1048576	Capcom vs SNK - Millennium Fight 2001 (Taiwan) (En)	Taiwan							
 	973d38a8	2097152	2003 Crash II Advance (USA)	USA							
@@ -1462,7 +1462,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	9fdd01f6	262144	Cavelon (World)	World							
 	9fec297e	1048576	Little Mermaid II, The - Pinball Frenzy (Europe) (En,Fr,De,Es,It)	Europe				Nintendo	arcade	1	bts
 	a060e59f	131072	KnockOut (World)	World							
-	a07b6e79	524288	ATV Racing & Karate Joe (Europe)	Europe			2001	Rocket Games			
+	a07b6e79	524288	ATV Racing & Karate Joe (Europe)	Europe			2001	Rocket Games			ts
 	a07da702	1048576	Return of the Ninja (USA)	USA			2001	Natsume	action	1	bts
 	a089c656	1048576	Bomberman Quest (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	1999	Electro Brain Corp.	rpg	2	bts
 	a0d61cc8	524288	Pierrot a la Mode (World) (v1.2)	World	v1.2						
@@ -1473,7 +1473,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	a0f66d87	1048576	Classic Bubble Bobble (Europe) (SGB Enhanced) (GB Compatible)	Europe		SGB Enhanced|GB Compatible		Metro 3D	platformer	1	bts
 	a111704f	2097152	Powerpuff Girls, The - Bad Mojo Jojo (USA) (Rev 2)	USA	Rev 2		2000	Bam Entertainment	platformer	1	bts
 	a132417d	2097152	Mario Golf (Europe)	Europe			1999	Nintendo	sports	2	bts
-	a1361642	4194304	Hunter x Hunter - Hunter no Keifu (Japan)	Japan			2000	Konami	strategy		b
+	a1361642	4194304	Hunter x Hunter - Hunter no Keifu (Japan)	Japan			2000	Konami	strategy		bts
 	a13cf42e	524288	Suzuki Alstare Extreme Racing (USA) (Proto)	USA		Proto		Ubisoft	racing		
 	a262269f	1048576	Katou Hifumi Kudan - Shougi Kyoushitsu (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Culture Brain	board		bts
 	a2c4f7b3	2097152	Tezhong Budui 2 - Jidi (Taiwan)	Taiwan							
@@ -1527,7 +1527,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	a7b09e70	1048576	Zook Z (USA)	USA							
 	a7b59d7b	1048576	Grimace's Birthday (World) (v1.6)	World	v1.6						
 	a7faaccf	1048576	Spider-Man 2 - The Sinister Six (USA, Europe)	USA,Europe				Activision	platformer	1	bts
-	a80eeead	1048576	Soreike! Anpanman - Fushigina Nikoniko Album (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Tamsoft	rpg		
+	a80eeead	1048576	Soreike! Anpanman - Fushigina Nikoniko Album (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Tamsoft	rpg		bts
 	a8397183	1048576	Dogz (USA)	USA			1999	Saffire	simulation	1	bts
 	a856c066	1048576	Ronaldo V-Football (Europe) (En,Fr,De,Es,It,Nl,Pt) (GB Compatible)	Europe		GB Compatible		GT Interactive	sports		bts
 	a8628f7a	1048576	Tonic Trouble (Europe) (En,Fr,De,Es,It,Nl)	Europe			2000	Ubisoft	platformer	1	bts
@@ -1562,10 +1562,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ab41a9ef	1048576	Grimace's Birthday (World) (v1.3)	World	v1.3						
 	ab5738a1	1048576	Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	1998	Natsume	simulation	2	bts
 	ab7d2082	32768	GB-Wordyl - Catalan (World) (Ca) (v1.0.3) (SGB Enhanced) (GB Compatible)	World	v1.0.3	SGB Enhanced|GB Compatible					
-	ab8b25d8	1048576	Survival Kids 2 - Dasshutsu!! Futago-jima! (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2000	Konami	rpg		
+	ab8b25d8	1048576	Survival Kids 2 - Dasshutsu!! Futago-jima! (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	2000	Konami	rpg		bts
 	ab8c3a31	1048576	Rip-Tide Racer (Europe) (En,Fr,De,Es,It) (GB Compatible)	Europe		GB Compatible	2000	Cryo Interactive	racing		bts
 	aba1f99a	1048576	Game Boy Camera Gallery - Mystery Show (World) (v1.4) (Digital) (GB Compatible)	World	v1.4	Digital|GB Compatible					
-	aba42b78	4194304	Austin Powers - Welcome to My Underground Lair! (USA)	USA			2000	Take 2 Interactive	platformer	2	
+	aba42b78	4194304	Austin Powers - Welcome to My Underground Lair! (USA)	USA			2000	Take 2 Interactive	platformer	2	bts
 	abb154db	524288	Dusky Dungeon (World) (v0.2.0) (Proto) (GB Compatible)	World	v0.2.0	Proto|GB Compatible					
 	abd59939	4194304	Hamster Monogatari GB + Magi Ham no Mahou Shoujo (Japan)	Japan			2002	Culture Brain			bts
 	abd8ceae	1048576	Holy Magic Century (Europe) (En,Fr,De) (SGB Enhanced) (GB Compatible)	Europe		SGB Enhanced|GB Compatible	1999	Sunsoft	action	1	bts
@@ -1594,7 +1594,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	aeca7189	4194304	Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Kaiba Deck (World) (Early Days Collection)	World		Early Days Collection					
 	af0c51b8	262144	Pocket Hanafuda (Japan)	Japan			1999	Bottom Up Interactive	board		bts
 	af13e718	262144	Tiny Grasshopper Goes Away (World) (En,Hu) (v1.4) (GB Compatible)	World	v1.4	GB Compatible					
-	af17b3eb	524288	Trip World DX (World) (Limited Run Games)	World		Limited Run Games					
+	af17b3eb	524288	Trip World DX (World) (Limited Run Games)	World		Limited Run Games					bts
 	af20c186	4194304	Castlevania - Demon Castle (World)	World							
 	af2b426e	1048576	Bomberman Selection (Korea)	Korea							bts
 	af367799	4194304	Yu-Gi-Oh! Duel Monsters 4 - Batalla del Gran Duelista - Deck de Kaiba (World) (Es) (v1.1) (Early Days Collection)	World	v1.1	Early Days Collection					
@@ -1685,8 +1685,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b85fd752	1048576	International Rally (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	2000	Konami	racing	2	bts
 	b8609d43	262144	Number Builder (World)	World							
 	b868e846	1048576	Keep the Balance (Europe) (En,Fr,De,Es,It)	Europe			2001	JoWood Produtions	puzzle	1	bts
-	b8a3ecdd	4194304	Xtreme Sports (World) (Limited Run Games)	World		Limited Run Games					
-	b8a54e29	262144	Karate Joe (Europe)	Europe			2001	Rocket Games	fighting		
+	b8a3ecdd	4194304	Xtreme Sports (World) (Limited Run Games)	World		Limited Run Games					b
+	b8a54e29	262144	Karate Joe (Europe)	Europe			2001	Rocket Games	fighting		ts
 	b8b1f8f8	1048576	Batman Beyond - Return of the Joker (Japan) (NP)	Japan		NP	2001	Ubisoft	action	1	bts
 	b8da7094	32768	Airaki! (World) (GB Compatible)	World		GB Compatible					
 	b8dd8409	524288	Lightseeker (World) (GB Compo 2023) (GB Compatible)	World		GB Compo 2023|GB Compatible					
@@ -1695,7 +1695,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b97a8cb8	1048576	Gifty (Germany) (En)	Germany							ts
 	b97c0bd9	1048576	Tom and Jerry (USA, Europe)	USA,Europe				Majesco	platformer	2	bts
 	b985f0d8	2097152	Monster Race 2 (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Koei	rpg	1	bts
-	b99beda2	262144	Full Time Soccer (Europe)	Europe			2001	Rocket Games	sports		
+	b99beda2	262144	Full Time Soccer (Europe)	Europe			2001	Rocket Games	sports		ts
 	b9e1f3b0	2097152	Hamster Paradise 2 (Japan) (Rev 1)	Japan	Rev 1		2000	Atlus	simulation	1	bts
 	b9fa3ce4	1048576	Nakayoshi Cooking Series 2 - Oishii Panya-san (Japan)	Japan			2001	MTO Co	strategy		bts
 	b9ffd78c	524288	Pokemon Jade (Taiwan) (Zh)	Taiwan							
@@ -1727,8 +1727,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	bd285d64	2097152	2003 Digimom Sapphii (Taiwan) (De)	Taiwan							
 	bd29ee6f	2097152	Moomin no Daibouken (Japan)	Japan			2000	Sunsoft	platformer	1	bts
 	bd2d1f8b	1048576	Woody Woodpecker (USA)	USA			2001	Nintendo	platformer	1	bts
-	bd366d22	1048576	Survival Kids 2 - Dasshutsu!! Futago-jima! (Japan) (Rev 1) (Possible Proto) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	Possible Proto|SGB Enhanced, GB Compatible|NP		Konami	rpg		
-	bd4c1065	524288	Space Invasion & Painter (Europe)	Europe			2001	Rocket Games			
+	bd366d22	1048576	Survival Kids 2 - Dasshutsu!! Futago-jima! (Japan) (Rev 1) (Possible Proto) (SGB Enhanced, GB Compatible) (NP)	Japan	Rev 1	Possible Proto|SGB Enhanced, GB Compatible|NP		Konami	rpg		bts
+	bd4c1065	524288	Space Invasion & Painter (Europe)	Europe			2001	Rocket Games			ts
 	bd65b109	2097152	Jaguar Mishin Sashi Senyou Soft - Kirby Family (Japan) (Proto)	Japan		Proto					
 	bd9ba639	1048576	Megami Tensei Gaiden - Last Bible (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Atlus	rpg		bts
 	bdae91e8	1048576	Hiryuu no Ken - Retsuden GB (Japan)	Japan			2000	Culture Brain	action		bts
@@ -1746,7 +1746,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	bf99f8cb	4194304	Austin Powers - Oh, Behave! (Europe) (En,Fr,De,Es,It)	Europe			2000	Take 2 Interactive	platformer	2	bts
 	c016bc79	1048576	Space Invaders X (Japan) (En) (GB Compatible)	Japan		GB Compatible	2000	Activision	shooter	2	bts
 	c01bbc48	2097152	Lord of the Rings, The - The Fellowship of the Ring (Taiwan) (En)	Taiwan							
-	c0287cf2	262144	Loppi Puzzle Magazine - Hirameku Puzzle Soukangou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		ts
+	c0287cf2	262144	Loppi Puzzle Magazine - Hirameku Puzzle Soukangou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		bts
 	c04539f8	4194304	Nakayoshi Cooking Series 5 - Cake o Tsukurou (Japan)	Japan			2002	MTO Co	strategy		bts
 	c07e9438	2097152	Dragon Ball Z - Les Guerriers Legendaires (France)	France			2002	Infogrames	rpg	1	bts
 	c07ebe70	1048576	Tech Deck Skateboarding (USA, Europe)	USA,Europe				Activision	sports	1	bts
@@ -1775,7 +1775,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c2bfe433	2097152	Super Mario Bros Mini (World) (v2.0.8) (GB Compatible)	World	v2.0.8	GB Compatible					
 	c2d789e7	4194304	Yu-Gi-Oh! Duel Monsters 4 - Batalla del Gran Duelista - Deck de Yugi (World) (Es) (Early Days Collection)	World		Early Days Collection					
 	c36941d3	131072	Skull Nightmare (World)	World							
-	c37d21d9	81920	GameShark Online (USA)	USA							
+	c37d21d9	81920	GameShark Online (USA)	USA							ts
 	c3a76413	1048576	Yurivania II - Josette's Quest (World) (v1.2)	World	v1.2						
 	c3cedaed	524288	Shuma Baobei - Hai Zhi Shen (Taiwan) (Zh)	Taiwan							
 	c424874e	2097152	Pocket GI Stable (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Konami	sports		bts
@@ -1858,7 +1858,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	cba2c784	2097152	Second Edition Harry Boy, The - The Secret of the Chamber of Secrets (USA)	USA							
 	cba6d2d4	2097152	Pokemon - Versione Argento (Italy) (SGB Enhanced) (GB Compatible)	Italy		SGB Enhanced|GB Compatible		Nintendo	rpg	1	bts
 	cbb336ed	1048576	Championship Motocross 2001 featuring Ricky Carmichael (USA, Europe)	USA,Europe				THQ	racing		bts
-	cbd14276	262144	Pocket Smash Out (Europe)	Europe			2001	Rocket Games	action		
+	cbd14276	262144	Pocket Smash Out (Europe)	Europe			2001	Rocket Games	action		ts
 	cc1fb2a9	262144	Sesame Street - Elmo's ABCs (USA) (GB Compatible)	USA		GB Compatible		NewKidCo	education		bts
 	cc777b98	1048576	Extreme Ghostbusters (Europe) (En,Fr,De,Es,It,Pt)	Europe				Dreamcatcher	platformer	1	bts
 	ccfdd63a	2097152	Qilongzhu Z3 (Taiwan)	Taiwan							
@@ -1906,7 +1906,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d1c48145	2097152	Dragon Ball Z Gedou 2005 (Taiwan)	Taiwan							
 	d1fc5295	262144	Boxing Master (World) (Proto) (GB Compatible)	World		Proto|GB Compatible					
 	d20dc670	1048576	Caterpillar Construction Zone (USA, Europe) (GB Compatible)	USA,Europe		GB Compatible		Mattel Electronics	simulation	1	bts
-	d23c6a75	1048576	Hunter x Hunter - Kindan no Hihou (Japan)	Japan			2001	Konami	action		bs
+	d23c6a75	1048576	Hunter x Hunter - Kindan no Hihou (Japan)	Japan			2001	Konami	action		bts
 	d24d6601	1048576	Dexter's Laboratory - Robot Rampage (USA, Europe)	USA,Europe				Bam Entertainment	platformer	1	bts
 	d24e592d	1048576	Super Robot Taisen - Link Battler (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	Banpresto	strategy		bts
 	d263d88d	2097152	Dragon Quest Monsters - Terry no Wonderland (Japan) (Rev 1) (SGB Enhanced) (GB Compatible)	Japan	Rev 1	SGB Enhanced|GB Compatible	1998	Eidos Interactive	rpg	1	bts
@@ -1928,12 +1928,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d4149106	524288	Mythri (USA) (Proto 2)	USA		Proto 2	2001				
 	d44c9806	524288	Super Donkey Kong 5 (Taiwan) (En) (Rumble Version)	Taiwan		Rumble Version					
 	d44d3596	1048576	Wizardry III - Diamond no Kishi (Japan) (En,Ja)	Japan			2001	ASCII Corporation	rpg		bts
-	d457cc6c	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		ts
+	d457cc6c	262144	Loppi Puzzle Magazine - Kangaeru Puzzle Dai-2-gou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Success	puzzle		bts
 	d45ac039	2097152	Pokemon - Versione Cristallo (Italy)	Italy				Nintendo	rpg	1	bts
 	d45cca53	4194304	Yu-Gi-Oh! Duel Monsters 4 - Combat de Grand Duelliste - Deck Yugi (World) (Fr) (v1.1) (Early Days Collection)	World	v1.1	Early Days Collection					
 	d47ae577	2097152	Minnie & Friends - Yume no Kuni o Sagashite (Japan)	Japan			2001	Hudson			bts
 	d47c0dcf	1048576	Ou Dorobou Jing - Angel Version (Japan) (SGB Enhanced) (GB Compatible)	Japan		SGB Enhanced|GB Compatible	1999	NCS Corporation	rpg		bts
-	d4c7f6df	1048576	Driver - You Are the Wheelman (USA) (En,Fr,De,Es,It)	USA			2000	Infogrames	racing	2	
+	d4c7f6df	1048576	Driver - You Are the Wheelman (USA) (En,Fr,De,Es,It)	USA			2000	Infogrames	racing	2	bts
 	d4c95ac0	262144	Bomb Runner 1-2 (World)	World							
 	d4d6243d	1048576	Konami GB Collection Vol.3 (Europe) (GB Compatible)	Europe		GB Compatible	2000	Konami		1	bts
 	d4df856f	262144	Mail Junkies World Port (United Kingdom) (v1.01)	United Kingdom	v1.01						
@@ -1951,7 +1951,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d5e845f4	4194304	Mickey's Racing Adventure (USA, Europe) (En,Fr,De,Es,It)	USA,Europe				Nintendo	racing	1	bts
 	d5f036ce	1048576	Ultimate Fighting Championship (USA)	USA			2000	Crave Entertainment	fighting	1	bts
 	d5fdf68a	1048576	WWF Attitude (USA, Europe)	USA,Europe				Acclaim	sports	2	bts
-	d6050f64	1048576	Koguru Guruguru - Guruguru to Nakayoshi (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Sting Entertainment			ts
+	d6050f64	1048576	Koguru Guruguru - Guruguru to Nakayoshi (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2001	Sting Entertainment			bts
 	d60e1c0a	4194304	Jankyuusei - Cosplay Paradise (Japan)	Japan			2001	Elf Corporation	board		bts
 	d6387eaa	1048576	Bugs Bunny - Crazy Castle 4 (Japan)	Japan			2000	Kemco	strategy	1	bts
 	d65c8ba1	2097152	Network Boukenki Bugsite - Alpha Version (Japan)	Japan			2001	Smilesoft	rpg		bts
@@ -1961,7 +1961,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d6abc1f8	4194304	Fish Files, The (Europe) (En,Fr,De,Es,It)	Europe			2001	Microïds	adventure	1	bts
 	d6c1c1ac	524288	Iron Cor - Stainless (World) (v2.0) (GB Compatible)	World	v2.0	GB Compatible					
 	d6f4ba0a	4194304	Yu-Gi-Oh! Duel Monsters II - Dark Duel Stories (World) (Fr) (Early Days Collection) (SGB Enhanced) (GB Compatible)	World		Early Days Collection|SGB Enhanced|GB Compatible					
-	d729db40	1048576	Qix Adventure (Europe)	Europe			2000	Nintendo	puzzle	1	b
+	d729db40	1048576	Qix Adventure (Europe)	Europe			2000	Nintendo	puzzle	1	bts
 	d731ded7	524288	NFL Blitz (USA, Europe) (GB Compatible)	USA,Europe		GB Compatible	1998	Midway	sports	1	bts
 	d746db41	262144	Astro Plumber (World)	World							
 	d760ccff	524288	Floracy (Europe) (Proto)	Europe		Proto	2000				
@@ -2045,7 +2045,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	defb3151	262144	Cave Hunter (World) (GB Compatible)	World		GB Compatible					
 	deff8dfb	1048576	All Star Tennis 2000 (Europe) (AZTX) (Proto) (GB Compatible)	Europe		AZTX|Proto|GB Compatible		Ubisoft	sports	2	bts
 	df19aa9f	1048576	Dark Winter Wander, A (World) (GB Compatible)	World		GB Compatible					
-	df445c4a	1048576	Return of the Ninja (World) (Limited Run Games)	World		Limited Run Games					
+	df445c4a	1048576	Return of the Ninja (World) (Limited Run Games)	World		Limited Run Games					bts
 	df50473f	1048576	Super Doll Licca-chan - Kisekae Daisakusen (Japan)	Japan			2000	Vial One			bts
 	df7c18bc	2097152	Wendy - Der Traum von Arizona (Germany)	Germany				Kiddinx	sports	1	bts
 	dfaa9338	4194304	Yu-Gi-Oh! Duel Monsters 4 - Battle of Great Duelist - Deck di Yugi (World) (It) (Early Days Collection)	World		Early Days Collection					
@@ -2055,7 +2055,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	e025067b	1048576	Batman - Chaos in Gotham (Europe) (En,Fr,De,Es,It,Nl)	Europe			2001	Ubisoft	platformer	1	bts
 	e0386f84	524288	Sutte Hakkun GB (Japan) (Proto) (SGB Enhanced) (GB Compatible)	Japan		Proto|SGB Enhanced|GB Compatible					
 	e044d080	131072	uCity (World) (v1.3)	World	v1.3						
-	e078d9f8	262144	Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2002	Success	puzzle		ts
+	e078d9f8	262144	Loppi Puzzle Magazine - Hirameku Puzzle Dai-3-gou (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP	2002	Success	puzzle		bts
 	e0a06018	2097152	Yakouchuu GB (Japan)	Japan				Athena	adventure		bts
 	e0b96256	262144	Stellar Wars (World)	World							
 	e0b9fd3b	1048576	Heroes of Might and Magic (Europe) (En,Fr,De)	Europe			2000	The 3DO Company	rpg	1	bts
@@ -2184,7 +2184,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ec4f9d49	524288	Musical Notes (World)	World			2023				
 	ec6278a3	1048576	X-Men - Mutant Academy (USA, Europe)	USA,Europe				Activision	fighting	2	bts
 	ec7dfdc1	2097152	Dragon Ball Z - Legendaere Superkaempfer (Germany)	Germany				Infogrames	rpg	1	bts
-	ec823cc1	131072	GB-Memory Multi Menu (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP					
+	ec823cc1	131072	GB-Memory Multi Menu (Japan) (SGB Enhanced, GB Compatible) (NP)	Japan		SGB Enhanced, GB Compatible|NP					ts
 	ec970863	2097152	Shikong Xing Shou (Taiwan)	Taiwan							
 	eceab84e	1048576	Lode Runner - Domudomu Dan no Yabou (Japan) (GB Compatible)	Japan		GB Compatible	2000	Xing Entertainment	puzzle		bts
 	ed52ceaf	1048576	Moorhuhn 2 - Die Jagd geht weiter (Germany)	Germany					shooter		bts
@@ -2209,7 +2209,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ef2cfd99	1048576	Gakkyuu Ou Yamazaki (Japan) (Rev 1) (GB Compatible)	Japan	Rev 1	GB Compatible	1999	Koei	rpg		bts
 	ef349515	1048576	Disco Elysium - Game Boy Edition (World) (Music) (GB Compatible)	World		Music|GB Compatible					
 	ef4bbb34	2097152	Hejin Zhuangbei II (Taiwan)	Taiwan							
-	ef503d50	4194304	Sakura Taisen GB - Geki Hanagumi Nyuutai! (Japan)	Japan			2000	Media Factory	adventure		
+	ef503d50	4194304	Sakura Taisen GB - Geki Hanagumi Nyuutai! (Japan)	Japan			2000	Media Factory	adventure		bts
 	ef6c39c8	262144	Booty (World)	World							
 	ef9f5bea	1048576	Warriors of Might and Magic (USA) (En,Fr,De)	USA			2000	The 3DO Company	rpg	1	bts
 	efad8b34	2097152	Zen-Nihon Shounen Soccer Taikai - Mezase Nihon Ichi! (Japan)	Japan			2001	Success	sports		bts
@@ -2259,12 +2259,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f39c8119	32768	Piecrust (World)	World							
 	f3c1c00c	524288	Pokemon Sapphire (Taiwan) (Zh)	Taiwan							
 	f3c20fbe	4194304	Fushigi no Dungeon - Fuurai no Shiren GB 2 - Sabaku no Majou (Japan) (BFWJ)	Japan		BFWJ		Chunsoft	rpg	1	bts
-	f40199c9	1048576	Midway Presents Arcade Hits - Moon Patrol & Spy Hunter (USA, Europe) (GB Compatible)	USA,Europe		GB Compatible		Midway		1	
+	f40199c9	1048576	Midway Presents Arcade Hits - Moon Patrol & Spy Hunter (USA, Europe) (GB Compatible)	USA,Europe		GB Compatible		Midway		1	b
 	f402797d	1048576	Croc 2 (World) (ModRetro Chromatic)	World		ModRetro Chromatic					
 	f41bb392	1048576	Daa! Daa! Daa! - Totsuzen Card de Battle de Uranai de! (Japan)	Japan			2000	Video System		1	bts
 	f427eee1	32768	Airaki! (World) (Digital) (GB Compatible)	World		Digital|GB Compatible					
 	f4609fe3	1048576	Dinosaur'us (Europe) (En,Fr,De,Es,It,Nl)	Europe				PFX Interactive	platformer		bts
-	f4801f21	262144	Painter (Europe)	Europe			2001	Rocket Games	puzzle		
+	f4801f21	262144	Painter (Europe)	Europe			2001	Rocket Games	puzzle		ts
 	f48824fe	1048576	Legend of Zelda, The - Link's Awakening DX (France) (SGB Enhanced) (GB Compatible)	France		SGB Enhanced|GB Compatible	1998	Nintendo	rpg	1	bts
 	f48e1643	1048576	Front Line - The Next Mission (Japan)	Japan			2001	Bam Entertainment	shooter	1	bts
 	f4d63a7e	2097152	Juedui Wuli (Taiwan)	Taiwan							
@@ -2394,7 +2394,7 @@ AH9E	7c7fdefc	1048576	Chase H.Q. - Secret Police (USA) (SGB Enhanced) (GB Compat
 AHYE	90ab047b	1048576	Super Mario Bros. Deluxe (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Nintendo	platformer	2	bts
 AIVE	dab7460c	1048576	Space Invaders (USA, Europe) (GB Compatible)	USA,Europe		GB Compatible		Activision	shooter	2	bts
 AJUE	f0f9abe6	1048576	Jeremy McGrath Supercross 2000 (USA, Europe)	USA,Europe				Acclaim	racing	1	bts
-AKVJ	cf647f4b	2097152	Pokemon Picross (Japan) (Proto) (SGB Enhanced) (GB Compatible)	Japan		Proto|SGB Enhanced|GB Compatible					
+AKVJ	cf647f4b	2097152	Pokemon Picross (Japan) (Proto) (SGB Enhanced) (GB Compatible)	Japan		Proto|SGB Enhanced|GB Compatible					bts
 AM7J	7243e258	524288	Cardcaptor Sakura - Itsumo Sakura-chan to Issho (Japan) (Rev 2) (GB Compatible)	Japan	Rev 2	GB Compatible	1999	MTO Co	adventure	1	bts
 AQCE	103e212d	524288	Ms. Pac-Man - Special Color Edition (USA) (SGB Enhanced) (GB Compatible)	USA		SGB Enhanced|GB Compatible	1999	Namco	action	1	bts
 ASXE	ef368f16	1048576	San Francisco Rush 2049 (USA, Europe)	USA,Europe				Midway	racing	1	bts
