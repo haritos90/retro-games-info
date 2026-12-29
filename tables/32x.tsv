@@ -1,7 +1,7 @@
 code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	029106f5	2097152	After Burner Complete (Europe)	Europe			1995	SEGA	shooter	1	bts
 	078371c1	2794984	Wolfenstein 3D (World) (Demo 1)	World		Demo 1					
-	0908e888	3145728	Virtua Racing Deluxe (Japan) (En)	Japan			1994	SEGA	racing	2	
+	0908e888	3145728	Virtua Racing Deluxe (Japan) (En)	Japan			1994	SEGA	racing	2	ts
 	0bc7018d	3145728	NFL Quarterback Club (World)	World				Acclaim	simulation	4	bts
 	0d6523a3	2097152	Motherbase (Europe)	Europe				SEGA	action	2	bts
 	14e5c575	3145728	Tempo (Japan, USA) (En)	Japan,USA				SEGA	action	1	bts
@@ -70,6 +70,6 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f4e9b846	2621440	Star Wars Arcade (Japan)	Japan			1994	SEGA	shooter	2	bts
 	f9126f15	3145728	Pitfall - The Mayan Adventure (USA)	USA			1995	Activision	platformer	1	bts
 	fb14a7c8	3145728	FIFA Soccer 96 (Europe) (En,Fr,De,Es,It,Sv)	Europe				Electronic Arts	sports	4	bts
-	fce4c8c7	2097152	Stellar Assault (Japan) (En)	Japan			1995	SEGA	shooter	2	
+	fce4c8c7	2097152	Stellar Assault (Japan) (En)	Japan			1995	SEGA	shooter	2	ts
 	fd07db46	4194304	xRick (World)	World							
 	ff795fdc	2097152	RBI Baseball '95 (USA)	USA			1995	Time Warner Interactive	sports	2	bts

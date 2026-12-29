@@ -31,7 +31,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f18001f0	1048576	Capitan Sevilla 2 (World) (Es)	World					action	1	
 	fb91380f	2097152	Mario Combat (World)	World					shooter	1	
 VBHE	e365ddd3	2097152	Bound High (World) (Proto 2)	World		Proto 2					
-VDHE	193c1a2f	2097152	Dragon Hopper (Japan, USA) (En,Ja) (Switch Online)	Japan,USA		Switch Online					
+VDHE	193c1a2f	2097152	Dragon Hopper (Japan, USA) (En,Ja) (Switch Online)	Japan,USA		Switch Online					b
 VFDE	3f2a6ba2	4194304	Hyper Fighting (World)	World							
 VGPJ	c9710a36	1048576	Galactic Pinball (Japan, USA) (En)	Japan,USA				Nintendo	arcade	1	bts
 VH2E	19bb2dfb	524288	Panic Bomber (USA)	USA			1995	Nintendo	puzzle	1	bts
@@ -52,9 +52,9 @@ VSDJ	44788197	1048576	SD Gundam - Dimension War (Japan)	Japan			1995	Bandai Namc
 VSPJ	fa44402d	524288	Space Invaders - Virtual Collection (Japan)	Japan			1995	Taito		1	bts
 VSSJ	60895693	524288	Space Squash (Japan)	Japan			1995	Coconuts Japan	sports	1	bts
 VTBJ	36103000	1048576	Teleroboxer (Japan, USA) (En)	Japan,USA				Nintendo	sports	1	bts
-VTRJ	3ccb67ae	524288	V-Tetris (Japan) (En)	Japan			1995	Bullet Proof Software	puzzle	1	
+VTRJ	3ccb67ae	524288	V-Tetris (Japan) (En)	Japan			1995	Bullet Proof Software	puzzle	1	bts
 VTRJ	f3cd40dd	1048576	Niko-chan Battle (Japan) (Proto)	Japan		Proto		Bullet Proof Software	shooter	1	bts
-VVBJ	20688279	1048576	Virtual Bowling (Japan) (En)	Japan			1995	Athena	sports	1	
+VVBJ	20688279	1048576	Virtual Bowling (Japan) (En)	Japan			1995	Athena	sports	1	bts
 VVFJ	526cc969	1048576	Virtual Fishing (Japan)	Japan			1995	Pack In Video	sports	1	bts
 VVGE	2199af41	2097152	Golf (USA)	USA			1995	Nintendo	sports	1	bts
 VVGJ	6ba07915	2097152	T&E Virtual Golf (Japan)	Japan			1995	Nintendo	sports	1	bts

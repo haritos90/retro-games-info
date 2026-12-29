@@ -105,7 +105,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2c4cb5c8	131072	Monitor Puzzle Kineko, The - Kinetic Connection II (Japan) (Disk Writer)	Japan		Disk Writer					bts
 	2ca83dfb	131000	Electrician (Japan)	Japan			1986	Kemco	platformer	1	bts
 	2cf62aa9	131000	Gall Force - Eternal Story (Japan)	Japan			1986	HAL Laboratory	shooter	1	bts
-	2d90879b	65500	Zanac (AI) (Japan)	Japan		AI	1986	Pony Canyon	shooter	1	
+	2d90879b	65500	Zanac (AI) (Japan)	Japan		AI	1986	Pony Canyon	shooter	1	b
 	2df36e9b	131072	Apple Town Monogatari - Little Computer People (Japan)	Japan							bts
 	2dffcf5e	131000	Sunsoft Dev Disk Lot - 'J226I22' no. 3 (Japan)	Japan							
 	2e1d63d6	131072	Zelda no Densetsu - The Hyrule Fantasy (Japan) (Virtual Console)	Japan		Virtual Console					bts
@@ -133,7 +133,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	33b5b551	131000	Fire Rock (Japan)	Japan			1988	Use Corporation	action	1	bts
 	3438794b	131000	Koneko Monogatari - The Adventures of Chatran (Japan) (Sample)	Japan		Sample	1986	Pony Canyon	platformer	1	
 	34688660	131000	Egger Land (Japan)	Japan			1987	HAL Laboratory	puzzle	1	bts
-	349b244b	65516	Zanac (AI) (Japan) (Project EGG)	Japan		AI|Project EGG					
+	349b244b	65516	Zanac (AI) (Japan) (Project EGG)	Japan		AI|Project EGG					b
 	34c3a29a	131072	Battle Battle League (Japan) (Proto) (Disk 2)	Japan		Proto|Disk 2					
 	34cde818	131072	Nazo no Murasamejou (Japan)	Japan							bts
 	35039547	65500	Disk Hacker - Version 1.2 (Japan)	Japan							
@@ -147,7 +147,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	38d2e00f	131072	Santa Claus no Takarabako (Japan)	Japan							bts
 	39709bf6	65500	Othello (Japan) (DV 2)	Japan		DV 2					bts
 	39e05966	131000	Kinnikuman - Kinnikusei Oui Soudatsusen (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Bandai Namco	sports	1	bts
-	39f4fa48	65536	Super Mario Bros. (Japan) (En)	Japan							
+	39f4fa48	65536	Super Mario Bros. (Japan) (En)	Japan							bts
 	3a0bb17b	131000	Dracula II - Noroi no Fuuin (Japan)	Japan			1987	Konami	adventure	1	bts
 	3b864e05	131072	Cleopatra no Mahou (Japan)	Japan							bts
 	3c5f6468	131000	Fuuun Shourin Ken - Ankoku no Maou (Japan) (Famicom 3D System)	Japan		Famicom 3D System	1988	Jaleco	fighting	1	bts
@@ -170,7 +170,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	42c0c9a9	65536	Wrecking Crew (Japan) (Disk Writer)	Japan		Disk Writer					bts
 	42fc78ae	131000	Gokuraku Yuugi - Game Tengoku (Japan)	Japan			1987	SOFEL Co., Ltd.	board	1	bts
 	43c73dfc	65536	Famimaga Disk Vol. 3 - All 1 (Japan) (Disk Writer)	Japan		Disk Writer					bts
-	43e7fe95	65500	All Night Nippon Super Mario Bros. (Japan) (En) (Promo)	Japan		Promo	1986	Fuji Television Network	platformer	2	
+	43e7fe95	65500	All Night Nippon Super Mario Bros. (Japan) (En) (Promo)	Japan		Promo	1986	Fuji Television Network	platformer	2	bts
 	43f70704	131000	SD Gundam World - Gachapon Senshi - Scramble Wars (Japan) (Rev 1)	Japan	Rev 1						bts
 	4436996a	65536	Knight Move (Japan)	Japan							bts
 	45d45f7f	65500	Dig Dug (Japan) (Disk Writer)	Japan		Disk Writer	1990	Namco	action	2	bts
@@ -187,7 +187,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	494cc75e	131000	Bio Miracle Bokutte Upa (Japan) (Wii and Wii U Virtual Console)	Japan		Wii and Wii U Virtual Console					bts
 	49b8d704	131072	Famicom Mukashibanashi - Yuuyuuki - Zenpen (Japan)	Japan							bts
 	4a42467d	131000	Fruits Mahjong 4 - Disk 2 - Daitan H na Hirusagari (Japan)	Japan				Hacker International	board	1	
-	4a5480e1	65500	TwinBee (Japan) (En) (Disk Writer)	Japan		Disk Writer	1988	Konami	shooter	2	
+	4a5480e1	65500	TwinBee (Japan) (En) (Disk Writer)	Japan		Disk Writer	1988	Konami	shooter	2	b
 	4a650886	131000	Sunsoft Dev Disk Lot - 'D167B23' no. 4 (Japan)	Japan							
 	4bf6e7bc	131000	Winter Games (Japan)	Japan			1987	Pony Canyon	sports	2	bts
 	4c5e542b	131000	Yuushi no Monshou - Deep Dungeon (Japan) (Rev 1) (Disk Writer)	Japan	Rev 1	Disk Writer	1987	Disk Original Group (DOG)	rpg	1	bts
@@ -382,7 +382,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	9857aecc	131072	Fairytale (Japan)	Japan							bts
 	9869f553	131072	Silviana - Ai Ippai no Little Angel (Japan)	Japan							bts
 	9888cee0	65536	Mahjong (Japan)	Japan							bts
-	98cfb5d5	65536	TwinBee (Japan) (En) (Disk Writer)	Japan		Disk Writer					
+	98cfb5d5	65536	TwinBee (Japan) (En) (Disk Writer)	Japan		Disk Writer					b
 	98f12376	131000	SD Gundam World - Gachapon Senshi - Scramble Wars - Map Collection (Japan) (Disk Writer)	Japan		Disk Writer	1988	Bandai Namco	strategy	2	bts
 	9a2f16cf	131000	Ultraman - Kaijuu Teikoku no Gyakushuu (Japan) (Disk Writer)	Japan		Disk Writer	1987	Bandai		1	bts
 	9a523757	131000	Nazo no Murasamejou (Japan)	Japan			1986	Nintendo	adventure	1	bts
@@ -444,7 +444,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b0198534	131072	Tantei Jinguuji Saburou - Kiken na Futari - Zenpen (Japan)	Japan							bts
 	b08da123	131072	Big Challenge! Dogfight Spirit (Japan)	Japan							bts
 	b120b12f	131072	Omoikkiri Tanteidan HaadoGumi - Matenrou no Chousenjou (Japan)	Japan							bts
-	b141e325	65536	Zanac (AI) (Japan)	Japan		AI					
+	b141e325	65536	Zanac (AI) (Japan)	Japan		AI					b
 	b1686472	65500	Pachicom (Japan) (Disk Writer)	Japan		Disk Writer	1988	Toshiba EMI	board	1	bts
 	b1ed9311	65500	Shanghai (Japan) (Proto)	Japan		Proto	1987	Hack	board	1	
 	b1fda4ec	131000	German Tanteidan MarinGumi - Maruhi Jigomar Sousa File (Japan)	Japan			1988	Bandai Namco	adventure	1	bts
@@ -502,7 +502,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c8ed8177	131072	Yume Koujou - Doki Doki Panic (Japan) (DV 1)	Japan		DV 1					bts
 	c8efb694	131072	Metroid (Japan) (Rev 2)	Japan	Rev 2						bts
 	c97cbb5e	131072	Gall Force - Eternal Story (Japan)	Japan							bts
-	ca2dd5c5	65536	All Night Nippon Super Mario Bros. (Japan) (En) (Promo)	Japan		Promo					
+	ca2dd5c5	65536	All Night Nippon Super Mario Bros. (Japan) (En) (Promo)	Japan		Promo					bts
 	caa25a7f	131000	Tobidase Daisakusen (Japan) (Famicom 3D System)	Japan		Famicom 3D System					bts
 	cb8cf11c	131000	Famicom Mukashibanashi - Yuuyuuki - Zenpen (Japan)	Japan			1989	Nintendo	adventure	1	bts
 	cb9fdb94	131072	Nazoler Land - Soukangou (Japan)	Japan							bts
@@ -553,7 +553,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	df122ed1	131072	Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1) (Collector's Edition)	Japan	Rev 1	Collector's Edition					bts
 	df9ed394	131072	Monty on the Run - Monty no Doki Doki Dai Dassou (Japan)	Japan							bts
 	dfd06601	131000	Karate Champ (Japan)	Japan			1988	Data East	fighting	2	bts
-	e0890cf2	65500	Super Mario Bros. (Japan) (En)	Japan			1986	Nintendo	platformer	2	
+	e0890cf2	65500	Super Mario Bros. (Japan) (En)	Japan			1986	Nintendo	platformer	2	bts
 	e188393f	131000	Akuu Senki Raijin (Japan) (Disk Writer)	Japan		Disk Writer	1988	Disk Original Group (DOG)	shooter	1	bts
 	e1b36472	131072	Roger Rabbit (Japan)	Japan							bts
 	e1bf6b02	131000	Michael English Daibouken (Japan) (Sample)	Japan		Sample	1987	Scorpion Soft	education	1	

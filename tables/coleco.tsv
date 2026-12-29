@@ -4,7 +4,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0364fb81	16384	Rolloverture (USA)	USA				Sunrise Software	strategy	1	bts
 	0408f58c	12288	Tutankham (USA)	USA				Parker Brothers	action	2	bts
 	060c69e8	16384	Jumpman Junior (USA, Europe)	USA,Europe				Epyx	action	4	bts
-	07a3d3db	8192	Castelo (Brazil) (En)	Brazil							
+	07a3d3db	8192	Castelo (Brazil) (En)	Brazil							ts
 	0a0511c7	16384	Omega Race (USA, Europe)	USA,Europe				Coleco Industries, Inc.	action	2	bts
 	0ae39f2c	16384	BC's Quest for Tires (Canada)	Canada				Sierra On-Line	action	1	bts
 	0e75b3bf	16384	Star Wars - The Arcade Game (USA)	USA				Parker Brothers	action	1	bts
@@ -12,7 +12,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0f4d800a	16384	Motocross Racer (USA)	USA				Xonox	racing	1	bts
 	1038e0a1	24576	Dig Dug (USA) (Proto)	USA		Proto		Atari	action	2	bts
 	109699e2	16384	Dr. Seuss - Fix-Up the Mix-Up Puzzler (USA)	USA				Coleco Industries, Inc.	puzzle	1	bts
-	13886c96	16384	CAT S.O.S. Game, The (USA) (Promo)	USA		Promo					ts
+	13886c96	16384	CAT S.O.S. Game, The (USA) (Promo)	USA		Promo					bts
 	153ac4ef	16384	Steamroller (USA) (Proto)	USA		Proto		Retrotopia	strategy	2	bts
 	1593f7df	16384	Threshold (USA)	USA				Sierra On-Line	action	1	bts
 	1641044f	16384	Learning with Leeper (USA)	USA				Sierra On-Line	action	1	bts
@@ -46,7 +46,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	461ab6ad	24576	Mr. Do! (USA, Europe)	USA,Europe				Coleco Industries, Inc.	action	2	bts
 	46a909cc	24576	Defender (USA) (BUG Fixed)	USA		BUG Fixed					bts
 	46fc1c00	16384	Porky's (USA) (Proto)	USA		Proto		Coleco Industries, Inc.	action	1	bts
-	4c933007	16384	Evolution (USA)	USA				Sydney Development Corp.		1	
+	4c933007	16384	Evolution (USA)	USA				Sydney Development Corp.		1	bts
 	4cd4e185	16384	Evolution (Canada)	Canada				Sydney Development Corp.		1	bts
 	4d6c0458	32768	Super Action Football (Europe)	Europe				Coleco Industries, Inc.	sports	2	bts
 	4e8b4c1d	24576	Congo Bongo (USA)	USA				Coleco Industries, Inc.	action	2	bts
@@ -108,7 +108,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	94c4cd4a	24576	Donkey Kong (USA)	USA				Coleco Industries, Inc.	action	2	bts
 	95824f1e	24576	Star Trek - Strategic Operations Simulator (USA)	USA				Coleco Industries, Inc.	action	2	bts
 	964db3bc	8192	Fraction Fever (USA)	USA				Spinnaker Software Corporation	education	1	bts
-	9788bca7	16384	Flipper Slipper (USA)	USA				Spectravision	action	1	
+	9788bca7	16384	Flipper Slipper (USA)	USA				Spectravision	action	1	bts
 	97c0382d	24576	Smurf - Paint 'n' Play WORKSHOP (USA, Europe)	USA,Europe				Coleco Industries, Inc.	education	2	bts
 	987491ce	24576	Heist, The (USA)	USA				Micro Fun	action	2	bts
 	997ad8de	16384	Yolk's on you, The (Europe) (Proto)	Europe		Proto		20th Century Fox	action		bts

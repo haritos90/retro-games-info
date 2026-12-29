@@ -56,7 +56,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0db7132f	262144	Nemesis 3 - The Eve of Destruction (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	bts
 	0db84205	32768	Knightmare - Majou Densetsu (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1986	Konami	shooter	1	bts
 	0deacd48	8192	Mil Caras (Spain)	Spain			1985	Idealogic			bts
-	0e197b49	16384	Yie Ar Kung-Fu (Japan)	Japan			1985	Konami	fighting	1	ts
+	0e197b49	16384	Yie Ar Kung-Fu (Japan)	Japan			1985	Konami	fighting	1	bts
 	0e3380fe	16384	Konami's Golf (Japan)	Japan							bts
 	0e691c47	131072	Syougun (Japan)	Japan			1987	Nippon Dexter			bts
 	0e89433b	32768	Gyrodine (Japan)	Japan			1986	Taito	shooter	1	bts
@@ -104,7 +104,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	166781b7	32768	Kinnikuman - Muscle Man (Japan)	Japan			1985	Bandai Namco			bts
 	16e7b4be	16384	Ice World (Japan)	Japan			1985	Casio	action	1	bts
 	174f409d	32768	Gunjin Shougi Mars (Japan)	Japan			1986	Toshiba EMI	adventure		bts
-	17683f42	16384	Turmoil (Japan)	Japan			1984	ASCII Corporation	action	1	
+	17683f42	16384	Turmoil (Japan)	Japan			1984	ASCII Corporation	action	1	b
 	17b160cb	16384	Hafanuda Koi Koi - Gostop Godori (Japan)	Japan			1984	ASCII Corporation	board		ts
 	187964d3	32768	Mini Golf (Japan)	Japan			1985	Spectravideo	sports		bts
 	18866b57	16384	Kinasai (Japan)	Japan							
@@ -141,7 +141,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	22f5e82a	16384	Danger X4 (Japan)	Japan			1984	ASCII Corporation			bts
 	22fd4780	16384	Hustle! Chumy (Japan)	Japan			1983	NISSO Corporation	action	1	bts
 	23152fc3	16384	Time Pilot (Japan)	Japan			1983	Konami	shooter	2	bts
-	23260108	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	ts
+	23260108	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	bts
 	232b1050	32768	Eggerland Mystery (Japan)	Japan			1985	HAL Laboratory	strategy	2	bts
 	236d2ab1	16384	Starship Simulator (Japan)	Japan			1984	ASCII Corporation			bts
 	24851440	16384	High Way Star (Japan)	Japan			1984	Conosis	racing	1	bts
@@ -196,7 +196,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	3254017e	16384	Super Drinker (Japan)	Japan			1983	Ample Software	action	1	bts
 	329987bc	262144	Nemesis 3 - The Eve of Destruction (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	bts
 	32ab8b20	32768	Lode Runner II (Japan)	Japan			1985	GT Interactive Software Corp.	platformer		bts
-	32aba4e3	131072	Nemesis 2 (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	
+	32aba4e3	131072	Nemesis 2 (Japan, Europe) (En)	Japan,Europe				Konami	shooter	2	ts
 	33056633	8192	Roger Rubbish (Europe)	Europe				Spectravideo	shooter	1	bts
 	3345caef	16384	Pillbox (Japan)	Japan			1983	Magic Software			bts
 	336fdcd9	8192	Balance (Japan)	Japan				HAL Laboratory	education	4	bts
@@ -215,7 +215,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	3794a648	32768	Castle Excellent (Japan)	Japan			1986	ASCII Corporation	adventure	1	bts
 	37b55d09	32768	Formation Z (Japan)	Japan			1985	Nippon Dexter	shooter	2	bts
 	37b5d39b	32768	Super Bubble Bobble (Korea)	Korea			1988	Zemina	platformer	2	
-	3827a473	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	ts
+	3827a473	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	bts
 	387c1de7	131072	Dragon Slayer Jr. - Romancia (Japan)	Japan			1987	Nihon Falcom	action	1	bts
 	38a00d1b	32768	Arkanoid (Japan)	Japan				Taito	action	1	bts
 	38cb690b	16384	Hyper Olympic 2 (Japan)	Japan			1984	Konami	sports	2	bts
@@ -253,7 +253,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	40eef5cd	16384	Queen's Golf (Japan)	Japan			1984	ASCII Corporation	simulation	2	bts
 	414d29bc	8192	Mr. Chin (Japan)	Japan			1984	HAL Laboratory	platformer	1	bts
 	41a86301	16384	Final Justice (Japan)	Japan			1985	Pony Canyon	action	1	bts
-	42262bd4	32768	Batten Tanuki no Daibouken (Japan)	Japan				Tecno Soft	action	1	
+	42262bd4	32768	Batten Tanuki no Daibouken (Japan)	Japan				Tecno Soft	action	1	bts
 	425e0d34	32768	Zanac (Japan)	Japan			1986	Pony Canyon	shooter	1	bts
 	427b3f14	131072	Senjo no Ookami (Japan)	Japan			1987	ASCII Corporation	shooter	2	bts
 	430e5789	16384	Rock'n Bolt (Japan)	Japan			1985	Pony Canyon	platformer	1	bts
@@ -296,14 +296,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	4fd4f778	32768	Arkanoid (Japan)	Japan			1986	Taito	action	1	bts
 	4ff88059	16384	Exa Innova (Japan)	Japan			1984	Sony	shooter	2	bts
 	500d112d	32768	Kinnikuman - Muscle Man (Japan)	Japan			1985	Bandai Namco			bts
-	50475a7c	32768	Blagger MSX (Europe) (Converted from Tape)	Europe		Converted from Tape	1986	Alligata Software	action	1	b
+	50475a7c	32768	Blagger MSX (Europe) (Converted from Tape)	Europe		Converted from Tape	1986	Alligata Software	action	1	bts
 	505acae7	32768	Pac-Man (Japan)	Japan			1984	Bug-Byte Software	action	2	bts
 	50bb1930	32768	Computer Nyuumon - Computer Lessons (Japan)	Japan							bts
 	5130c27b	32768	Wonder Boy (Japan)	Japan			1986	Hudson			bts
 	51445292	16385	Car-Race (Japan)	Japan			1983	Ample Software	racing		bts
 	51727e48	16384	Iga Ninpouten - Small Ninja (Japan)	Japan			1985	Casio	action	1	bts
 	519be53e	262144	Fandom Library #1 (Japan)	Japan							ts
-	5312db08	16384	Casio Daishogai Keiba - Exciting Jockey (Japan)	Japan			1984	Casio			
+	5312db08	16384	Casio Daishogai Keiba - Exciting Jockey (Japan)	Japan			1984	Casio			bts
 	53236741	16384	Iriegas - Theseus (Japan)	Japan			1984	ASCII Corporation	action	1	bts
 	53b87deb	32768	Skooter (Japan)	Japan				Eaglesoft			bts
 	53c25b6b	262144	Fandom Library #2 (Japan)	Japan							ts
@@ -417,7 +417,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	70c79a87	16384	Back Gammon (Japan)	Japan			1985	Atari			bts
 	70e679c3	32768	Yie Ar Kung-Fu II - The Emperor Yie-Gah (Japan)	Japan			1985	Konami	fighting	2	bts
 	711a7a6e	32768	Dam Busters, The (Japan)	Japan			1985	Comptiq			bts
-	71309c8f	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	ts
+	71309c8f	32768	Twin Bee (Japan)	Japan			1986	Konami	shooter	2	bts
 	716dc9af	32768	Alpha Roid (Japan)	Japan			1986	Pony Canyon			bts
 	7179a4bd	16384	Actman (Japan)	Japan			1984	ASCII Corporation	action	1	bts
 	7185f5e8	16384	Wrangler (Spain)	Spain			1985	Sony	action		bts
@@ -474,7 +474,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	82dddc34	32768	Le Mans 2 (Europe)	Europe				Electric Software	simulation	1	bts
 	82e47a43	16384	Robofrog (Japan)	Japan			1985	Mass Tael	puzzle	2	ts
 	8334b431	16384	Blockade Runner (Japan)	Japan			1984	Toshiba EMI	action	1	bts
-	83b8d8f3	16384	Circus Charlie (Japan) (En) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1984	Konami	platformer	2	
+	83b8d8f3	16384	Circus Charlie (Japan) (En) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1984	Konami	platformer	2	bts
 	83d44b03	16384	Gojira vs 3 Daikaijuu (Japan)	Japan			1984	Bandai Namco			bts
 	8414ea0e	32768	Zanac (Japan) (v2)	Japan	v2		1986	Pony Canyon	shooter	1	bts
 	847fc6e2	32768	Albatros (Japan)	Japan			1986	Telenet			bts
@@ -603,7 +603,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	a884911c	393216	R-Type (Japan)	Japan			1988	Irem	shooter	1	bts
 	a89b0f57	16384	D-Day (Japan)	Japan			1984	O3 Entertainment	action		bts
 	a90daa22	32768	Challenge Derby (Japan)	Japan			1985	Tsukuda Original			bts
-	a94d7d08	32768	Morita Kazuo no Othello (Japan)	Japan			1986	Toshiba EMI			ts
+	a94d7d08	32768	Morita Kazuo no Othello (Japan)	Japan			1986	Toshiba EMI			bts
 	a97a19ec	16384	Manes (Japan)	Japan			1984	ASCII Corporation	platformer	1	bts
 	aa2154fb	32768	Oil's Well (Japan)	Japan			1985	Sierra On-Line	action	2	bts
 	aacdbbc6	49152	Westen House (World) (Es) (v1.3)	World	v1.3						
@@ -707,10 +707,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c93fadf4	16384	Swing (Japan)	Japan			1985	Pony Canyon	action	1	bts
 	c9a22dfc	32768	Arkanoid (Japan)	Japan			1986	Taito	action	1	bts
 	c9bcbe5a	32768	Ghostbusters (Europe)	Europe				Activision	action	1	bts
-	ca21cde4	131072	Parodius (Japan)	Japan			1988	Konami	shooter	2	ts
+	ca21cde4	131072	Parodius (Japan)	Japan			1988	Konami	shooter	2	bts
 	ca9f791b	32768	Knightmare - Majou Densetsu (Japan)	Japan			1986	Konami	shooter	1	ts
 	cabcddf1	8192	Step Up (Japan)	Japan			1983	Toshiba EMI	action	2	bts
-	cb82d8c9	16384	Road Fighter (Japan)	Japan			1985	Konami	racing	1	ts
+	cb82d8c9	16384	Road Fighter (Japan)	Japan			1985	Konami	racing	1	bts
 	cb935a50	16384	3-D Golf Simulation (Japan) (High Speed)	Japan		High Speed	1984	T&ESOFT	sports	1	bts
 	cc2e7808	49152	Westen House (World) (v1.3.1)	World	v1.3.1						
 	ccfb0ca2	32768	Konami's Soccer (Japan)	Japan			1985	Konami	sports	2	bts
@@ -803,7 +803,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	e27f41df	32768	Albatros (Japan)	Japan			1986	Telenet			bts
 	e2d3377c	16384	Tetra Horror (Japan)	Japan			1984	Spectravideo	platformer	1	bts
 	e31a0336	16384	Super Snake (Japan)	Japan			1983	HAL Laboratory	action	1	bts
-	e403ebea	32768	Batten Tanuki no Daibouken (Japan)	Japan				Tecno Soft	action	1	
+	e403ebea	32768	Batten Tanuki no Daibouken (Japan)	Japan				Tecno Soft	action	1	bts
 	e4554b51	32768	Police Story, The (Japan)	Japan			1985	Pony Canyon			bts
 	e4a7c230	32768	Burgertime (Japan)	Japan			1986	Dempa Shimbunsha	action	1	bts
 	e4abe008	16384	Time Pilot (Japan)	Japan			1983	Konami	shooter	2	bts

@@ -1,5 +1,5 @@
 code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
-	0025f4b5	262144	Cross Shoot (World)	World							
+	0025f4b5	262144	Cross Shoot (World)	World							s
 	004ea85a	262144	Anti A-Bomb Aircraft Artillery (World) (v1.1)	World	v1.1						
 	006fd398	262144	NFL Football (USA, Europe)	USA,Europe				Atari	sports	2	bts
 	0087fe65	24424	Gnop! (World) (v0.6) (Proto)	World	v0.6	Proto					
@@ -35,12 +35,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0d5d1685	38117	Grogger (World)	World							
 	0e335aa8	262144	Guardians, The - Storm Over Doria (USA) (Proto 1)	USA		Proto 1					s
 	0e65c881	40195	Teen Dance (World)	World							
-	0e702444	262144	Lode Runner (World) (Proto 1)	World		Proto 1					
+	0e702444	262144	Lode Runner (World) (Proto 1)	World		Proto 1					bts
 	0ec3c368	262208	Knight Moves (World)	World							
 	0ecbfe53	35183	Clicks! (World)	World							
 	0f4ee425	262208	Moon Runner (World) (Proto)	World		Proto					
 	0f5c46c3	262144	Alien (World) (v1.02)	World	v1.02						
-	0fa40782	262144	Raid on TriCity - First Impact (World) (v1.01)	World	v1.01						
+	0fa40782	262144	Raid on TriCity - First Impact (World) (v1.01)	World	v1.01						s
 	1001374b	262144	Gnop! (World) (v0.6) (Proto)	World	v0.6	Proto					
 	101f072b	262144	Wolfenstein 3D (World) (Demo 1)	World		Demo 1					
 	106b1d73	262144	Robo Escape (World) (LynxJam 2024)	World		LynxJam 2024					
@@ -52,7 +52,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	12e434f4	262144	Fission (World) (v0.6) (Proto)	World	v0.6	Proto					
 	13657705	262144	Switchblade II (USA, Europe)	USA,Europe				Atari	platformer	1	bts
 	139f301d	262144	Rampart (USA, Europe)	USA,Europe			1992	Atari	strategy	2	bts
-	140c018f	262144	Cross Horde (World)	World							
+	140c018f	262144	Cross Horde (World)	World							s
 	143a313e	262144	Bill & Ted's Excellent Adventure (USA, Europe)	USA,Europe				Atari	adventure	2	bts
 	149416ab	262144	Maldetetemagic Vol.2 (World)	World							
 	14c4fce0	262208	MegaPak Vol.1 (World)	World							
@@ -135,9 +135,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	333daece	262144	Bubble Trouble (USA, Europe)	USA,Europe				Telegames	shooter	1	bts
 	33bb74c7	262144	Dracula - The Undead (USA, Europe)	USA,Europe				Atari	adventure	1	bts
 	33e888bb	262144	Cyber Virus (World)	World							
-	3469d418	47626	Lode Runner (World) (Proto 1)	World		Proto 1					
+	3469d418	47626	Lode Runner (World) (Proto 1)	World		Proto 1					bts
 	3473bcd9	524352	Hotdog (World)	World							
-	351e0206	262208	Raid on TriCity - First Impact (World) (v1.01)	World	v1.01						
+	351e0206	262208	Raid on TriCity - First Impact (World) (v1.01)	World	v1.01						s
 	3587ce7b	262208	YNXA - Leaf and the Guardians of Time (World) (Proto 2) (LynxJam23)	World		Proto 2|LynxJam23					
 	36e230d0	262144	Grub-O-Grotto (World)	World							
 	3875444f	32768	Saving Santa Tree (World)	World							
@@ -185,7 +185,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	4b7c8764	262208	Nezumi-kun to Poker Shiyouyo (World) (Ja) (v1.0)	World	v1.0						
 	4b8da90f	262144	Star Raiders (World) (Demo 1)	World		Demo 1					
 	4bee848e	40195	Robo Reacher (World) (v2.0)	World	v2.0						
-	4c138261	262208	Lode Runner (World) (Proto 1)	World		Proto 1					
+	4c138261	262208	Lode Runner (World) (Proto 1)	World		Proto 1					bts
 	4ca0654d	262144	Knight Moves (World)	World							
 	4cdfbd57	131072	Paperboy (World)	World				Atari	sports	1	bts
 	4d2d4200	262144	Moon Runner (World) (Proto)	World		Proto					
@@ -208,7 +208,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	540e9bb7	262144	Alien vs Predator (Europe) (Proto)	Europe		Proto	1994	Atari	shooter	1	bts
 	5440e425	262144	Cyberpunk Experiment 2037 (World) (Proto)	World		Proto	2020				
 	54664ce5	262208	Knightmare (World) (v1.0)	World	v1.0						
-	5487a1fe	262144	Cross Snake (World)	World							
+	5487a1fe	262144	Cross Snake (World)	World							s
 	548bfcf8	188985	Always Winter, Never Christmas (World)	World							
 	5508e5f5	262208	Timeloop (World)	World							
 	5549ee24	262208	Star Raiders (World) (Demo 2)	World		Demo 2					
@@ -246,7 +246,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	67fbf545	262144	Eggsavier's Cackleberry Rescue (World) (v1.0)	World	v1.0						
 	685d67b4	16333	Escape from Dungeon of Deja Vu (World) (Proto)	World		Proto					
 	6867e80c	262144	RoadBlasters (World)	World			1990	Atari	racing	1	bts
-	689f31a4	524288	Raiden (World)	World							
+	689f31a4	524288	Raiden (World)	World							bts
 	690caeb0	262144	Super Off-Road (USA, Europe)	USA,Europe				Telegames	racing	4	bts
 	69204da2	37750	Peg Solitaire (World) (v1.3)	World	v1.3						
 	695d4e70	524352	Mortal Kombat (World)	World							
@@ -276,7 +276,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6e084b3a	131072	Vindicators (USA) (Proto 1)	USA		Proto 1					
 	6e35c07e	32182	Bathman (World)	World							
 	6eaf7608	524352	Lynx Quest (World) (v1.00) (Atari Lynx 30th Birthday)	World	v1.00	Atari Lynx 30th Birthday					
-	6ec89559	14595	Cross Snake (World)	World							
+	6ec89559	14595	Cross Snake (World)	World							s
 	6f0dd4d6	262144	Fishing for Atari (World)	World							
 	6f412521	262144	Santa's Empty Sack (World)	World							
 	6fb015fe	5602	Garci (World) (Proto)	World		Proto					
@@ -325,10 +325,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	82555eeb	262144	Road Riot 4WD (USA) (Proto 3)	USA		Proto 3		Atari	racing	1	bts
 	83080f5e	524288	Lynx Quest (World) (v1.00) (Atari Lynx 30th Birthday)	World	v1.00	Atari Lynx 30th Birthday					
 	8310c8fa	25334	Red Square (World) (v1.0)	World	v1.0						
-	8327ac2f	262144	Catkanoid (World)	World							
+	8327ac2f	262144	Catkanoid (World)	World							s
 	832b400c	26166	Fortress Fighter (World) (Proto)	World		Proto					
 	839050f3	262208	Microvaders (World) (Proto)	World		Proto					
-	83c59f2d	9054	Cross Bomber (World)	World							
+	83c59f2d	9054	Cross Bomber (World)	World							s
 	83dae4da	36438	Bezerkoids (World) (Proto 2)	World		Proto 2					
 	84aac886	34750	Tetrisnoid (World) (Proto)	World		Proto					
 	84b121b8	262208	Teen Dance (World)	World							
@@ -339,7 +339,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	873d59e6	34466	Chasm Warden (World) (Proto)	World		Proto					
 	877446ae	54338	Hungry Monsters (World) (v1.0) (Retro Platform Jam #4)	World	v1.0	Retro Platform Jam #4					
 	87ac2e76	262144	Bars (World) (Proto)	World		Proto					
-	87c4c029	21430	Cross Shoot (World)	World							
+	87c4c029	21430	Cross Shoot (World)	World							s
 	8864fd71	262208	Lynxopoly (World)	World							
 	88b85b15	35408	Robo Escape (World) (LynxJam 2024)	World		LynxJam 2024					
 	89496f19	14746	Cross Chase (World) (v1.1)	World	v1.1						
@@ -352,7 +352,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8ae0062a	262144	Pong (World) (Demo 2)	World		Demo 2					
 	8b23867e	34464	Choplifter X (World)	World							
 	8b30b6eb	262144	Hungry Monsters (World) (v1.0) (Retro Platform Jam #4)	World	v1.0	Retro Platform Jam #4					
-	8c6a089a	262144	Gift Catcher (World)	World							
+	8c6a089a	262144	Gift Catcher (World)	World							s
 	8cbc09ca	262208	Bowling Area (World) (Proto)	World		Proto					
 	8ceac7dd	46414	Conquistador (World) (v1.0)	World	v1.0						
 	8cfb68ab	35184	Swaping Tiles (World) (Proto)	World		Proto					
@@ -368,7 +368,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	91a7386b	79099	Griel's Quest for the Sangraal (World) (v0.4) (Proto)	World	v0.4	Proto					
 	91d1c4d0	262208	Silas Adventure (World)	World							
 	937fca1e	10282	Puyo Puyo (World) (Demo 1)	World		Demo 1					
-	944e733a	12512	Cross Horde (World)	World							
+	944e733a	12512	Cross Horde (World)	World							s
 	9590206b	39930	Robo Reacher (World) (v2.0)	World	v2.0						
 	95b4a0e6	262208	Dracula - The Undead (World) (Atari Lynx Collection 1)	World		Atari Lynx Collection 1					
 	964f503f	28325	Santa Factory (World)	World							
@@ -437,7 +437,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	aba6da3d	262144	Malibu Bikini Volleyball (USA, Europe)	USA,Europe				Atari	sports	4	bts
 	ae267e29	131072	Todd's Adventures in Slime World (World)	World			1990	Atari	platformer	8	bts
 	ae4be313	262144	Stinger (World)	World							
-	ae5ac8a9	262144	Lode Runner (World) (Proto 2)	World		Proto 2		Prototype	platformer	1	
+	ae5ac8a9	262144	Lode Runner (World) (Proto 2)	World		Proto 2		Prototype	platformer	1	bts
 	ae7e91b7	36131	YNXA - Leaf and the Guardians of Time (World) (Proto 1)	World		Proto 1					
 	ae8c70f0	524288	Eye of the Beholder (USA) (Proto 2)	USA		Proto 2					
 	aec474c8	131072	Crystal Mines II (USA, Europe)	USA,Europe				Atari	puzzle	1	bts
@@ -485,7 +485,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	bfecefc3	262144	Road Riot 4WD (USA) (Proto 1)	USA		Proto 1					bts
 	c00f6393	262208	Loopz (World) (v0.7)	World	v0.7						
 	c01dcafe	131072	Oxymore (World) (Proto)	World		Proto					
-	c0208caa	524352	Raiden (World)	World							
+	c0208caa	524352	Raiden (World)	World							bts
 	c074ffad	262208	Puyo Puyo (World) (Demo 1)	World		Demo 1					
 	c09dee0f	15387	Stinger (World)	World							
 	c1d5954b	59155	Find a Way to My Heart (World) (Atari Lynx 30th Birthday)	World		Atari Lynx 30th Birthday					
@@ -503,7 +503,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c65832c3	262208	Grail of the Lava Kingdom, The (World) (Proto)	World		Proto					
 	c6d2879d	262144	Teen Dance (World)	World							
 	c711198c	37397	Peg Solitaire (World) (v1.1)	World	v1.1						
-	c7652c5d	262144	Lynx II Production Test Program (World) (v0.01)	World	v0.01						
+	c7652c5d	262144	Lynx II Production Test Program (World) (v0.01)	World	v0.01						ts
 	c81d2f44	262144	Sybil's Nightmare Run (World) (Proto)	World		Proto					
 	c8610fcb	262144	Knightmare (World) (v1.1)	World	v1.1						
 	c8b6b95c	262144	Nezumi-kun to Poker Shiyouyo (World) (Ja) (v1.1)	World	v1.1						
@@ -520,7 +520,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	cd8d53f1	262144	Banana Ghost (World) (v0.2) (Proto)	World	v0.2	Proto					
 	cedfafef	262144	Bowling Area (World) (Proto)	World		Proto					
 	d0177377	36359	Anti A-Bomb Aircraft Artillery (World) (v1.0)	World	v1.0						
-	d04dd5d2	14766	Catkanoid (World)	World							
+	d04dd5d2	14766	Catkanoid (World)	World							s
 	d093125b	262208	Chase (World)	World							
 	d0ee9038	262144	Basketbrawl (World) (Atari Lynx Collection 1)	World		Atari Lynx Collection 1					
 	d1b46364	19136	Griel's Quest for the Sangraal (World) (v0.2) (Proto)	World	v0.2	Proto					
@@ -543,7 +543,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d711ff77	262144	Poachin' Jeff (World) (Proto)	World		Proto					
 	d7241881	262208	Puzzler 2000 (World) (Proto)	World		Proto					
 	d7b1ad68	33256	Dungeddon (World) (v1.1)	World	v1.1						
-	d81558c6	262208	Gift Catcher (World)	World							
+	d81558c6	262208	Gift Catcher (World)	World							s
 	d818ca70	262144	Glob Shoot (World) (v0.62) (Proto)	World	v0.62	Proto					
 	d9259c78	262144	YNXA - Leaf and the Guardians of Time (World) (Proto 2) (LynxJam23)	World		Proto 2|LynxJam23					
 	da992c87	262144	Shaken, Not Stirred (World) (v1.1)	World	v1.1						
@@ -557,7 +557,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	df834425	37405	Peg Solitaire (World) (v1.2) (256k)	World	v1.2	256k					
 	dfa61571	262144	Super Skweek (USA, Europe)	USA,Europe				Atari	strategy	2	bts
 	dfa90127	262208	Cyberpunk Experiment 2037 (World) (Proto)	World		Proto	2020				
-	dfed165d	262144	Cross Bomber (World)	World							
+	dfed165d	262144	Cross Bomber (World)	World							s
 	e1620994	262144	Saving Santa Tree (World)	World							
 	e17a58a3	262208	Space Lock & Space Shoot (World) (Proto)	World		Proto	2005				
 	e1bb8c92	262144	Atari Tabletops Collection (World) (v1.0)	World	v1.0						

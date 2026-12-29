@@ -12,23 +12,23 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0ce861d4	524288	Star Ochi (World) (WonderWitch)	World		WonderWitch					
 	0d1048f0	8388608	From TV Animation One Piece - Treasure Wars 2 - Buggy Land e Youkoso (Japan)	Japan				Bandai	board	2	bts
 	0e40829c	4194304	Digital Monster - D-Project (Japan) (Rev 2)	Japan	Rev 2						bts
-	0e467d97	1048576	Sorobang (Japan) (Rev 1) (WS Compatible)	Japan	Rev 1	WS Compatible		Naxat Soft	puzzle	1	
+	0e467d97	1048576	Sorobang (Japan) (Rev 1) (WS Compatible)	Japan	Rev 1	WS Compatible		Naxat Soft	puzzle	1	bts
 	0fca47c9	524288	Pastel Fantasy Deluxe (World) (WonderWitch)	World		WonderWitch					
 	1143a561	524288	Course Out 3 (World) (Ja) (v0.0.1) (Proto) (WonderWitch)	World	v0.0.1	Proto|WonderWitch					
 	11a3209e	524288	Hebi (World) (Ja) (WonderWitch)	World		WonderWitch					
 	11db7be0	524288	Guruguru Ringuru (World) (WonderWitch)	World		WonderWitch					
-	12ae932c	4194304	Dark Eyes - Battle Gate (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	adventure	1	
+	12ae932c	4194304	Dark Eyes - Battle Gate (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	adventure	1	bts
 	12f10b27	4194304	Wonder Classic (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	sports	1	
 	130af567	8388608	Hunter X Hunter - Greed Island (Japan) (Rev 1)	Japan	Rev 1						bts
 	138d1018	4194304	Star Hearts - Hoshi to Daichi no Shisha (Japan)	Japan				Bandai	rpg	1	bts
 	15c4552e	2097152	RUN=DIM - Return to Earth (Japan)	Japan				Digital Dream Studios	shooter	1	bts
-	15e55706	2097152	Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	
+	15e55706	2097152	Wizardry Scenario 1 - Proving Grounds of the Mad Overlord (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	bts
 	15ffe8bd	524288	One Dazen Won! (World) (v0.02) (Proto) (WonderWitch)	World	v0.02	Proto|WonderWitch					
 	16566668	524288	Moverang (World) (WonderWitch)	World		WonderWitch					
 	16e0d929	4194304	Super Robot Taisen Compact for WonderSwan Color (Japan)	Japan				Banpresto	strategy	1	bts
 	1887389c	2097152	Dicing Knight. (Japan)	Japan				Qute	rpg	1	bts
 	188ca644	8388608	Super Robot Taisen Compact 3 (Japan) (Rev 6)	Japan	Rev 6			Banpresto	strategy	1	bts
-	18ecffb8	4194304	SD Gundam Eiyuu Den - Musha Densetsu (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	
+	18ecffb8	4194304	SD Gundam Eiyuu Den - Musha Densetsu (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	bts
 	196fd1ce	524288	Multi-BoaRD (World) (WonderWitch)	World		WonderWitch					
 	1b6f5f30	4194304	Makai Toushi Sa-Ga (Japan)	Japan				Squaresoft	rpg	1	bts
 	1e2b5421	524288	Darkhero Figment - Calibur Edition (World) (Ja) (WonderWitch)	World		WonderWitch					
@@ -45,7 +45,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	25e2ba75	2097152	XI Little (Japan)	Japan				Bandai	puzzle	2	bts
 	274719f5	2097152	Kurupara! (Japan) (Rev 1)	Japan	Rev 1			Tomcreate	puzzle	1	bts
 	2b2835b3	524288	Es=Loss Zero Side (World) (Ja) (WonderWitch)	World		WonderWitch					
-	2b61bb2b	4194304	Pocket no Naka no Doraemon (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	strategy	1	
+	2b61bb2b	4194304	Pocket no Naka no Doraemon (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	strategy	1	bts
 	2e7c2bfa	524288	TankQ! (World) (Proto) (WonderWitch)	World		Proto|WonderWitch					
 	2f9bae0a	524288	Petit Balls (World) (WonderWitch)	World		WonderWitch					
 	2f9e2560	8388608	Front Mission (Japan)	Japan				Square Enix	strategy	2	bts
@@ -71,7 +71,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	446e2581	2097152	Gensou Maden Saiyuuki Retribution - Hi no Ataru Basho de (Japan) (Rev 2)	Japan	Rev 2			Mubik	board	2	bts
 	4567fb44	524288	Artisan (World) (WonderWitch)	World		WonderWitch					
 	462f9275	2097152	Kinnikuman II-Sei - Dream Tag Match (Japan)	Japan				Bandai	sports	2	bts
-	47659b2c	1048576	Tonpuusou (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	board	2	
+	47659b2c	1048576	Tonpuusou (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	board	2	bts
 	48f14c43	524288	Yokeru Kamo (World) (v1.1) (WonderWitch)	World	v1.1	WonderWitch					
 	4995eb60	524288	Course Out 2 (World) (Ja) (v0.0.1) (WonderWitch)	World	v0.0.1	WonderWitch					
 	49b527e4	131072	WonderCell (World) (v0.2)	World	v0.2						
@@ -83,7 +83,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	525e367b	524288	Reversi (World) (Ja) (WonderWitch)	World		WonderWitch					
 	5555d95c	2097152	Mr. Driller (Japan)	Japan				Namco	strategy	1	bts
 	5635e2d6	524288	Course Out (World) (Ja) (v0.0.1) (Proto) (WonderWitch)	World	v0.0.1	Proto|WonderWitch					
-	5793bdda	4194304	Uchuu Senkan Yamato (Japan) (WS Compatible)	Japan		WS Compatible		Bandai Namco	strategy	1	
+	5793bdda	4194304	Uchuu Senkan Yamato (Japan) (WS Compatible)	Japan		WS Compatible		Bandai Namco	strategy	1	bts
 	588cb4e5	524288	Pink Passer (World) (Ja) (v0.01) (Proto) (WonderWitch)	World	v0.01	Proto|WonderWitch					
 	5b9d3a42	524288	Hoippuru for WonderSwan (World) (Ja) (v1.00) (WonderWitch)	World	v1.00	WonderWitch					
 	5d6a60e0	524288	Petit Shooo (World) (WonderWitch)	World		WonderWitch					
@@ -92,7 +92,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	60706555	4194304	Rhyme Rider Kerorican (Japan)	Japan				Bandai	music	1	bts
 	60c6b1a6	524288	Bio Worms (World) (WonderWitch)	World		WonderWitch					
 	6142fd9d	4194304	Kinnikuman II-Sei - Choujin Seisenshi (Japan)	Japan				Bandai	rpg	1	bts
-	62cb398b	8388608	Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1)	Japan	Rev 1						s
+	62cb398b	8388608	Riviera - Yakusoku no Chi Riviera (Japan) (Rev 1)	Japan	Rev 1						bts
 	62f4e4b4	4194304	Digimon Adventure 02 - D1 Tamers (Japan) (Rev 1) (WS Compatible)	Japan	Rev 1	WS Compatible		Bandai	rpg	2	
 	647f7637	524288	Magical Harvest (World) (v1.00) (WonderWitch) (WWGP2001)	World	v1.00	WonderWitch|WWGP2001					
 	6498f0b2	524288	Hashire! Taiboku! (World) (v0.5) (Proto) (WonderWitch)	World	v0.5	Proto|WonderWitch					
@@ -101,7 +101,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	66b617d5	4194304	X - Card of Fate (Japan)	Japan				Bandai	strategy	1	bts
 	66dc64ac	524288	Hirotte, Yokete!! (World) (WonderWitch)	World		WonderWitch					
 	6918c824	8388608	Super Robot Taisen Compact 3 (Japan) (Rev 5)	Japan	Rev 5			Banpresto	strategy	1	bts
-	69d8d433	2097152	Flash Koibito-kun (Japan) (WS Compatible)	Japan		WS Compatible		Kobunsha	puzzle	1	
+	69d8d433	2097152	Flash Koibito-kun (Japan) (WS Compatible)	Japan		WS Compatible		Kobunsha	puzzle	1	bts
 	6aca1f04	8388608	SD Gundam G Generation - Mono-Eye Gundams (Japan)	Japan				Bandai	strategy	1	bts
 	6b87a331	524288	Nametry (World) (v1.01) (WonderWitch)	World	v1.01	WonderWitch					
 	6c029674	4194304	Shaman King - Asu e no Ishi (Japan)	Japan				Bandai	rpg	1	bts
@@ -115,14 +115,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	77689273	4194304	Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Hong Kong) (En)	Hong Kong			2001	Bandai	rpg	2	bts
 	776d961c	524288	UnderBabel (Main Data) (World) (Ja) (WonderWitch)	World		Main Data|WonderWitch					
 	78a07676	524288	Rhythmin (World) (Ja) (WonderWitch)	World		WonderWitch					
-	7a29e9a6	1048576	Hataraku Chocobo (Japan) (WS Compatible)	Japan		WS Compatible		Square Enix	simulation	1	
-	7b0caea9	1048576	Tetris (Japan) (En) (WS Compatible)	Japan		WS Compatible		Vanguard Works	puzzle	2	
-	7b2a02e3	4194304	Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Korea) (En)	Korea							s
+	7a29e9a6	1048576	Hataraku Chocobo (Japan) (WS Compatible)	Japan		WS Compatible		Square Enix	simulation	1	bts
+	7b0caea9	1048576	Tetris (Japan) (En) (WS Compatible)	Japan		WS Compatible		Vanguard Works	puzzle	2	bts
+	7b2a02e3	4194304	Digimon - Anode Tamer & Cathode Tamer - Veedramon Version (Korea) (En)	Korea							ts
 	7e86e88e	524288	Project E-Force (World) (Proto) (WonderWitch)	World		Proto|WonderWitch	2001				
 	8111a9b1	524288	Flip (World) (Proto) (WonderWitch)	World		Proto|WonderWitch					
 	8393480d	524288	House Keeper - 1.5 Generation (World) (Ja) (Proto) (WonderWitch)	World		Proto|WonderWitch					
 	8419e454	524288	Not Found (World) (WonderWitch)	World		WonderWitch					
-	84a46949	4194304	Digimon Tamers - Digimon Medley (Japan) (Rev 1) (WS Compatible)	Japan	Rev 1	WS Compatible		Bandai	rpg	2	
+	84a46949	4194304	Digimon Tamers - Digimon Medley (Japan) (Rev 1) (WS Compatible)	Japan	Rev 1	WS Compatible		Bandai	rpg	2	b
 	84ca6856	524288	Hurry Up! (World) (WonderWitch)	World		WonderWitch					
 	857c1f7a	524288	Yokeru Kamo (World) (WonderWitch) (WWGP2002)	World		WonderWitch|WWGP2002					
 	858ac811	524288	Juicy Crew (World) (WonderWitch)	World		WonderWitch					
@@ -139,24 +139,24 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8e123373	2097152	Memories Off - Festa (Japan)	Japan				Kindle Imagine Develop	adventure	1	bts
 	90b0bfcd	524288	Neojan (World) (WonderWitch)	World		WonderWitch					
 	930d66aa	524288	BOM Danna (World) (Ja) (WonderWitch)	World		WonderWitch					
-	93e19f13	2097152	Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2) (WS Compatible)	Japan	Rev 2	WS Compatible		Bandai	simulation	1	
+	93e19f13	2097152	Dokodemo Hamster 3 - Odekake Saffron (Japan) (Rev 2) (WS Compatible)	Japan	Rev 2	WS Compatible		Bandai	simulation	1	bts
 	9402bca9	4194304	Hunter X Hunter - Michibikareshi Mono (Japan)	Japan				Bandai	adventure	1	bts
 	9750bc2a	2097152	Guilty Gear Petit (Japan)	Japan				Sammy	action	2	bts
 	982f57f7	524288	GPS TOOL for WonderSwan (World) (Ja) (WonderWitch)	World		WonderWitch					
 	9874e9a2	4194304	Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan) (Not For Sale)	Japan		Not For Sale		Bandai Namco		1	bts
-	99027238	2097152	Blue Wing Blitz (Japan) (WS Compatible)	Japan		WS Compatible		Squaresoft	rpg	1	
+	99027238	2097152	Blue Wing Blitz (Japan) (WS Compatible)	Japan		WS Compatible		Squaresoft	rpg	1	bts
 	990e0749	524288	Cardinal Sins - Recycle Edition (World) (Ja) (v1.01) (WonderWitch)	World	v1.01	WonderWitch					
-	9bd8f08c	4194304	Terrors 2 (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	adventure	1	
+	9bd8f08c	4194304	Terrors 2 (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	adventure	1	bts
 	9c0dfcc5	524288	Petit PazzLe (World) (Ja) (WonderWitch)	World		WonderWitch					
 	9c98d97d	4194304	Romancing Sa-Ga (Japan)	Japan				Square Enix	rpg	1	bts
 	9ef5c2c9	524288	Solfege (World) (WonderWitch)	World		WonderWitch					
-	9f35d00f	4194304	Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	
-	9f6e3f8d	4194304	Meitantei Conan - Yuugure no Oujo (Japan) (WS Compatible)	Japan		WS Compatible		Bandai Namco	adventure	1	
+	9f35d00f	4194304	Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	bts
+	9f6e3f8d	4194304	Meitantei Conan - Yuugure no Oujo (Japan) (WS Compatible)	Japan		WS Compatible		Bandai Namco	adventure	1	b
 	9f98d0c2	524288	Surround (World) (Proto) (WonderWitch)	World		Proto|WonderWitch					
 	9fdc9413	524288	Pladel 2 (World) (WonderWitch)	World		WonderWitch					
 	a109567e	524288	Putipati (World) (v1.12) (WonderWitch)	World	v1.12	WonderWitch					
 	a1818b41	524288	Lolita Queen (World) (WonderWitch)	World		WonderWitch					
-	a28d3dc5	4194304	Battle Spirit - Digimon Frontier (Japan)	Japan							
+	a28d3dc5	4194304	Battle Spirit - Digimon Frontier (Japan)	Japan							bts
 	a2e09ccc	524288	Tank Island (World) (WonderWitch)	World		WonderWitch					
 	a3ecc9ac	8388608	SD Gundam G Generation - Mono-Eye Gundams (Japan) (Rev 2)	Japan	Rev 2						bts
 	a487b7a8	8388608	Hunter X Hunter - Greed Island (Japan)	Japan				Bandai	rpg	1	bts
@@ -180,7 +180,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b9c79859	524288	CNLink (World) (Ja) (WonderWitch)	World		WonderWitch					
 	bc2636e8	524288	Starship (World) (Proto)	World		Proto	2004				
 	bc944a98	4194304	Golden Axe (Japan)	Japan			2002	Bandai	fighting	2	bts
-	bce15137	4194304	Kidou Senshi Gundam SEED (Japan)	Japan				Bandai	action	1	
+	bce15137	4194304	Kidou Senshi Gundam SEED (Japan)	Japan				Bandai	action	1	bts
 	bd2a1d58	524288	War Cup (World) (Ja) (Proto) (WonderWitch)	World		Proto|WonderWitch					
 	bd83b82d	4194304	Digital Monster - D-Project (Japan) (Rev 1)	Japan	Rev 1			Bandai	rpg	1	bts
 	bda26417	524288	collo (World) (WonderWitch)	World		WonderWitch					
@@ -190,16 +190,16 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c1ce966f	524288	Atchi Muite Hoitsu! (World) (Ja) (WonderWitch)	World		WonderWitch					
 	c2f1a2ee	524288	Hanabi (World) (Proto) (WonderWitch)	World		Proto|WonderWitch					
 	c59bf216	524288	Samoner (World) (Ja) (WonderWitch)	World		WonderWitch					
-	c60e5162	4194304	SD Gundam Eiyuu Den - Kishi Densetsu (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	
+	c60e5162	4194304	SD Gundam Eiyuu Den - Kishi Densetsu (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	1	bts
 	c927bfcb	4194304	Digimon Tamers - Battle Spirit (Japan, Korea) (En,Ja)	Japan,Korea				Bandai	fighting	2	bts
 	c9c7ba79	524288	Gansaku Shuu Watch (World) (Ja) (WonderWitch)	World		WonderWitch					
 	cca71dce	524288	Inu Renda 2 (World) (Ja) (WonderWitch)	World		WonderWitch					
 	ce84799e	524288	Mahha de Tsuugaku!! (World) (WonderWitch)	World		WonderWitch					
 	d0b20c5a	4194304	Hunter X Hunter - Sorezore no Ketsui (Japan)	Japan				Bandai	adventure	1	bts
 	d4061551	4194304	Kidou Senshi Gundam - Giren no Yabou - Tokubetsu Hen - Aoki Hoshi no Hasha (Japan)	Japan				Bandai	strategy	1	bts
-	d451ad81	524288	Dicing Knight (Japan) (En)	Japan							
+	d451ad81	524288	Dicing Knight (Japan) (En)	Japan							bts
 	d75effc2	4194304	Mikeneko Holmes - Ghost Panic (Japan)	Japan				Kobunsha	adventure	1	bts
-	d7a0ab74	4194304	Another Heaven - Memory of those Days (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	adventure	1	
+	d7a0ab74	4194304	Another Heaven - Memory of those Days (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	adventure	1	bts
 	d7a12bd5	4194304	Guilty Gear Petit 2 (Japan)	Japan					action	2	bts
 	d9401f0a	2097152	Wild Card (Japan)	Japan				Square Enix	rpg	1	bts
 	d993f2d0	524288	Wonder Racer (World) (WonderWitch)	World		WonderWitch					
@@ -224,7 +224,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f699d6d1	4194304	Final Fantasy IV (Japan)	Japan				Squaresoft	rpg	1	bts
 	f8a1dd2b	8388608	From TV Animation One Piece - Grand Battle Swan Colosseum (Japan)	Japan			2002	Bandai	fighting	2	bts
 	fa3be632	524288	Patto Golf (World) (WonderWitch)	World		WonderWitch					
-	fa92418d	4194304	Digimon Tamers - Digimon Medley (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	2	
+	fa92418d	4194304	Digimon Tamers - Digimon Medley (Japan) (WS Compatible)	Japan		WS Compatible		Bandai	rpg	2	b
 	faaefbcb	4194304	Digital Monster - D-Project (Japan)	Japan				Bandai	rpg	1	bts
 	fd6767c9	524288	Well-being (World) (WonderWitch)	World		WonderWitch					
 	fe4ff701	1048576	Raku Jongg (Japan)	Japan				Bandai	puzzle	2	bts
