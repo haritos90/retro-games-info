@@ -123,16 +123,22 @@ for key in $systems; do
     if [ -f "$in/ra/$key.json" ]; then
       has_ra_list=true
       rafile=$work/ra-$key.json
-      singles='{}'
+      singles_file=$work/ra-hashes-$key.json
       if compgen -G "$in/ra/$key/*.json" > /dev/null; then
-        singles=$(jq -n 'reduce inputs as $r ({}; .[(input_filename | capture("(?<id>[0-9]+)\\.json$").id)] = $r)' "$in/ra/$key"/*.json)
+        jq -n 'reduce inputs as $r ({}; .[(input_filename | capture("(?<id>[0-9]+)\\.json$").id)] = $r)' \
+          "$in/ra/$key"/*.json > "$singles_file"
+      else
+        echo '{}' > "$singles_file"
       fi
-      extended='{}'
+      extended_file=$work/ra-ext-$key.json
       if compgen -G "$in/ra/$key/ext/*.json" > /dev/null; then
-        extended=$(jq -n 'reduce inputs as $r ({}; .[(input_filename | capture("(?<id>[0-9]+)\\.json$").id)] = $r)' "$in/ra/$key/ext"/*.json)
+        jq -n 'reduce inputs as $r ({}; .[(input_filename | capture("(?<id>[0-9]+)\\.json$").id)] = $r)' \
+          "$in/ra/$key/ext"/*.json > "$extended_file"
+      else
+        echo '{}' > "$extended_file"
       fi
-      jq -n --slurpfile games "$in/ra/$key.json" --argjson hashes "$singles" --argjson extended "$extended" \
-        '{games: $games[0], hashes: $hashes, extended: $extended}' > "$rafile"
+      jq -n --slurpfile games "$in/ra/$key.json" --slurpfile hashes "$singles_file" --slurpfile extended "$extended_file" \
+        '{games: $games[0], hashes: $hashes[0], extended: $extended[0]}' > "$rafile"
     else
       unlisted="$unlisted $key"
     fi

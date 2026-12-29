@@ -501,6 +501,9 @@ jq 'map(if .ID == 101 then . + {NumAchievements: 54, Points: 412} elif .ID == 10
 cat > "$ranks_in/ra/gba/ext/101.json" <<'EOF'
 {"ID":101,"Title":"Alpha Quest","ConsoleID":5,"NumAchievements":54,"NumDistinctPlayers":12400,"NumDistinctPlayersHardcore":9800,"Achievements":{"1":{"ID":1,"Points":100,"TrueRatio":245}}}
 EOF
+# Pad an unrelated extended record past Linux's 128 KiB MAX_ARG_STRLEN to prove build.sh passes RA maps by file, not argv.
+awk 'BEGIN { printf "{\"ID\":9999,\"Title\":\"Pad\",\"ConsoleID\":5,\"Note\":\""; for (i = 0; i < 2000; i++) printf "%0100d", 0; printf "\"}\n" }' \
+  > "$ranks_in/ra/gba/ext/9999.json"
 
 r1=$scratch/ranks-out1
 r2=$scratch/ranks-out2
