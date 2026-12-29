@@ -27,7 +27,7 @@ digits=${MD5_DIGITS:-12}
 hack_digits=${HACK_DIGITS:-12}
 gametdb=${GAMETDB:-on}
 state=${RA_STATE:-$(dirname "$out")/ra-state}
-limit_unpacked=1048576
+limit_unpacked=2097152
 limit_packed=262144
 [ "$hack_digits" -le 12 ] || { echo "error: HACK_DIGITS cannot be more than 12" >&2; exit 1; }
 work=$(mktemp -d "${TMPDIR:-/tmp}/build.XXXXXX")

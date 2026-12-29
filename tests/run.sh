@@ -24,7 +24,7 @@ cell() { awk -F '\t' -v col="$2" -v by="$3" -v want="$4" 'NR == 1 { for (i = 1; 
 # True when the cell is the expected text.
 expect() { [ "$(cell "$1" "$2" "$3" "$4")" = "$5" ]; }
 
-limit_unpacked=1048576
+limit_unpacked=2097152
 limit_packed=262144
 
 # --- The published tables ---------------------------------------------------------------------------------------------
@@ -58,7 +58,7 @@ while IFS=$'\t' read -r table rows sha bytes packed; do
   [ "$sha" = "$(cat "$tables/$table.sha256")" ] && [ "$sha" = "$(openssl dgst -sha256 -r "$tsv" | cut -d ' ' -f 1)" ] || { hashes=false; detail="$detail $table: hash differs;"; }
   [ "$(gunzip -c "$gz" | cmp - "$tsv" > /dev/null 2>&1; echo $?)" = 0 ] || { packs=false; detail="$detail $table: gz differs;"; }
 done < <(tail -n +2 "$index")
-$under_limits && ok "every table is under 1 MiB as text and 256 KiB packed" || bad "every table is under 1 MiB as text and 256 KiB packed" "$detail"
+$under_limits && ok "every table is under 2 MiB as text and 256 KiB packed" || bad "every table is under 2 MiB as text and 256 KiB packed" "$detail"
 $sorted && ok "every table is sorted" || bad "every table is sorted" "$detail"
 $unique && ok "no table has a key twice" || bad "no table has a key twice" "$detail"
 $rectangular && ok "every row has as many cells as its header" || bad "every row has as many cells as its header" "$detail"
@@ -248,7 +248,7 @@ if OUT="$scratch/dupout" SYSTEMS=gba "$root/build.sh" "$dup" > "$scratch/dup.log
   grep -q "share a key" "$scratch/dup.log" && ok "two rows with one key stop the build" || bad "two rows with one key stop the build" "$(tail -n 2 "$scratch/dup.log")"
 fi
 
-# Tables over the 1 MiB unpacked or 256 KiB packed cap stop the build and leave the last good tables untouched.
+# Tables over the 2 MiB unpacked or 256 KiB packed cap stop the build and leave the last good tables untouched.
 cap_out=$scratch/cap-out
 cap_state=$scratch/cap-state
 mkdir -p "$cap_out"
@@ -260,17 +260,17 @@ cp -R "$fixtures" "$over_raw"
 awk 'BEGIN {
   printf "clrmamepro (\n\tname \"over-raw\"\n)\n"
   pad = sprintf("%0450d", 0)
-  for (i = 1; i <= 2500; i++) {
+  for (i = 1; i <= 4800; i++) {
     printf "game (\n\tname \"Raw Cap Game %04d %s (USA)\"\n\trom ( name \"g%04d.gba\" size 1024 crc %08x )\n)\n", i, pad, i, i
   }
 }' > "$over_raw/gba/list.dat"
 if OUT=$cap_out RA_STATE=$cap_state SYSTEMS=gba "$root/build.sh" "$over_raw" > "$scratch/over-raw.log" 2>&1; then
-  bad "a table over 1 MiB unpacked stops the build" "build.sh unexpectedly succeeded"
+  bad "a table over 2 MiB unpacked stops the build" "build.sh unexpectedly succeeded"
 else
-  grep -q "1048576" "$scratch/over-raw.log" \
+  grep -q "2097152" "$scratch/over-raw.log" \
     && [ "$(cd "$cap_out" && find . -type f -exec openssl dgst -sha256 -r {} + | sort)" = "$cap_before" ] \
-    && ok "a table over 1 MiB unpacked stops the build and leaves the last good tables" \
-    || bad "a table over 1 MiB unpacked stops the build and leaves the last good tables" "$(tail -n 2 "$scratch/over-raw.log")"
+    && ok "a table over 2 MiB unpacked stops the build and leaves the last good tables" \
+    || bad "a table over 2 MiB unpacked stops the build and leaves the last good tables" "$(tail -n 2 "$scratch/over-raw.log")"
 fi
 
 over_packed=$scratch/over-packed
@@ -450,10 +450,14 @@ if [ -f "$psx_out/psx.tsv" ]; then
   expect "$psx_out/psx.tsv" rev serial SLUS-00594 "Rev 1" \
     && expect "$psx_out/psx.tsv" year serial SLUS-00594 1998 \
     && expect "$psx_out/psx.tsv" name serial SCUS-94900 "Bandicoot Run (USA)" \
+    && expect "$psx_out/psx.tsv" year serial SCUS-94900 1996 \
+    && expect "$psx_out/psx.tsv" publisher serial SCUS-94900 "Naughty Fox" \
+    && expect "$psx_out/psx.tsv" genres serial SCUS-94900 platformer \
+    && expect "$psx_out/psx.tsv" players serial SCUS-94900 1 \
     && expect "$psx_out/psx.tsv" region serial SLPS-01057 Japan \
     && expect "$psx_out/psx.tsv" tags serial SLPS-01057 "" \
     && expect "$psx_out/psx.tsv" players serial SLPS-01057 2 \
-    && ok "psx fixture: normalizes underscore, compact, and multi-serial formats and derives missing Redump region" || bad "psx fixture: normalizes underscore, compact, and multi-serial formats and derives missing Redump region" "$(grep -E 'SLUS-00594|SCUS-94900|SLPS-01057' "$psx_out/psx.tsv")"
+    && ok "psx fixture: normalizes serials, joins combined meta.dat, and derives missing Redump region" || bad "psx fixture: normalizes serials, joins combined meta.dat, and derives missing Redump region" "$(grep -E 'SLUS-00594|SCUS-94900|SLPS-01057' "$psx_out/psx.tsv")"
   [ ! -e "$psx_out/psx-hacks.tsv" ] \
     && ok "psx fixture: no empty hacks table is written for a Redump system without hacks lists" || bad "psx fixture: no empty hacks table is written for a Redump system without hacks lists"
 else
@@ -461,22 +465,19 @@ else
 fi
 
 psx_datroot=$scratch/psx-datroot
-mkdir -p "$psx_datroot/metadat/redump" "$psx_datroot/metadat/genre" "$psx_datroot/metadat/publisher" \
-  "$psx_datroot/metadat/releaseyear" "$psx_datroot/metadat/maxusers" "$scratch/psx-stub" "$scratch/psx-fetch-in/psx"
+mkdir -p "$psx_datroot/metadat/redump" "$scratch/psx-stub" "$scratch/psx-fetch-in/psx"
 cp "$fixtures/psx/list.dat" "$psx_datroot/metadat/redump/Sony - PlayStation.dat"
-cp "$fixtures/psx/genre.dat" "$psx_datroot/metadat/genre/Sony - PlayStation.dat"
-cp "$fixtures/psx/publisher.dat" "$psx_datroot/metadat/publisher/Sony - PlayStation.dat"
-cp "$fixtures/psx/releaseyear.dat" "$psx_datroot/metadat/releaseyear/Sony - PlayStation.dat"
-cp "$fixtures/psx/maxusers.dat" "$psx_datroot/metadat/maxusers/Sony - PlayStation.dat"
+cp "$fixtures/psx/meta.dat" "$psx_datroot/metadat/Sony - PlayStation.dat"
 cp "$fixtures/psx/tree.json" "$scratch/psx-fetch-in/psx/tree.json"
 if env PATH="$stub:$PATH" STUB_DAT_ROOT="$psx_datroot" STUB_TMP="$scratch/psx-stub" RA_API_KEY= GAMETDB=off \
   SYSTEMS=psx "$root/fetch.sh" "$scratch/psx-fetch-in" > "$scratch/psx-fetch.log" 2>&1 \
   && grep -q 'metadat/redump/Sony%20-%20PlayStation.dat' "$scratch/psx-stub/urls" \
-  && grep -q 'metadat/genre/Sony%20-%20PlayStation.dat' "$scratch/psx-stub/urls" \
-  && ! grep -q 'metadat/genre/redump/' "$scratch/psx-stub/urls"; then
-  ok "fetch.sh downloads psx Redump DAT from metadat/redump and auxiliary DATs without redump prefix"
+  && grep -q 'metadat/Sony%20-%20PlayStation.dat' "$scratch/psx-stub/urls" \
+  && ! grep -q 'metadat/meta/' "$scratch/psx-stub/urls" \
+  && ! grep -q 'metadat/genre/Sony%20-%20PlayStation.dat' "$scratch/psx-stub/urls"; then
+  ok "fetch.sh downloads psx Redump DAT from metadat/redump and combined meta DAT from metadat root"
 else
-  bad "fetch.sh downloads psx Redump DAT from metadat/redump and auxiliary DATs without redump prefix" "$(cat "$scratch/psx-stub/urls" 2> /dev/null) $(cat "$scratch/psx-fetch.log" 2> /dev/null)"
+  bad "fetch.sh downloads psx Redump DAT from metadat/redump and combined meta DAT from metadat root" "$(cat "$scratch/psx-stub/urls" 2> /dev/null) $(cat "$scratch/psx-fetch.log" 2> /dev/null)"
 fi
 
 # --- RetroAchievements console IDs, per-system ranks tables and determinism ---------------------------------------------

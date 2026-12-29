@@ -92,6 +92,8 @@ def wanted($only):
      | map({key: .[1], value: by(field(.[0]); "crc"; .[1])}) | from_entries) as $by_crc
   | ([["genre", "genre"], ["publisher", "publisher"], ["releaseyear", "year"], ["maxusers", "users"]]
      | map(. as [$lbl, $fld] | {key: $fld, value: by(field($lbl) | map(.serial |= norm_serial); "serial"; $fld)}) | from_entries) as $by_serial
+  # Combined per-system metadata DAT (for example libretro's metadat/Sony - PlayStation.dat), joined by serial.
+  | (["genre", "publisher", "year", "users"] | map({key: ., value: by(field("meta") | map(.serial |= norm_serial); "serial"; .)}) | from_entries) as $meta_by_serial
   # GameTDB's file, when it is given, joins by game code.
   | (field("gametdb")) as $tdb
   | ($tdb | map(select(.crc != "")) | INDEX(.crc)) as $tdb_by_crc
@@ -104,7 +106,7 @@ def wanted($only):
       | (if ($shared | index($code0)) then "" else $code0 end) as $code
       | ($g.serial | norm_serial) as $norm_serial
       | ($norm_serial | base_serial) as $base_serial
-      | def pick($f): $by_crc[$f][$g.crc] // $by_serial[$f][$norm_serial] // $by_serial[$f][$base_serial] // $by_code[$f][$g.serial] // $tdb_by_crc[$g.crc][$f] // "";
+      | def pick($f): $by_crc[$f][$g.crc] // $by_serial[$f][$norm_serial] // $by_serial[$f][$base_serial] // $meta_by_serial[$f][$norm_serial] // $meta_by_serial[$f][$base_serial] // $by_code[$f][$g.serial] // $tdb_by_crc[$g.crc][$f] // "";
         ($g.name | [match("\\(([^()]*)\\)"; "g").captures[0].string]) as $parens
       | (if $g.region != "" then ($g.region | split(" / ") | join(", "))
          elif $has_serial and (($parens[0] // "") | redump_region) then $parens[0]

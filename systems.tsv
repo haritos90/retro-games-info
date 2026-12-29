@@ -38,7 +38,7 @@ o2	Magnavox - Odyssey2	Magnavox_-_Odyssey2	Magnavox Odyssey2	-	genre,publisher,r
 palmos	Mobile - Palm OS	-	Palm OS	-	-	-	-	1	mu
 pico	Sega - PICO	Sega_-_PICO	Sega PICO	-	-	-	-	1	picodrive, genesis_plus_gx
 plus4	Commodore - Plus-4	Commodore_-_Plus-4	Commodore Plus/4	-	-	-	-	1	vice_xplus4
-psx	redump/Sony - PlayStation	Sony_-_PlayStation	PlayStation	12	genre,publisher,releaseyear,maxusers	-	-	1	pcsx_rearmed
+psx	redump/Sony - PlayStation	Sony_-_PlayStation	PlayStation	12	meta	-	-	1	pcsx_rearmed
 satellaview	Nintendo - Satellaview	Nintendo_-_Satellaview	Satellaview	-	genre,publisher,releaseyear,maxusers	-	-	1	snes9x and its older variants
 sufami	Nintendo - Sufami Turbo	Nintendo_-_Sufami_Turbo	Sufami Turbo	-	genre,publisher,releaseyear,maxusers	-	-	1	snes9x and its older variants
 supervision	Watara - Supervision	Watara_-_Supervision	Watara Supervision	-	genre,publisher,releaseyear,maxusers	-	-	1	potator

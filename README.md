@@ -4,7 +4,7 @@ This repository holds information about retro-games, collected and updated from 
 
 ## Files
 
-Everything lives in [`tables/`](tables/) (served raw from `https://raw.githubusercontent.com/haritos90/retro-games-info/main/tables/`). Each table is under 1 MiB unpacked and 256 KiB gzipped.
+Everything lives in [`tables/`](tables/) (served raw from `https://raw.githubusercontent.com/haritos90/retro-games-info/main/tables/`). Each table is under 2 MiB unpacked and 256 KiB gzipped.
 
 | File | Contents |
 | --- | --- |

@@ -1,0 +1,16 @@
+clrmamepro (
+	name "Sony - PlayStation"
+)
+
+game (
+	name "Bandicoot Run (USA)"
+	serial "SCUS-94900"
+	publisher "Naughty Fox"
+	releaseyear "1996"
+	users "1"
+	genre "Platform"
+	rom (
+		serial "SCUS-94900"
+		name "Bandicoot Run (USA).cue"
+	)
+)
