@@ -99,7 +99,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	50fd19cb	131072	Crack'ed (Europe)	Europe				Atari	shooter	1	bts
 	513cb9ee	32768	Tomcat - The F-14 Fighter Simulator (USA)	USA			1989	Absolute Entertainment	action	1	bts
 	5162cba5	131200	Plink (World)	World							
-	526b8eac	32896	Poetiru (World)	World							
+	526b8eac	32896	Poetiru (World)	World							s
 	539e3dd7	147584	Knight Guy in Low-Res World - Castle Days (World) (RC1.1)	World		RC1.1					
 	545e868b	32768	Pac-Man 320 (World) (v1.05)	World	v1.05						
 	55238725	524288	Legend of Silverpeak (World) (v1.01)	World	v1.01						
@@ -121,7 +121,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	63caa656	32896	Pac-Man Collection - Ultimate Edition (World) (PAL) (Pokey)	World		PAL|Pokey					
 	63d1c7c1	65536	F-18 Hornet (USA)	USA				Absolute Entertainment	simulation	1	bts
 	64d9c4be	131072	Fight Night (Europe)	Europe				Accolade	sports	2	bts
-	65804dd9	32768	Poetiru (World)	World							
+	65804dd9	32768	Poetiru (World)	World							s
 	65952659	49152	Touchdown Challenge (World) (v2.21)	World	v2.21						
 	65ae616e	131072	Sirius (USA) (Proto)	USA		Proto		Tynesoft	shooter	1	bts
 	65c6df3f	131072	Summer Games (USA)	USA				Atari	sports	8	bts

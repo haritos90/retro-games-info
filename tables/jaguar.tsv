@@ -11,7 +11,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	068ae135	4194304	Operation Thunderbolt (World)	World							
 	06e5f28f	4186112	Jaguar Hockey Legends 2013 (World)	World							
 	078a5422	2088960	Atomic Reloaded (World)	World							
-	0795ed13	2088960	Zero 5 (World)	World							
+	0795ed13	2088960	Zero 5 (World)	World							bts
 	081755f6	2097152	Half Circle - 8biteer (World)	World							
 	082b4479	2097152	Gryzzles (World)	World							
 	0875ee0c	2088960	Gem Race (World)	World							
@@ -54,8 +54,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	1a81e2ff	257348	Shoot'em up (World)	World							
 	1b39bd5a	1040384	Burn Out (World) (Demo 1)	World		Demo 1					s
 	1bac90c1	4194304	Golden Axe (World) (Atari ST)	World		Atari ST					
-	1e451446	2097152	Trevor McFur in the Crescent Galaxy (World) (Rev A)	World	Rev A			Atari Corporation	shooter	1	bs
-	1e874721	2088960	Iron Soldier 2 (World)	World							
+	1e451446	2097152	Trevor McFur in the Crescent Galaxy (World) (Rev A)	World	Rev A			Atari Corporation	shooter	1	bts
+	1e874721	2088960	Iron Soldier 2 (World)	World							bts
 	1ec695a6	1016077	Fallen Angels (World)	World							
 	1ed4c963	241906	JagMania (World)	World							
 	1f5a6b07	2088960	HMS RaptoR (World)	World							
@@ -72,10 +72,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	23a30c43	1040384	Fallen Angels (World)	World							
 	2522ee4b	1442796	Half Circle - 8biteer (World)	World							
 	2584fe62	1048576	Classic Kong Complete (World)	World							
-	2667f38d	2088960	Raiden (World) (Rev A)	World	Rev A						bs
+	2667f38d	2088960	Raiden (World) (Rev A)	World	Rev A						bts
 	27594c6a	4194304	Defender 2000 (World)	World			1996	Atari Corporation	shooter	2	bts
 	27755484	4186112	Joust (World)	World							
-	278c40be	2088960	Bubsy in - Fractured Furry Tales (World)	World							
+	278c40be	2088960	Bubsy in - Fractured Furry Tales (World)	World							bts
 	27c7c6a3	163146	Painter (World)	World			1995				
 	287d179a	4194304	Outrun (World)	World							
 	2bfc7ab7	1040384	Dance Dance Xirius - Space Party (World)	World							
@@ -84,12 +84,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2d05bfe6	4194304	Ghouls'n Ghosts (World)	World							
 	2d84a3bf	2097152	Barbarian (World) (Atari ST)	World		Atari ST					
 	2ded9193	2088960	Fever Pitch Soccer (World) (En,Fr,De,Es,It)	World							bts
-	2e17d5da	2097152	Bubsy in - Fractured Furry Tales (World)	World			1994	Atari Corporation	platformer	1	
+	2e17d5da	2097152	Bubsy in - Fractured Furry Tales (World)	World			1994	Atari Corporation	platformer	1	bts
 	2e31aca5	2088960	Cybermorph (World) (Rev A)	World	Rev A						bts
 	2f28cc3a	2088960	Boingy (World) (Demo 3)	World		Demo 3					
 	2f7ab678	1040384	Shoot'em up (World)	World							
 	2ffd99fe	6283264	Alice's Mom's Rescue (World) (En,Fr,De,Es,It)	World							
-	31812799	2097152	Raiden (World) (Rev A)	World	Rev A			Atari Corporation	shooter	2	bs
+	31812799	2097152	Raiden (World) (Rev A)	World	Rev A			Atari Corporation	shooter	2	bts
 	31ebf18b	2088960	Cannon Fodder (World)	World							bts
 	3241ab6a	2088960	Towers II - Plight of the Stargazer (USA, Europe)	USA,Europe							bts
 	324e0af6	4194304	Golden Axe (World) (AMIGA)	World		AMIGA					
@@ -117,7 +117,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	3ffd4f45	2088960	Boingy (World) (Demo 1)	World		Demo 1					
 	40c4887f	2088960	Boingy (World) (Demo 2)	World		Demo 2					
 	40dbbc53	1048576	Dance Dance Xirius - Space Party (World)	World							
-	40e1a1d0	2097152	Aircars (World)	World			1997	ICD	racing	8	
+	40e1a1d0	2097152	Aircars (World)	World			1997	ICD	racing	8	bts
 	419d26f0	6291456	Alice's Mom's Rescue (World) (En,Fr,De,Es,It)	World							
 	42b4c7fd	2097152	Alien Syndrome (World)	World							
 	445d709c	1048576	Shoot'em up (World)	World							
@@ -175,15 +175,15 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	5ddf9724	2088960	Protector - Special Edition (World)	World							bts
 	5e2cdbc0	4194304	Doom (World)	World			1994	Atari Corporation	shooter	2	bts
 	5f00a265	4194304	Joust (World)	World							
-	5f2c2774	4194304	BattleSphere (World)	World				4Play / ScatoLogic	shooter	1	
+	5f2c2774	4194304	BattleSphere (World)	World				4Play / ScatoLogic	shooter	1	b
 	5f7198c9	106258	Clicks! (World)	World							
 	5f8d126f	1040384	JagMania (World)	World							
 	5f9ef174	1048576	Painter (World)	World			1995				
-	5fa97ba0	2088960	Native (World) (Proto)	World		Proto					
+	5fa97ba0	2088960	Native (World) (Proto)	World		Proto					bs
 	5ff3c940	1254124	Boingy (World) (Demo 3)	World		Demo 3					
 	6038e95f	1048576	Frog Feast (World)	World				Rastersoft	action	2	bts
 	6192124a	4194304	Darius+ (World)	World							
-	61c7eec0	2097152	Zero 5 (World)	World			1997	Telegames	shooter	2	
+	61c7eec0	2097152	Zero 5 (World)	World			1997	Telegames	shooter	2	bts
 	61ee6b62	4186112	Arena Football '95 (World)	World							bts
 	62049d39	2088960	Raiden (World)	World							bts
 	62424620	4194304	Orion_'s Jaguar Collection (World)	World							
@@ -198,13 +198,13 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6694cad2	2088960	Soccer Kid (World)	World							bts
 	66a1567c	2088960	Attack of the Mutant Penguins (World)	World							bts
 	67620398	1308224	Ninja Mission (World)	World							
-	67f9ab3a	4194304	BattleSphere Gold (World)	World			2002	4Play / ScatoLogic	shooter	1	
+	67f9ab3a	4194304	BattleSphere Gold (World)	World			2002	4Play / ScatoLogic	shooter	1	bts
 	684e16a1	1048576	Asteroids (World)	World							
 	686aa140	2088960	S.p.a.c.e. (World) (Demo 1)	World		Demo 1					
 	68bf2395	2088960	Speedster II (USA) (Proto)	USA		Proto					s
 	69342ab1	2088960	Dino Rage (World) (Proto 1) (Jungle)	World		Proto 1|Jungle					
 	696a3dfd	4186112	Rampage (World)	World							
-	69716fdd	2088960	Slam Racer (World) (Proto 1)	World		Proto 1					
+	69716fdd	2088960	Slam Racer (World) (Proto 1)	World		Proto 1					s
 	6a66a507	1048576	Martian Attack (World)	World							
 	6ab13181	2088960	Action Fighter (World)	World							
 	6b2b95ad	2097152	Tempest 2000 (World)	World				Atari Corporation	shooter	2	bts
@@ -212,7 +212,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6c391146	4186112	Thea Realm Fighters (USA) (Proto 1)	USA		Proto 1					bs
 	6e126691	4186112	Midnight Resistance (World)	World							
 	6e6a96b6	4194304	Flying Shark (World)	World							
-	6eb774eb	2097152	Worms (World)	World			1998	Telegames	strategy	2	
+	6eb774eb	2097152	Worms (World)	World			1998	Telegames	strategy	2	bts
 	6f8b2547	2097152	Super Burnout (World)	World				Atari Corporation	racing	2	bts
 	701e7bbe	1048576	Burn Out (World) (Demo 1)	World		Demo 1					s
 	705fa772	2088960	I-War (USA, Europe)	USA,Europe							bts
@@ -274,7 +274,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	90d831fc	2097152	S.p.a.c.e. (World) (Demo 1)	World		Demo 1					
 	91095dd3	4194304	Brett Hull Hockey (World)	World				B&C Computervisions	sports	2	b
 	9186ba0d	2097152	Dino Rage (World) (Proto 1) (Jungle)	World		Proto 1|Jungle					
-	91c3ff61	2097152	Slam Racer (World) (Proto 1)	World		Proto 1					
+	91c3ff61	2097152	Slam Racer (World) (Proto 1)	World		Proto 1					s
 	9203a13d	2097152	Action Fighter (World)	World							
 	92de823b	363387	Jetpac (World)	World							
 	93758c35	4186112	Bionic Commando (World)	World							
@@ -283,9 +283,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	95fd1e88	4186112	1943 (World)	World							
 	969dd80e	1040384	Biopede (World) (v1.3)	World	v1.3						
 	971e17b9	1040384	Clicks! (World)	World							
-	97b9f885	2088960	Trevor McFur in the Crescent Galaxy (World) (Rev A)	World	Rev A						bs
+	97b9f885	2088960	Trevor McFur in the Crescent Galaxy (World) (Rev A)	World	Rev A						bts
 	97eb4651	2097152	I-War (USA, Europe)	USA,Europe			1995	Atari Corporation	shooter	2	bts
-	9938a06c	2088960	Aircars (World)	World							
+	9938a06c	2088960	Aircars (World)	World							bts
 	995c1cfa	4186112	Operation Thunderbolt (World) (v1.1)	World	v1.1						
 	99659ad1	1048576	Cybernoid - The Fighting Machine (World)	World							
 	9a0e55db	2088960	Fast Food 64 (World) (v1.4b)	World	v1.4b						
@@ -295,17 +295,17 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	9cc4d8ae	1637486	HMS RaptoR (World) (v1.1) (U-235)	World	v1.1	U-235					
 	9cd0650d	4186112	Defender 2000 (World)	World							bts
 	9cf9f45f	2088960	Beach Volley (World)	World							
-	9dd9247c	1048576	Dark Guardian Episode 1 - Unknown Enemy (World) (Proto)	World		Proto					
+	9dd9247c	1048576	Dark Guardian Episode 1 - Unknown Enemy (World) (Proto)	World		Proto					s
 	9f4732c1	1048576	Stunt Car Racer (World)	World							
 	9fa2eb32	1040384	Tube2020 (World) (RC2)	World		RC2					
 	a14fa995	1048576	Fernandez Must Die (World)	World							
-	a2ebed11	2088960	Worms (World)	World							
+	a2ebed11	2088960	Worms (World)	World							bts
 	a3347c23	2097152	Hook (World)	World							
 	a3ab2f69	2088960	Double Dragon V - The Shadow Falls (World)	World							bts
 	a42178ed	2088960	Block'em Sock'em (World) (Digital)	World		Digital					
 	a56d0798	2097152	Protector - Special Edition (World)	World			2002	Songbird Productions	shooter	2	bts
 	a6005b38	4194304	Rick Dangerous (World)	World							
-	a71beb1c	2097152	Native (World) (Proto)	World		Proto					
+	a71beb1c	2097152	Native (World) (Proto)	World		Proto					bs
 	a7b78ae7	4186112	Outrun (World) (v1.1)	World	v1.1						
 	a7e01fef	2097152	Mad Bodies (World) (Proto)	World		Proto	2009				
 	a8187bee	1048576	Do the Same (World)	World							
@@ -317,7 +317,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	a9f8a00e	4194304	Rayman (World)	World				Ubi Soft	platformer	1	bts
 	ac7241f3	2097152	Duckie Egg (World)	World							
 	acfceabd	2097152	Downfall (World)	World							
-	ad6fe9b5	4186112	BattleSphere (World)	World							
+	ad6fe9b5	4186112	BattleSphere (World)	World							b
 	aea9d831	4194304	Barkley Shut Up and Jam (World)	World				B&C Computervision	sports	4	bts
 	af180db0	2097152	Kobayashi Maru Final (World) (Digital)	World		Digital					
 	af21539e	1048576	Fallen Angels (World)	World							
@@ -325,7 +325,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b08d343d	4194304	Arkanoid - Revenge of DoH (World)	World							
 	b14c4753	4194304	Fight for Life (USA, Europe)	USA,Europe				Atari Corporation	fighting	2	bts
 	b5604d40	2097152	Breakout 2000 (USA, Europe)	USA,Europe				Atari Corporation	action	2	bs
-	b5bdffa5	1097300	Native (World) (Proto)	World		Proto					
+	b5bdffa5	1097300	Native (World) (Proto)	World		Proto					bs
 	b5d37e37	1040384	Barbarian (World) (AMIGA)	World		AMIGA					
 	b5ff352c	4186112	Fantasy World Dizzy (World)	World							
 	b6b71d8b	1040384	JagWorm (World) (Proto)	World		Proto					
@@ -354,7 +354,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c539ef03	131042	Jaguar Tetris (World)	World							
 	c544eb43	2088960	Power Drive Rally (World)	World							bts
 	c5562581	1048576	Zoop (USA, Europe)	USA,Europe			1996	Atari Corporation	puzzle	1	bts
-	c6089446	2088960	Slam Racer (World) (Proto 2)	World		Proto 2					
+	c6089446	2088960	Slam Racer (World) (Proto 2)	World		Proto 2					s
 	c654681b	4194304	Total Carnage (World)	World			2005	Songbird Productions	shooter	1	bts
 	c74fdff9	2097152	Boingy (World) (Demo 1)	World		Demo 1					
 	c7c21726	1040384	Cybermorph (World) (Rev B)	World	Rev B						bts
@@ -374,9 +374,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d35135ca	1048576	Jagmatch (World)	World							
 	d49cad3b	1832003	AstroStorm (World) (v1.43) (Digital)	World	v1.43	Digital					
 	d5363303	2088960	Barbarian (World) (Atari ST)	World		Atari ST					
-	d5727f02	4186112	BattleSphere Gold (World)	World							
+	d5727f02	4186112	BattleSphere Gold (World)	World							bts
 	d58db1c3	1048576	Jungle Jag (World)	World							
-	d6c19e34	2097152	Iron Soldier 2 (World)	World			1997	Atari Corporation	simulation	1	
+	d6c19e34	2097152	Iron Soldier 2 (World)	World			1997	Atari Corporation	simulation	1	bts
 	d79a5c86	2097152	Boingy (World) (Demo 3)	World		Demo 3					
 	d7b486d9	1048576	Klax (World)	World							
 	d821f5eb	2097152	Space War 2000 (World)	World				Atari Corporation	shooter	2	bts
@@ -418,7 +418,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	eee8d61d	2097152	Club Drive (World)	World			1994	Atari Corporation	racing	2	bts
 	ef1694c9	1040384	Martian Attack (World) (JagCode 2007)	World		JagCode 2007					
 	ef18db60	1040384	Assassin, The (World) (Demo 2)	World		Demo 2					
-	ef21492d	2097152	Slam Racer (World) (Proto 2)	World		Proto 2					
+	ef21492d	2097152	Slam Racer (World) (Proto 2)	World		Proto 2					s
 	f01101f4	1304472	Black Lamp (World)	World							
 	f0278697	914376	Moon Patrol (World)	World							
 	f0360db3	2097152	Hyper Force (World)	World			2000	Songbird Productions	platformer	1	bts
@@ -439,7 +439,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f528dc3d	2088960	Tiny Toon Adventures (USA) (Proto)	USA		Proto					bts
 	f5b867ac	2088960	Zool 2 (World)	World							bts
 	f62b94b3	2088960	Expressway (World)	World							
-	f6fee298	1040384	Dark Guardian Episode 1 - Unknown Enemy (World) (Proto)	World		Proto					
+	f6fee298	1040384	Dark Guardian Episode 1 - Unknown Enemy (World) (Proto)	World		Proto					s
 	f7cfe6e6	2097152	Speedster II (USA) (Proto)	USA		Proto					s
 	f816c3e6	4186112	Atari Karts (World)	World							bts
 	f83d4619	1466869	Dino Rage (World) (Proto 1) (Jungle)	World		Proto 1|Jungle					

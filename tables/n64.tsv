@@ -47,7 +47,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	1f030279	16777216	Gauntlet Legends (USA) (LodgeNet)	USA		LodgeNet					ts
 	1f41e918	16777216	2048 (World) (En,Fr,Es)	World							
 	1fc83e09	2097152	Chip8 C64 Emulator (World)	World							
-	2296b50d	33554432	Dragon Sword 64 (USA) (Proto)	USA		Proto	1998	MGM Interactive	fighting	4	
+	2296b50d	33554432	Dragon Sword 64 (USA) (Proto)	USA		Proto	1998	MGM Interactive	fighting	4	bts
 	22fc2a40	16777216	Dexanoid (World)	World							
 	244e6d59	16777216	Dexanoid (World)	World							
 	2813ff65	33554432	Legend of Zelda, The - The Sealed Palace (World) (v1.01) (Pirate)	World	v1.01	Pirate					
@@ -132,7 +132,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	637a422d	12582912	Star Fox 64 (USA) (LodgeNet)	USA		LodgeNet					ts
 	656acdf5	262144	Xplorer 64 (Germany) (v1.067)	Germany	v1.067						b
 	6672c59b	4194304	Tecto (World) (N64brew Game Jam 2020)	World		N64brew Game Jam 2020					
-	66734854	8388608	Tommy Thunder (USA) (Proto)	USA		Proto	1997	American Softworks		1	
+	66734854	8388608	Tommy Thunder (USA) (Proto)	USA		Proto	1997	American Softworks		1	bts
 	67e010d2	16777216	1080 Snowboarding (USA) (En,Ja,Fr,De) (LodgeNet)	USA		LodgeNet					bts
 	6836a0c9	1415168	Flappy Bird (World) (v1.3)	World	v1.3						b
 	6a2c6dcb	573440	iQue Club (China) (v3)	China	v3						b
@@ -160,7 +160,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	78e87443	3126896	Kumi-Daiko Beatoff 64 (World) (N64brew Game Jam 2020)	World		N64brew Game Jam 2020					b
 	7962b909	2129920	N64 Giallo - Crystal Dreams on Death's Wing (World) (v1.1)	World	v1.1						
 	7a2e1b99	33554432	Doubutsu Banchou (Japan) (Proto)	Japan		Proto					b
-	7a4321f2	12582912	Taz Express (USA) (Proto)	USA		Proto	2000				
+	7a4321f2	12582912	Taz Express (USA) (Proto)	USA		Proto	2000				bts
 	7adfe261	4194304	Juic'n 64 (World) (N64brew Game Jam 2020)	World		N64brew Game Jam 2020					
 	7b5cfaea	6767408	Styx (World) (N64brew Game Jam 2022)	World		N64brew Game Jam 2022					bs
 	7b6d4833	4194304	Featherlight (World) (v1.3)	World	v1.3						
@@ -172,7 +172,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	7ea56078	16777216	Tamiya Racing 64 (USA) (Proto)	USA		Proto		Looking Glass Studios	racing	4	b
 	82535801	8388608	Super Mario 64 (USA) (LodgeNet)	USA		LodgeNet					ts
 	828f1b4c	4194304	Slime Heist (World) (N64brew Game Jam 2022)	World		N64brew Game Jam 2022					
-	8342de43	12582912	Taz Express (USA) (Proto)	USA		Proto	2000				
+	8342de43	12582912	Taz Express (USA) (Proto)	USA		Proto	2000				bts
 	8347c9bc	16777216	Pokemon Snap (USA) (LodgeNet)	USA		LodgeNet					ts
 	835bf07b	1052672	Asteroids 64 (World) (N64brew Game Jam 2021)	World		N64brew Game Jam 2021					
 	845bd9fc	16777216	Gauntlet Legends (USA) (LodgeNet)	USA		LodgeNet					ts
@@ -247,7 +247,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b89c6b4f	2162688	N64 Giallo - Crystal Dreams on Death's Wing (World)	World							
 	baa8646d	16777216	Robotech - Crystal Dreams (USA) (Proto 1)	USA		Proto 1		GameTek	simulation	4	bts
 	baa9fb21	4194304	Juic'n 64 (World) (N64brew Game Jam 2020) (PAL)	World		N64brew Game Jam 2020|PAL					
-	bc5a6081	33554432	Dragon Sword 64 (USA) (Proto)	USA		Proto	1999				
+	bc5a6081	33554432	Dragon Sword 64 (USA) (Proto)	USA		Proto	1999				bts
 	bd94016e	8388608	Flood64 (World) (En,Fr,Es)	World							
 	bdbd96bd	16777216	Pokemon Snap (USA) (LodgeNet)	USA		LodgeNet					ts
 	be550d02	33554432	Legend of Zelda, The - The Sealed Palace (World) (v1.3) (Pirate)	World	v1.3	Pirate					
@@ -312,7 +312,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	e4b47e08	33554432	Legend of Zelda, The - Majora's Mask (USA) (LodgeNet)	USA		LodgeNet					ts
 	e53f0c1e	33554432	Legend of Zelda, The - The Sealed Palace (World) (v1.21) (Pirate)	World	v1.21	Pirate					
 	e5703251	33554432	Die Hard 64 (USA) (Proto) (Level 3)	USA		Proto|Level 3					b
-	e5bc76d8	8388608	Tommy Thunder (USA) (Proto)	USA		Proto	1997	American Softworks		1	
+	e5bc76d8	8388608	Tommy Thunder (USA) (Proto)	USA		Proto	1997	American Softworks		1	bts
 	e602ffd3	10668	F-Zero X Weilai Saiche (China) (v4) (Manual)	China	v4	Manual					b
 	e618e09f	33554432	Riqa (Europe) (Proto)	Europe		Proto	2000				
 	e6267119	16777216	Ikazuchi no Gotoku - Choukousoku Igo (Japan) (Proto)	Japan		Proto					
@@ -427,12 +427,12 @@ N3TE	62a8ce7d	16777216	Tony Hawk's Pro Skater 3 (USA)	USA			2002	Activision	spor
 N3TE	ed73272e	16777216	Tony Hawk's Pro Skater 3 (USA)	USA			2002	Activision	sports	2	bts
 N4WE	15a0118f	33554432	40 Winks (USA) (Piko Interactive)	USA		Piko Interactive					bts
 N4WE	31c19633	33554432	40 Winks (USA) (Piko Interactive)	USA		Piko Interactive	1999	Piko Interactive	platformer	2	bts
-N4WX	366ed851	33554432	40 Winks (Europe) (En,Es,It) (Proto)	Europe		Proto	1999	Piko Interactive	platformer	2	
-N4WX	7e718143	33554432	40 Winks (Europe) (En,Es,It) (Proto)	Europe		Proto	1999	Piko Interactive	platformer	2	
+N4WX	366ed851	33554432	40 Winks (Europe) (En,Es,It) (Proto)	Europe		Proto	1999	Piko Interactive	platformer	2	bts
+N4WX	7e718143	33554432	40 Winks (Europe) (En,Es,It) (Proto)	Europe		Proto	1999	Piko Interactive	platformer	2	bts
 N4WZ	266a9e05	33554432	40 Winks (USA) (Proto)	USA		Proto	2000				b
-N4WZ	39ab592a	33554432	40 Winks (Europe) (En,Fr,Es) (Piko Interactive)	Europe		Piko Interactive					
+N4WZ	39ab592a	33554432	40 Winks (Europe) (En,Fr,Es) (Piko Interactive)	Europe		Piko Interactive					ts
 N4WZ	3a674026	33554432	40 Winks (USA) (Proto)	USA		Proto	1999	Piko Interactive	platformer	2	b
-N4WZ	93c57d0b	33554432	40 Winks (Europe) (En,Fr,Es) (Piko Interactive)	Europe		Piko Interactive					
+N4WZ	93c57d0b	33554432	40 Winks (Europe) (En,Fr,Es) (Piko Interactive)	Europe		Piko Interactive					ts
 N64J	7fdc3784	12582912	Kiratto Kaiketsu! 64 Tanteidan (Japan)	Japan			1998	Imagineer	arcade	4	bts
 N64J	9fc8a30c	12582912	Kiratto Kaiketsu! 64 Tanteidan (Japan)	Japan			1998	Imagineer	arcade	4	bts
 N7IE	3b22f9f2	8388608	FIFA Soccer 64 (USA) (En,Fr,De)	USA			1997	EA Sports	sports	4	bts
@@ -807,8 +807,8 @@ NDOJ	919f7e74	33554432	Donkey Kong 64 (Japan)	Japan			1999	Nintendo	platformer	4
 NDOJ	fbd001b9	33554432	Donkey Kong 64 (Japan)	Japan			1999	Nintendo	platformer	4	bts
 NDOP	a28c71c6	33554432	Donkey Kong 64 (Europe) (En,Fr,De,Es)	Europe			1999	Nintendo	platformer	4	bts
 NDOP	fc37b06a	33554432	Donkey Kong 64 (Europe) (En,Fr,De,Es)	Europe			1999	Nintendo	platformer	4	bts
-NDPE	a7daf9fa	67108864	Dinosaur Planet (USA) (Proto)	USA		Proto	2000				
-NDPE	f3b8add3	67108864	Dinosaur Planet (USA) (Proto)	USA		Proto	2000				
+NDPE	a7daf9fa	67108864	Dinosaur Planet (USA) (Proto)	USA		Proto	2000				b
+NDPE	f3b8add3	67108864	Dinosaur Planet (USA) (Proto)	USA		Proto	2000				b
 NDQE	0075d32b	33554432	Donald Duck - Goin' Quackers (USA) (En,Fr,De,Es,It)	USA							bts
 NDQE	edefc39b	33554432	Donald Duck - Goin' Quackers (USA) (En,Fr,De,Es,It)	USA							bts
 NDQP	e6220482	33554432	Donald Duck - Quack Attack (Europe) (En,Fr,De,Es,It)	Europe							bts

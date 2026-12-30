@@ -2,12 +2,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	01cb8364	65536	Eagle Plan (USA, Europe)	USA,Europe				Watara			bts
 	02e2c7ad	32768	Super Block (USA, Europe)	USA,Europe				Watara	puzzle		bts
 	0a3db285	65536	Block Buster (USA, Europe)	USA,Europe				Watara	puzzle	1	bts
-	10dcc110	65536	Crystball (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	action		ts
+	10dcc110	65536	Crystball (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	action		bts
 	112f5eed	65536	Happy Pairs (USA, Europe)	USA,Europe				Watara	puzzle		bts
 	12c45309	32768	Climber (USA, Europe)	USA,Europe				Watara		1	bts
 	181d12dd	65536	Super Pang (USA, Europe)	USA,Europe				Watara			bts
 	1a89ac88	65536	PacBoy & Mouse (USA, Europe)	USA,Europe				Watara			bts
-	1e6836a2	65536	Cross High (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Bon Treasure	racing	1	ts
+	1e6836a2	65536	Cross High (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Bon Treasure	racing	1	bts
 	20225f5c	65536	Kitchen War (USA, Europe)	USA,Europe				Watara			bts
 	21864295	65536	Matta Blatta (USA, Europe)	USA,Europe				Watara			bts
 	24a115f9	65536	Witty Cat (USA, Europe)	USA,Europe				Watara			bts
@@ -26,9 +26,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	581703be	65536	Galaxy Fighter (USA, Europe)	USA,Europe				Watara			bts
 	59c7ff64	65536	Super Kong (USA, Europe)	USA,Europe				Watara			bts
 	5e6706b9	65536	Brain Power (USA, Europe)	USA,Europe				Watara			bts
-	5ecfb674	32768	Carrier (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	puzzle		ts
-	69068337	65536	Treasure Hunter (USA, Europe) (Rev 1)	USA,Europe	Rev 1						ts
-	6bd7c885	65536	Hash Blocks (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	puzzle		ts
+	5ecfb674	32768	Carrier (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	puzzle		bts
+	69068337	65536	Treasure Hunter (USA, Europe) (Rev 1)	USA,Europe	Rev 1						bts
+	6bd7c885	65536	Hash Blocks (USA, Europe) (Rev 1)	USA,Europe	Rev 1			Watara	puzzle		bts
 	6f8abaf9	65536	Linear Racing (USA, Europe)	USA,Europe				Watara	puzzle		bts
 	72a96443	65536	Classic Casino (USA, Europe)	USA,Europe				Watara			bts
 	748f9dae	65536	P-52 Sea Battle (USA, Europe)	USA,Europe				Watara			bts
@@ -42,11 +42,11 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	917cab48	65536	Fatal Craft (USA, Europe)	USA,Europe				Watara			bts
 	96e2e6d7	65536	Majong (USA, Europe)	USA,Europe				Bon Treasure			bts
 	99bf6cf5	65536	Hero Hawk (USA, Europe)	USA,Europe				Watara			bts
-	9fb4db9a	524288	Journey to the West (USA)	USA							ts
+	9fb4db9a	524288	Journey to the West (USA)	USA							bts
 	a2b50209	65536	Crystball (USA, Europe)	USA,Europe							bts
 	a6cbb074	65536	Earth Defender (USA, Europe)	USA,Europe				Watara			bts
 	aa4372d4	65536	Jaguar Bomber (USA, Europe)	USA,Europe				Watara			bts
-	ab3bbf1a	262144	4 in 1 - Hash Block + Challenger Tank + Brain Power + Jacky Lucky (USA, Europe)	USA,Europe							
+	ab3bbf1a	262144	4 in 1 - Hash Block + Challenger Tank + Brain Power + Jacky Lucky (USA, Europe)	USA,Europe							b
 	ad147842	65536	Thunder Shooting (USA, Europe)	USA,Europe				Watara			bts
 	af3ea0dd	32768	TV-Link (USA, Europe)	USA,Europe							ts
 	b494bc5c	65536	Galactic Crusader (USA, Europe)	USA,Europe				Watara	shooter		bts

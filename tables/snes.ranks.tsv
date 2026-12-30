@@ -15,6 +15,7 @@ key	ra_game_id	players	achievements	points	true_ratio	hardcore_players
 04ee98ed	2390		57	828		
 055926be	401		31	370		
 066fe797	498		75	1015		
+06b1f0f5	1444		46	406		
 06f0e94c	1350		19	171		
 0704abe4	23678		29	250		
 0730c37c	865		34	465		
@@ -311,6 +312,7 @@ key	ra_game_id	players	achievements	points	true_ratio	hardcore_players
 5940bd99	350		30	450		
 59490ce8	1347		45	330		
 594f5cc6	4045		36	275		
+596122c4	1279		25	279		
 597aa981	440		21	220		
 597c2bfe	1153		38	452		
 5980d75d	234		41	500		
@@ -800,6 +802,7 @@ e17626e2	3234		26	460
 e235f0c6	3244		40	515		
 e237ec45	331		13	160		
 e257d574	3174		226	1316		
+e27ff2bc	1279		25	279		
 e2dbad76	261		101	800		
 e2f92f84	539		74	870		
 e2fe5dbf	1256		38	310		

@@ -1,45 +1,45 @@
 code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
-	13ae30ed	131072	Barnyard Blaster (USA, Europe)	USA,Europe							b
-	1ca549ad	65536	Rescue on Fractalus (USA, Europe)	USA,Europe							b
-	2636829f	32768	Archon (USA, Europe)	USA,Europe							b
+	13ae30ed	131072	Barnyard Blaster (USA, Europe)	USA,Europe							bts
+	1ca549ad	65536	Rescue on Fractalus (USA, Europe)	USA,Europe							bs
+	2636829f	32768	Archon (USA, Europe)	USA,Europe							bts
 	3614d0aa	8192	Space Invaders (USA)	USA							bts
-	3bed0e22	92176	Shattered Alliance, The (USA)	USA							b
+	3bed0e22	92176	Shattered Alliance, The (USA)	USA							bts
 	40e9476c	8192	Frogger (USA)	USA							bts
 	4236f0ea	32768	Food Fight (USA)	USA							bts
 	44bb1842	8192	Centipede (Europe)	Europe							b
 	4660c404	8192	3-D Tic-Tac-Toe (USA)	USA							bts
 	4da14cf9	8192	Super Breakout (USA)	USA							bts
-	581570c4	16384	Pole Position (Europe)	Europe							b
+	581570c4	16384	Pole Position (Europe)	Europe							bts
 	5a2c7194	100208	Acey-Deucey (USA)	USA							bs
-	61cf6167	8192	Pac-Man (Europe)	Europe							b
-	6bd0d8e4	16384	Final Legacy (USA)	USA							b
+	61cf6167	8192	Pac-Man (Europe)	Europe							bts
+	6bd0d8e4	16384	Final Legacy (USA)	USA							bts
 	6e601d81	8192	River Raid (USA, Europe)	USA,Europe							b
-	737d4196	32768	Star Raiders II (USA, Europe)	USA,Europe							b
+	737d4196	32768	Star Raiders II (USA, Europe)	USA,Europe							bts
 	79934851	8192	Basketball (USA)	USA							bts
 	7df1adfb	16384	Miner 2049er (USA)	USA							bts
 	820e5ce5	65536	Ballblazer (USA)	USA							bts
 	8b22deaf	95312	A.E. (USA) (Side A)	USA		Side A					bts
 	967b8051	8192	Qix (USA)	USA							bts
-	a219e8ee	100208	Air Rescue I (USA)	USA							b
+	a219e8ee	100208	Air Rescue I (USA)	USA							bts
 	a45783dc	271720	Sargon III (USA) (Opening Book Disk) (5.25 inch)	USA		Opening Book Disk|5.25 inch					
-	a8f9324d	65536	Desert Falcon (USA, Europe)	USA,Europe							b
+	a8f9324d	65536	Desert Falcon (USA, Europe)	USA,Europe							bts
 	ab060567	32768	One-on-One (USA, Europe)	USA,Europe							
-	ab06a3f5	131072	Gato (USA, Europe)	USA,Europe							b
+	ab06a3f5	131072	Gato (USA, Europe)	USA,Europe							bts
 	b5b08100	92176	Caverns of Mars (USA)	USA							bts
 	b845edb8	16384	Moon Patrol (USA)	USA							bts
-	b9a89bbd	65536	Lode Runner (USA, Europe)	USA,Europe							b
+	b9a89bbd	65536	Lode Runner (USA, Europe)	USA,Europe							bts
 	bce4ef51	16384	E.T. Phone Home! (USA)	USA							bts
 	bf0c6df2	65536	HardBall! (USA)	USA							b
 	c09bdf12	260377	Sargon III (USA) (Program Disk) (5.25 inch)	USA		Program Disk|5.25 inch					
-	c2e2e645	8192	Kaboom! (USA, Europe)	USA,Europe							b
+	c2e2e645	8192	Kaboom! (USA, Europe)	USA,Europe							bts
 	c3ba7ed9	92176	Trailblazer (Europe)	Europe							b
 	ccff4a03	16384	Eastern Front (1941) (USA)	USA		1941					b
 	d2e36392	8192	Missile Command (USA)	USA							bts
 	d60027be	8192	Galaxian (USA)	USA							bts
 	d6d51d3e	8192	Boulders and Bombs (USA)	USA							bts
 	d89aaca3	260967	Sargon III - Great Games and Chess Problems (USA) (5.25 inch)	USA		5.25 inch					
-	d8a9fe0a	16384	Pengo (USA, Europe)	USA,Europe							b
-	ebad3ddb	131072	Ace of Aces (USA, Europe)	USA,Europe							b
+	d8a9fe0a	16384	Pengo (USA, Europe)	USA,Europe							bts
+	ebad3ddb	131072	Ace of Aces (USA, Europe)	USA,Europe							bts
 	f6ec618c	16384	Joust (USA)	USA							bts
 	f93c615b	16384	Coco Notes (USA)	USA							bts
 	fb7e45da	16384	Millipede (USA)	USA							bts

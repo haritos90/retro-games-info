@@ -190,7 +190,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	10e4ec63	524288	Steel Talons (USA, Europe)	USA,Europe				Atari	simulation	1	bts
 	10ec03f3	1048576	Exo Squad (USA)	USA			1995	Virgin	platformer	2	bts
 	10fa248f	2097152	NBA Jam (USA, Europe)	USA,Europe				Arena Entertainment	sports	4	bts
-	10fedb8f	2097152	Landstalker - Die Schaetze von Koenig Nolo (Germany)	Germany				Sega	rpg	1	
+	10fedb8f	2097152	Landstalker - Die Schaetze von Koenig Nolo (Germany)	Germany				Sega	rpg	1	bts
 	1110b0db	3145728	Story of Thor, The (Europe)	Europe				Sega	rpg	1	bts
 	11194414	2097152	Doom Troopers (USA)	USA			1995	Adrenalin Interactive	platformer	2	bts
 	11326504	1048576	Mega Turrican (USA, Europe) (Virtual Console)	USA,Europe		Virtual Console		Data East	platformer	1	bts
@@ -327,7 +327,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	1bd0c6a3	1048576	Beethoven's 2nd - The Quest for Pups (USA) (Proto)	USA		Proto					
 	1bd9fef1	1048576	Mazin Saga - Mutant Fighter (USA)	USA			1993	Vic Tokai	fighting	1	bts
 	1bdc1a5e	2097152	Pirates of Dark Water, The (Europe)	Europe			1994	Sunsoft	adventure	1	bts
-	1bdd02b8	524288	Whac-a-Critter (USA)	USA			1993	Realtec	platformer	1	b
+	1bdd02b8	524288	Whac-a-Critter (USA)	USA			1993	Realtec	platformer	1	bts
 	1bec6156	262144	Parachute (World) (Pt) (v1.1)	World	v1.1						
 	1bf67a07	2097152	F-117 Night Storm (USA, Europe)	USA,Europe				Electronic Arts	simulation	1	bts
 	1bf92520	524288	Championship Bowling (USA)	USA			1993	Visco	sports	1	bts
@@ -626,7 +626,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	3a0abcfa	4128768	Gyruss (World) (v1.3) (Pirate)	World	v1.3	Pirate					
 	3a6bf605	1048576	Alisia Dragoon (Japan) (Mega Drive Mini, Genesis Mini)	Japan		Mega Drive Mini, Genesis Mini	1992	Sega	action	1	bts
 	3a71e961	2097152	Sanguo Yanyi - Huoshao Chibi (Taiwan)	Taiwan				Gamtec	action		b
-	3ab44d46	2097152	Prince of Persia 2 (Europe) (Proto)	Europe		Proto		Brøderbund Software	platformer	1	
+	3ab44d46	2097152	Prince of Persia 2 (Europe) (Proto)	Europe		Proto		Brøderbund Software	platformer	1	bts
 	3ac22d51	88128	Bottle Taps Race (Europe) (Sega Reactor)	Europe		Sega Reactor					b
 	3acd1afb	2097152	Mega R-Type (World) (Demo 2)	World		Demo 2					
 	3ace429b	1048576	Rolling Thunder 2 (USA)	USA			1992	Namco	shooter	2	bts
@@ -1008,7 +1008,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	5de6ea13	346924	Scream Mr. Jack (World)	World							
 	5de7d917	2097152	Landstalker - Le Tresor du Roi Nole (France)	France			1993	Sega	rpg	1	bts
 	5df721fa	131072	Automata (World) (Proto)	World		Proto					
-	5e0a637e	4194304	mikeyeldey95 (World) (v1.1)	World	v1.1						
+	5e0a637e	4194304	mikeyeldey95 (World) (v1.1)	World	v1.1						bts
 	5e0efb0e	2002030	Tanglewood (World) (Demo 3)	World		Demo 3	2018	Big Evil Corporation	platformer	1	
 	5e19c1c0	3145728	Primal Rage (USA) (Demo 2) (Sega Channel) (Rental)	USA		Demo 2|Sega Channel|Rental	1995	Probe Software	action	2	
 	5e246938	2097152	Bishoujo Senshi Sailor Moon (Japan)	Japan			1994	Ma-Ba	fighting	1	bts
@@ -1135,7 +1135,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	68865f6f	1048576	Shane Warne Cricket (Australia)	Australia				Codemasters	sports	4	bts
 	68b372f6	655360	Shisan Zhang Mahjong - 98 Mei Shaonu (Taiwan)	Taiwan							
 	68c70362	1048576	Lemmings (Japan, Korea) (En)	Japan,Korea				Psygnosis	strategy	2	bts
-	68ec8c19	2097152	Metal Gear (World) (v1.2)	World	v1.2						
+	68ec8c19	2097152	Metal Gear (World) (v1.2)	World	v1.2						bts
 	69412ae8	1048576	Outworld 2375 A.D. (USA) (HeartBeat Catalyst)	USA		HeartBeat Catalyst					
 	695cd8b8	2097152	Punisher, The (USA)	USA			1994	Capcom	fighting	2	bts
 	69796e93	1048576	Caesar no Yabou (Japan)	Japan			1991	Micronet	strategy	1	bts
@@ -1169,7 +1169,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6c41387e	2097152	Kicker (World) (v1.3) (Pirate)	World	v1.3	Pirate					
 	6c415016	1048576	Gods (Europe)	Europe			1993	Mindscape	platformer	1	bts
 	6c48c06f	786432	Toki no Keishousha - Phantasy Star III (Japan)	Japan			1990	Sega	rpg	1	bts
-	6c531b9d	524288	Miniplanets Remix (World)	World							
+	6c531b9d	524288	Miniplanets Remix (World)	World							bts
 	6c6f4b89	1048576	Ecco Jr. (USA, Australia)	USA,Australia			1995	Sega	action	1	bts
 	6c8ee0b0	3830164	Papi Commando Remix Deluxe (World) (v1.1)	World	v1.1		2015	Studio Vetea	shooter	2	
 	6c92e44d	2097152	Popeye in High Seas High-Jinks (USA) (Proto)	USA		Proto					
@@ -1200,7 +1200,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6f98247d	2097152	Tunshi Tiandi III - Sanguo Waizhuan - Chinese Fighter (Taiwan)	Taiwan			1996			2	b
 	6fa4b89d	4194304	Cave Story - Doukutsu Monogatari (World) (Ko) (v0.8.8)	World	v0.8.8						
 	6fa88172	65536	UWOL - Quest for Money (World) (v1.2)	World	v1.2				platformer	1	bs
-	6fb49ff8	2097152	Zero Tolerance (Germany) (En)	Germany							b
+	6fb49ff8	2097152	Zero Tolerance (Germany) (En)	Germany							bts
 	6febdc32	524288	Alien 3 (China) (En) (Pirate)	China		Pirate					
 	70104f66	661484	Go to Terry House (World) (v1.1)	World	v1.1						
 	70132168	1048576	Puggsy (USA)	USA			1994	Psygnosis	action	1	bts
@@ -1280,7 +1280,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	76c62a8b	524288	Zhua Gui Dashi - Ghost Hunter (Taiwan)	Taiwan				Senchi Technology	puzzle	2	bs
 	76df2ae2	262144	MegaMind (Japan) (Sega Game Toshokan)	Japan		Sega Game Toshokan	1991	Sega	action	1	bts
 	76e6d20d	1048576	Havoc (Europe)	Europe			1994	Codemasters	action	1	bts
-	76f2bed8	2097152	Davis Cup II (USA) (Proto 2)	USA		Proto 2	1994	Loriciels	sports	4	
+	76f2bed8	2097152	Davis Cup II (USA) (Proto 2)	USA		Proto 2	1994	Loriciels	sports	4	ts
 	7702f42e	2097152	Stone Protectors (Japan) (Columbus Circle)	Japan		Columbus Circle					bs
 	770969b6	917504	Odeio Carros (World)	World			2020	Nemezes	puzzle	1	
 	771adafe	1048576	Winter Challenge (World) (Evercade)	World		Evercade					bts
@@ -1581,7 +1581,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	92b6f255	1048576	Animaniacs (Europe) (En,Fr,De)	Europe			1994	Konami	action	1	bts
 	92d8817d	1048576	Sonic The Hedgehog 2 (World) (Rev A) (Sonic Mega Collection)	World	Rev A	Sonic Mega Collection		Sega	action	2	bts
 	92ed7344	2097152	Bubsy in - Claws Encounters of the Furred Kind (World) (The Purrfect Collection)	World		The Purrfect Collection					
-	92f0929e	4194304	Sonic & Knuckles + Sonic 3 (Europe) (Lock-On)	Europe		Lock-On		Sega	platformer	2	b
+	92f0929e	4194304	Sonic & Knuckles + Sonic 3 (Europe) (Lock-On)	Europe		Lock-On		Sega	platformer	2	bs
 	936b85f7	1048576	Menacer - 6-Game Cartridge (USA, Europe)	USA,Europe				Western Technologies		1	bts
 	937380f3	4194304	Virtua Fighter 2 (USA, Europe)	USA,Europe				Sega	action	2	bts
 	9377f1b5	1048576	Aerobiz Supersonic (USA)	USA			1994	Koei	simulation	4	bts
@@ -1918,7 +1918,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b276840f	1835008	Cursed Knight, The (World) (Demo 2)	World		Demo 2		Broke Studio	shooter	1	
 	b28bdd69	1048576	Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es)	Europe			1996	Infogrames	platformer	1	bts
 	b29cf25d	1310720	Shylax (World) (Proto)	World		Proto					
-	b2e7cc49	1048576	Baby's Day Out (USA) (Proto 2)	USA		Proto 2	1994	Hi Tech Expressions	platformer	1	
+	b2e7cc49	1048576	Baby's Day Out (USA) (Proto 2)	USA		Proto 2	1994	Hi Tech Expressions	platformer	1	ts
 	b2f18328	1048576	Da Hanghai Shidai (Taiwan) (Pirate)	Taiwan		Pirate					
 	b2f2a69b	524288	Mystical Fighter (USA)	USA			1992	DreamWorks	action	2	bts
 	b2fe74d8	1048576	Chelnov (Japan)	Japan			1992	Data East	platformer	1	bts

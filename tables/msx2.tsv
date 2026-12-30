@@ -24,7 +24,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	1b285fe3	131072	Project A2 - Shijousaidai no Hyouteki (Japan)	Japan			1987	Pony Canyon			bts
 	1bdfaeeb	262144	Fantasy Zone II - The Tears of Opa-Opa (Japan)	Japan			1987	Pony Canyon	shooter		bts
 	1d7040af	131072	Hard Ball (Japan)	Japan			1987	Sony			bts
-	1f1f1f26	131072	Treasure of Usas, The (Japan, Europe) (En)	Japan,Europe				Konami	action	1	
+	1f1f1f26	131072	Treasure of Usas, The (Japan, Europe) (En)	Japan,Europe				Konami	action	1	bts
 	21489e1d	262144	Xevious - Fardraut Saga (Japan)	Japan			1988	Namcot	shooter	1	bts
 	217935d0	131072	Vampire Killer (Japan, Europe) (En)	Japan,Europe				Konami	platformer	1	bts
 	225705cc	262144	Alges no Yoku (Japan)	Japan			1988	Kogado Software Products			bts
@@ -38,7 +38,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2abb1ec4	131072	Professional Mahjong Gokuu (Japan)	Japan			1988	ASCII	board		bts
 	2c2924ed	131072	Jansei (Japan)	Japan			1986	Sony			bts
 	2fb0ed30	262144	Garyuu Ou (Japan)	Japan			1987	XAIN Soft	action	1	bts
-	30396650	131072	Treasure of Usas, The (Japan, Europe) (En)	Japan,Europe				Konami	action	1	
+	30396650	131072	Treasure of Usas, The (Japan, Europe) (En)	Japan,Europe				Konami	action	1	bts
 	33c37313	65536	Garakuta (Japan)	Japan							bts
 	3459ce01	262144	Fantasy Zone II - The Tears of Opa-Opa (Japan)	Japan			1987	Pony Canyon	shooter		bts
 	353382ce	262144	AshGuine Story III - Fukushuu no Honoo (Japan)	Japan			1987	Panasoft	action	1	bts
@@ -55,7 +55,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	40d009fe	262144	Garyuu Ou (Japan)	Japan			1987	XAIN Soft	action	1	bts
 	40e53ea3	131072	Ganbare Goemon! - Karakuri Douchuu (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1987	Konami	action	1	bts
 	413d4700	1048576	Europe Sensen (Japan)	Japan			1992	Koei	strategy		bts
-	43f14f1f	131072	Daisenryaku (Japan)	Japan							
+	43f14f1f	131072	Daisenryaku (Japan)	Japan							b
 	441fc425	131072	Star Virgin (Japan)	Japan			1988	Pony Canyon	action	1	bts
 	4708bdd1	131072	Hole in One Special (Japan)	Japan			1987	HAL Laboratory	simulation	2	bts
 	47a82d74	262144	AshGuine Story II - Kokuu no Gajou (Japan)	Japan			1987	Panasoft	action	1	bts
@@ -87,7 +87,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	70aa93cf	131072	Mirai (Japan)	Japan			1987	XAIN Soft	rpg	1	bts
 	70dc14a6	262144	Penguin-kun Wars 2 (Japan)	Japan			1988	ASCII Corporation	sports	2	bts
 	712ae3c6	262144	Yuurei-kun (Japan)	Japan			1989	System Sacom	action	1	bts
-	7372f63e	131072	Treasure of the Usas (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					
+	7372f63e	131072	Treasure of the Usas (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					b
 	758c6087	262144	Nekketsu Juudou (Japan)	Japan			1989	Pony Canyon	fighting	2	bts
 	76545096	131072	Akumajo Dracula (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console					
 	7729e7a9	131072	Dragon Quest (Japan)	Japan			1986	Square Enix	rpg	1	bts
@@ -115,12 +115,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	96b33497	131072	Topple Zip (Japan)	Japan			1987	Bothtec	shooter	1	bts
 	97591725	262144	Xevious - Fardraut Saga (Japan)	Japan			1988	Namcot	shooter	1	bts
 	98095852	262144	Dragon Slayer IV - Drasle Family (Japan)	Japan			1987	Nihon Falcom	action	1	bts
-	9926f43c	262144	Labyrinth (Japan)	Japan			1987	Pack In Video	action	1	ts
+	9926f43c	262144	Labyrinth (Japan)	Japan			1987	Pack In Video	action	1	bts
 	9935e9bd	131072	Dynamite Bowl (Japan)	Japan			1987	Toshiba EMI	sports	5	bts
 	9eb9bad0	1277952	Brunilda (World) (v1.1)	World	v1.1			RetroWorks	rpg	1	
 	9f152e9b	262144	Fleet Commander II - Koukon no Kaiiki (Japan)	Japan			1990	ASCII Corporation			bts
 	a0014e7f	131072	Quarth (Japan) (Wii U Virtual Console)	Japan		Wii U Virtual Console	1990	Konami	puzzle	2	bts
-	a295e608	262144	Labyrinth (Japan)	Japan			1987	Pack In Video	action	1	ts
+	a295e608	262144	Labyrinth (Japan)	Japan			1987	Pack In Video	action	1	bts
 	a29e6ab4	131072	Zombie Hunter (Japan)	Japan			1988	Hi-Score Media Work Corp.			bts
 	a4996aaa	131072	Dynamite Bowl (Japan)	Japan			1987	Toshiba EMI	sports	5	bts
 	a8e9ac9b	131072	Elthlead (Japan)	Japan			1988	NCS Corporation	rpg	1	bts

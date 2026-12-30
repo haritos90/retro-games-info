@@ -160,7 +160,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	664e7625	856	Space Bust-a-Move (USA) (It) (Multiplayer) (DS Broadcast)	USA		Multiplayer|DS Broadcast					
 	675b893b	1779400	Dragon Quest Monsters - Joker 2 - Monster Haishin Data - Shinigami Slidark (Japan) (Rev 1) (Save Data)	Japan	Rev 1	Save Data					t
 	67b8f374	1135816	Meteos - Vs. Firen (USA) (DS Broadcast)	USA		DS Broadcast					bt
-	67c2e4d7	1754176	Waimanu - Daring Slides (World)	World							
+	67c2e4d7	1754176	Waimanu - Daring Slides (World)	World							t
 	68ca6e8b	1801416	Fire Emblem - Shadow Dragon (USA) (Video)	USA		Video					bts
 	69fcfbb7	1146568	Meteos - Vs. Anasaze (USA) (DS Broadcast)	USA		DS Broadcast					bt
 	6b4deb9b	1227976	Meteos - Vs. Anasaze (Europe) (DS Broadcast)	Europe		DS Broadcast					t
@@ -403,7 +403,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	fd91f139	8295456	Osiris (Europe) (Proto)	Europe		Proto					t
 	fdfd5ce7	1708744	Professor Kageyama's Maths Training - The Hundred Cell Calculation Method - Study Together (Europe) (It) (DS Broadcast)	Europe		DS Broadcast					
 	fe8f15c1	474132	Rockman EXE - Operate Shooting Star - Tsuika Data Haishinban - Battle Chip - Forte F (Japan) (Save Data)	Japan		Save Data					bt
-	ff7ed993	3334144	Tales of Dagur (World) (BlocksDS)	World		BlocksDS	2025				
+	ff7ed993	3334144	Tales of Dagur (World) (BlocksDS)	World		BlocksDS	2025				t
 A2AJ	e259d302	67108864	Atama no Kaiten no Training - Rubik's Cube & Chou Yuumei Puzzle-tachi (Japan)	Japan			2007			4	bts
 A2BJ	7958d28c	16777216	Super Black Bass - Dynamic Shot (Japan)	Japan			2005	Starfish-SD	simulation|sports	4	bts
 A2DC	882598fb	33554432	New Chaoji Maliou Xiongdi (China) (iDS)	China		iDS	2009	Nintendo	action|adventure|platformer	4	bts
@@ -4516,7 +4516,7 @@ CHVJ	069e80f5	16777216	Happy Cooking - Touch Pen de Tanoshiku Oryouri (Japan)	Ja
 CHVP	4eb2542a	33554432	My Happy Kitchen (Europe) (En,Fr,De,Es,It)	Europe						1	bts
 CHWP	47bf44cf	33554432	Drachenspass mit Hexe Lilli (Europe) (En,Fr,De,Es,It)	Europe						1	t
 CHXE	a53aa23c	33554432	History - Great Empires - Rome (USA) (En,Fr,De,Es,It)	USA						1	bts
-CHXP	f3089b32	33554432	History - Great Empires - Rome (Europe) (En,Fr,De,Es,It)	Europe						1	bt
+CHXP	f3089b32	33554432	History - Great Empires - Rome (Europe) (En,Fr,De,Es,It)	Europe						1	bts
 CHYE	3512f161	16777216	Professor Heinz Wolff's Gravity (USA) (En,Fr,De,Es,It)	USA						1	bts
 CHYP	8904537f	16777216	Professor Heinz Wolff's Gravity (Europe) (En,Fr,De,Es,It)	Europe			2008	Extra Mile Studios	puzzle	1	bts
 CHZJ	97a20e14	67108864	New Horizon - English Course 1 DS (Japan)	Japan			2008			4	bts

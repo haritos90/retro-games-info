@@ -1,7 +1,7 @@
 code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	00312ea9	2048	Sky Diver ~ Dare Diver (USA)	USA				Atari	action	2	bts
 	0098e428	4096	Maze Craze - A Game of Cops 'n Robbers ~ Maze Mania - A Game of Cops 'n Robbers (USA)	USA				Atari	action	2	bts
-	009e3166	2048	Tennis - International Edition (Europe)	Europe							b
+	009e3166	2048	Tennis - International Edition (Europe)	Europe							bs
 	0123617b	4096	Jungle Fever (USA)	USA				Mystique	action	1	bts
 	01650b7c	8192	Hobo (USA) (Proto)	USA		Proto					
 	01e18f53	16384	Save Mary! (USA) (Proto)	USA		Proto		Atari	action	1	bts
@@ -18,14 +18,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	0481078c	4096	Dark Cavern (USA)	USA				M Network	action	1	bts
 	057440fe	4096	Quick Step! (USA)	USA				Imagic	action	2	bts
 	058c7dac	4096	Starmaster - International Edition (Europe)	Europe							b
-	0596c056	4096	Weltraum-Tunnel (Europe)	Europe							
+	0596c056	4096	Weltraum-Tunnel (Europe)	Europe							s
 	05bd78b1	16384	Free Play Florida 2017 (USA) (Pirate)	USA		Pirate					
 	05e98494	4096	Shootin' Gallery (Europe) (Proto)	Europe		Proto					s
 	0603e177	16384	Masters of the Universe - The Power of He-Man (USA)	USA				M Network	action	1	bts
 	066ec995	4096	Off Your Rocker (USA) (Proto)	USA		Proto		Amiga	action	4	bts
 	0748817d	8192	Six Pack (USA) (Proto)	USA		Proto				2	s
 	07594314	4096	Peek-A-Boo (USA) (Proto)	USA		Proto		Atari	education		bts
-	087afe6e	4096	Wizard of War (Europe)	Europe							b
+	087afe6e	4096	Wizard of War (Europe)	Europe							bs
 	0886a55d	8192	Star Wars - Return of the Jedi - Death Star Battle (USA)	USA				Parker Brothers	action	2	bts
 	093507d8	4096	Spitfire Attack (USA)	USA				Milton Bradley Co.	action	1	bts
 	0966e8ed	16384	Dan Kitchen's Tomcat - The F-14 Fighter Simulator (Europe)	Europe							ts
@@ -52,19 +52,19 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	10cfc6c0	4096	Dodge 'Em (Europe)	Europe				Atari	racing	2	bts
 	10d95426	4096	Video Pinball ~ Arcade Pinball (USA)	USA				Atari	arcade	2	bts
 	11396d94	16384	3-D Ghost Attack (USA) (Proto)	USA		Proto		Amiga	shooter		bs
-	1174cb1f	4096	Fire Fighter (Europe)	Europe							ts
+	1174cb1f	4096	Fire Fighter (Europe)	Europe							bts
 	1202427c	4096	Bugs (USA)	USA				Data Age	action	2	bts
 	121738f5	4096	Guardian (USA)	USA				Apollo, Inc.	action	2	bts
 	1228e48c	8448	Official Frogger, The (USA)	USA				Starpath Corporation	action	2	bts
 	12445c9e	4096	Spiders (USA) (Proto)	USA		Proto					
-	13197065	8192	E.T. - The Extra-Terrestrial (Europe)	Europe							ts
+	13197065	8192	E.T. - The Extra-Terrestrial (Europe)	Europe							bts
 	13da48fa	4096	Spider Fighter (Europe)	Europe							ts
 	13de1052	4096	Sheep It Up! - PAL (World)	World							bs
 	13e1c83d	4096	M.A.S.H (USA)	USA				Fox Video Games	action	2	bts
 	14cddac7	16384	Acid Drop (Europe)	Europe				Salu Ltd.	puzzle	1	bts
 	14f126c0	2048	MagiCard (USA)	USA				Computer Magic			bts
 	150709c2	2048	Brain Games (USA)	USA			1978	Atari	education	2	bts
-	152ee108	2048	Freeway (Europe)	Europe							ts
+	152ee108	2048	Freeway (Europe)	Europe							bts
 	1618565b	8192	Beamrider (USA)	USA			1984	Activision	action	1	bts
 	1619e222	4096	Reactor (USA)	USA				Parker Brothers	action	1	bts
 	16980cb8	4096	Mr. Postman (Europe)	Europe				Bit Corp.	platformer	1	bts
@@ -121,14 +121,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	25b78f89	8192	Polaris (USA)	USA			1983	Tigervision	action	2	bts
 	25c90ce7	4096	Airlock (USA)	USA				Data Age	platformer	2	bts
 	25efa169	4096	Universal Chaos (USA)	USA				Telegames	action	2	bts
-	264fd499	8192	Monkey Music (Unknown) (Proto)			Unknown|Proto	1982				
+	264fd499	8192	Monkey Music (Unknown) (Proto)			Unknown|Proto	1982				s
 	265aa87f	8192	Zaxxon (USA)	USA				Coleco Industries, Inc.	shooter	2	bts
 	26914ce0	65536	MegaBoy (USA)	USA				Dynacom	education		bts
 	26a3c844	4096	BASIC Programming (USA)	USA				Atari		1	bts
 	26b6bfef	2048	Boggle (USA) (Proto)	USA		Proto	1978	Atari	board	2	bts
 	26c5b6bd	4096	Cakewalk (Europe)	Europe				CommaVid, Inc.	action	1	bts
 	272ae37f	4096	Atari Video Cube (USA)	USA				Atari	puzzle	1	bts
-	272b8856	8192	Bugs Bunny (USA) (Proto 1)	USA		Proto 1		Atari2600.com	action	2	bs
+	272b8856	8192	Bugs Bunny (USA) (Proto 1)	USA		Proto 1		Atari2600.com	action	2	bts
 	27673d7c	8192	Pigs in Space - Starring Miss Piggy (USA)	USA				Atari	action	2	bts
 	27c6b897	8192	Alpha Beam with Ernie (Japan, USA) (En)	Japan,USA				Atari	education	2	bts
 	27d2df2c	16384	River Raid II (USA)	USA			1988	Activision	action	2	bts
@@ -155,7 +155,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	2c7b86b8	4096	Towering Inferno (USA)	USA				U.S. Games	action	2	bts
 	2cbbf3fe	8192	Mr. Do!'s Castle (USA)	USA			1984	Parker Brothers	action	1	bts
 	2d07ed77	4096	Wabbit (USA)	USA				Apollo, Inc.	action	2	bts
-	2db406dc	16384	Dukes of Hazzard (USA) (Proto)	USA		Proto		Atari	racing	1	bs
+	2db406dc	16384	Dukes of Hazzard (USA) (Proto)	USA		Proto		Atari	racing	1	bts
 	2e8b4b5f	4096	Berzerk (Japan, USA) (En)	Japan,USA				Atari	shooter	2	bts
 	2ef09f4a	8192	Xevious (USA) (Proto)	USA		Proto	1983	Atari	shooter	1	bts
 	2ef17b2e	4096	Enduro (USA)	USA				Activision	racing	1	bts
@@ -194,15 +194,15 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	3b73ee02	2048	Football (USA)	USA			1978	Atari	sports	2	bts
 	3ba0d9bf	8192	Frogger II - Threeedeep! (USA)	USA				Parker Brothers	action	1	bts
 	3bb2e71d	8192	Holey Moley (USA) (Proto)	USA		Proto		Atari2600.com	action	1	bts
-	3beda93b	4096	Boom Bang (Europe)	Europe							bs
+	3beda93b	4096	Boom Bang (Europe)	Europe							bts
 	3c4e3f41	4096	Cathouse Blues (USA)	USA				Mystique	action	1	bts
 	3c4f4f31	8192	Pole Position (USA)	USA							bts
 	3c5a1b5f	8192	RealSports Baseball (USA, Europe) (En,Fr,De,Es,It)	USA,Europe				Atari	sports	2	bts
 	3d1292f8	4096	Raft Rider (USA)	USA				U.S. Games	action	1	bts
-	3d59e3d2	16384	Off the Wall (Europe)	Europe							ts
+	3d59e3d2	16384	Off the Wall (Europe)	Europe							bts
 	3df33335	4096	Video Checkers ~ Checkers (USA)	USA				Atari	board	2	bts
 	3dfee54b	4096	Raumpatrouille (USA)	USA				Home Vision	shooter	1	bts
-	3e039461	4096	Tanzende Teller (Germany)	Germany							
+	3e039461	4096	Tanzende Teller (Germany)	Germany							s
 	3e55f3a1	4096	Keystone Kapers (USA)	USA				Activision	action	1	bts
 	3f59bb60	4096	Championship Soccer ~ Soccer (USA)	USA				Atari	sports	2	bts
 	3f6e7e0c	8192	Congo Bongo (USA)	USA				SEGA	platformer	2	bts
@@ -216,10 +216,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	420b8248	4096	Casino ~ Poker Plus (USA)	USA				Atari	board	4	bts
 	420ff853	4096	Mein Weg (Germany) (En)	Germany				Home Entertainment Suppliers	action	1	bts
 	42395399	4096	Air Raiders (Europe)	Europe				Telegames	shooter	1	bts
-	4264eb6a	4096	Adventures on GX-12 (Europe)	Europe							bs
+	4264eb6a	4096	Adventures on GX-12 (Europe)	Europe							bts
 	42a76f54	4096	Z-Tack (USA)	USA				Bomb	action	2	bts
 	42ad47bf	4096	Pitfall! - Pitfall Harry's Jungle Adventure (USA)	USA				Activision	platformer	1	bts
-	42b2dfa9	4096	Demon Attack (Europe)	Europe							ts
+	42b2dfa9	4096	Demon Attack (Europe)	Europe							bts
 	43a24f04	4096	Wustenschlacht (Germany)	Germany							
 	442d6289	4096	Depth Charge (USA) (Proto)	USA		Proto		Amiga	shooter		bts
 	44d16280	8192	Centipede (Europe)	Europe				Atari	action	1	bts
@@ -237,7 +237,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	47d4b652	4096	Bank Heist (Europe)	Europe				Fox Video Games	action	1	bts
 	4840d2b7	4096	Space Invaders (Europe)	Europe							ts
 	48d5991f	8192	Gremlins (USA)	USA				Atari	action	2	bts
-	49249eb3	4096	Video Pinball (Europe)	Europe							bs
+	49249eb3	4096	Video Pinball (Europe)	Europe							bts
 	4939ba40	4096	Cosmic Commuter (USA)	USA				Activision	action	1	bts
 	4947ef99	4096	Pac-Man (Europe)	Europe							ts
 	49739144	8192	Skate Boardin' (USA) (Activision Anthology - Remix Edition)	USA		Activision Anthology - Remix Edition		Absolute Entertainment	sports	1	bts
@@ -272,9 +272,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	517e5561	8448	Rabbit Transit (USA)	USA			1983	Starpath Corporation	action	2	bts
 	5224dc7b	4096	Sea Hawk (USA)	USA				Sancho	shooter	1	bts
 	52ff8027	4096	Journey Escape (USA)	USA				Data Age	action	2	bts
-	53f02c00	32768	Angry Video Game Nerd K.O. Boxing (World)	World					sports		b
+	53f02c00	32768	Angry Video Game Nerd K.O. Boxing (World)	World					sports		bs
 	54142e3e	4096	Q-bert (USA)	USA				Parker Brothers	action	1	bts
-	541fbe98	4096	Q-bert (Europe)	Europe							ts
+	541fbe98	4096	Q-bert (Europe)	Europe							bts
 	5456cdca	2048	Basic Math (Europe)	Europe				Atari	education	1	bts
 	54fc9eb2	4096	RealSports Volleyball (USA, Europe) (En,Fr,De,Es,It)	USA,Europe				Atari	sports	2	bts
 	551bdd37	4096	Lost Luggage (USA)	USA			1982	Apollo, Inc.	action	2	bts
@@ -295,10 +295,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	5b7ce555	16384	Ikari Warriors (USA)	USA				Atari	action	2	bts
 	5be003ad	4096	Sheep It Up! - NTSC (World)	World							bs
 	5c009ea0	4096	Hard-Head (USA) (Proto)	USA		Proto		Activision			bs
-	5c042596	4096	Cross Force (Europe)	Europe							ts
+	5c042596	4096	Cross Force (Europe)	Europe							bts
 	5c341787	2048	Othello (Europe)	Europe							ts
 	5c345bac	16384	Jr. Pac-Man (USA)	USA			1987	Atari	action	1	bts
-	5c4a04c8	4096	Bobby Is Going Home (Brazil) (En) (PAL)	Brazil		PAL		Bit Corp.	action	1	b
+	5c4a04c8	4096	Bobby Is Going Home (Brazil) (En) (PAL)	Brazil		PAL		Bit Corp.	action	1	bts
 	5c5447b9	16384	Midnight Magic (USA)	USA				Atari		2	bts
 	5c5b9e1a	4096	Snail Against Squirrel (Europe)	Europe				Bit Corp.	platformer	1	bts
 	5cb68fe5	4096	M.A.D. (USA)	USA				QuelleSoft	action	2	bts
@@ -306,7 +306,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	5cc921f6	8192	Battlezone (Europe)	Europe				Atari	shooter	1	bts
 	5cd666c2	4096	Mr. T + moderne Ritter, Der (Europe) (En,De)	Europe							b
 	5d3c699e	4096	Seahawk (Europe)	Europe				Sancho	shooter	1	bts
-	5d61b833	4096	Bogey Blaster (Europe)	Europe							bs
+	5d61b833	4096	Bogey Blaster (Europe)	Europe							bts
 	5ddd1eba	8192	synthcart (USA)	USA							bs
 	5df00a09	4096	Ski Hunt (Europe)	Europe				Home Vision	sports	1	bts
 	5e89b8af	12288	Wings (USA) (Proto)	USA		Proto		CBS Software			bts
@@ -343,7 +343,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6ae46a0c	8192	SwordQuest - FireWorld (USA)	USA				Atari	adventure	1	bts
 	6b0672a6	4096	SCRMNN (USA) (Proto)	USA		Proto		Activision			s
 	6b2a18ab	8192	Asteroids (USA)	USA							bts
-	6b71b32d	4096	Chess (Europe)	Europe							b
+	6b71b32d	4096	Chess (Europe)	Europe							bs
 	6bc47721	16384	Klax (USA)	USA				Atari	strategy	1	bts
 	6bcbcd37	4096	G.I. Joe - Cobra Strike (USA)	USA				Parker Brothers	shooter	3	bts
 	6be865a5	4096	Chopper Command (Europe)	Europe				Activision	action	2	bts
@@ -352,7 +352,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	6cf038fa	16384	Midnight Magic (Europe)	Europe							ts
 	6d0a475f	8192	E.T. - The Extra-Terrestrial (USA)	USA			1983	Atari	action	1	bts
 	6d61059f	4096	Alien (USA)	USA				Fox Video Games	action	1	bts
-	6e493f49	4096	Col 'N' (Europe)	Europe				Dimax	action	1	b
+	6e493f49	4096	Col 'N' (Europe)	Europe				Dimax	action	1	bts
 	6eb0d178	8192	Power Lords (USA) (Proto)	USA		Proto		Philips Interactive Media		1	bs
 	6ed2e636	8192	Beamrider (Europe)	Europe				Activision	action	1	bts
 	6ee721f7	8192	Skate Boardin' (USA)	USA				Absolute Entertainment	sports	1	bts
@@ -366,7 +366,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	711647f6	8192	Tempest (USA) (Proto)	USA		Proto		Atari	shooter		bts
 	711a2340	2048	Basketball (Europe)	Europe				Atari	sports	2	bts
 	7125a8b9	2048	Black Jack (Europe)	Europe				Sears	board	3	bts
-	71527c5d	4096	Frogger (Europe)	Europe							ts
+	71527c5d	4096	Frogger (Europe)	Europe							bts
 	71627b6d	4096	Space Invaders (Europe)	Europe							ts
 	716d9d1d	8192	Activision Decathlon, The (France)	France				Activision	sports	4	bs
 	71e814e9	8192	Miner 2049er Volume II (USA)	USA				Big Five Software	action	1	bts
@@ -379,7 +379,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	740800f3	2048	Stampede (USA)	USA			1981	Activision	action	1	bts
 	742ac749	8192	Popeye (Europe)	Europe							ts
 	74cc37d4	4096	Challenge of.... NEXAR, The (USA)	USA				Spectravision	action	1	bts
-	74fe8262	4096	Angriff der Luftflotten (Germany)	Germany							bs
+	74fe8262	4096	Angriff der Luftflotten (Germany)	Germany							bts
 	75ab6ba8	4096	I.Q. Memory Teaser (Europe)	Europe				Home Vision	puzzle		bts
 	7667e739	8192	Pengo (USA)	USA				Atari	action	2	bts
 	7690b0c3	4096	China Syndrome (Europe)	Europe				Spectravision	action	1	bts
@@ -397,22 +397,22 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	7a8e4ec7	4096	Fire Fly (USA)	USA				Mythicon, Inc.	action	2	bts
 	7aa79d1e	4096	Bank Heist (USA)	USA				Fox Video Games	action	1	bts
 	7ac3c700	4096	Carnival (USA)	USA				Coleco Industries, Inc.	action	2	bts
-	7afb2277	2048	Bloody Human Freeway (USA) (Proto)	USA		Proto		Activision	platformer		bs
-	7b4b7eaf	4096	Astrowar (Brazil) (En)	Brazil				Goliath	shooter	1	b
+	7afb2277	2048	Bloody Human Freeway (USA) (Proto)	USA		Proto		Activision	platformer		bts
+	7b4b7eaf	4096	Astrowar (Brazil) (En)	Brazil				Goliath	shooter	1	bts
 	7bdd9912	8192	Private Eye (Europe)	Europe							ts
 	7bee5800	2048	Combat (Europe)	Europe				Atari	action	2	bts
 	7c81e726	4096	Wall Jump Ninja (World) (v1.1) (PAL)	World	v1.1	PAL	2016				bs
 	7cc6c991	8192	Mind Maze (USA)	USA				Atari	education	1	bts
 	7d287f20	8192	Popeye (USA)	USA				Parker Brothers	action	2	bts
-	7e9152bc	4096	Fox & Goat (Europe)	Europe							bs
+	7e9152bc	4096	Fox & Goat (Europe)	Europe							bts
 	7eef9ac0	4096	Racquetball (USA)	USA				Apollo, Inc.	sports	2	bts
 	7ef3236a	8192	Spike's Peak (Europe)	Europe							ts
 	7efe0286	8192	Saboteur (USA) (Proto)	USA		Proto	1983	AtariAge	action	1	bts
 	7f177e4c	32768	Carrot Kingdom (World) (Rev B)	World	Rev B						b
 	7f77afc9	2048	Indy 500 (Europe)	Europe							bs
-	7fa61fa0	8192	Aquaventure (Brazil) (En) (Proto)	Brazil		Proto		Atari	action	1	ts
+	7fa61fa0	8192	Aquaventure (Brazil) (En) (Proto)	Brazil		Proto		Atari	action	1	bts
 	813f00f6	2048	Kaboom! (USA)	USA			1981	Activision	action	2	bts
-	8155dccf	4096	Oystron (World)	World				Hozer Video Games	action	1	b
+	8155dccf	4096	Oystron (World)	World				Hozer Video Games	action	1	bts
 	8172299e	4096	Atari Video Cube (USA, Europe) (Atari Anthology)	USA,Europe		Atari Anthology		Atari	puzzle	1	bts
 	81f1e5dd	4096	Base Attack (Europe)	Europe				Home Vision	shooter	2	bts
 	820ea8a2	8192	Star Trek - Strategic Operations Simulator (USA)	USA				SEGA	action	1	bts
@@ -420,7 +420,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	83900281	16384	Dark Chambers (USA)	USA				Atari	action	2	bts
 	83b4eb19	4096	Sea Battle (USA)	USA				M Network	strategy	2	bts
 	83d8a362	4096	Pompeii (USA) (Proto)	USA		Proto		Apollo, Inc.			bts
-	856a6efb	4096	Vault Assault (USA)	USA				Self-published	action	1	bs
+	856a6efb	4096	Vault Assault (USA)	USA				Self-published	action	1	bts
 	85706802	4096	Atlantis (Europe)	Europe				Imagic	action	2	bts
 	859eff2b	8192	Robin Hood (Europe)	Europe							ts
 	85b8e00f	32768	Princess Rescue (World) (PAL)	World		PAL					
@@ -450,7 +450,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8c65298a	4096	Turmoil (USA)	USA				Fox Video Games	action	1	bts
 	8c68f2ae	4096	Surfer's Paradise - But Danger Below! (Europe)	Europe				Video Gems	sports	1	bts
 	8cabe1fd	8192	Combat Two (USA) (Proto)	USA		Proto		Atari	action	2	bts
-	8cf511a4	4096	Abre-te, Sesamo! (Brazil) (En)	Brazil				Zimag	action	1	
+	8cf511a4	4096	Abre-te, Sesamo! (Brazil) (En)	Brazil				Zimag	action	1	bs
 	8d05d61b	4096	Dice Puzzle (USA)	USA				Sancho	puzzle	1	bts
 	8d3025dc	16384	Commando (USA)	USA				Activision	shooter	2	bts
 	8d3c887b	8192	Quadrun (USA)	USA				Atari	action	1	bts
@@ -478,11 +478,11 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	928e4b47	8192	Bionic Breakthrough (USA) (Proto)	USA		Proto		Atari	action		bts
 	92f91d36	4096	Burning Desire (USA)	USA				Mystique		1	bts
 	931a0bdc	8192	3-D Genesis (USA) (Proto)	USA		Proto		Amiga	action		bs
-	93217704	8192	Defender II (USA)	USA							bs
+	93217704	8192	Defender II (USA)	USA							bts
 	936a596d	4096	Star Strike (USA)	USA				Mattel Electronics	action	1	bts
 	939550e7	8192	Star Wars - Return of the Jedi - Ewok Adventure (USA) (Proto)	USA		Proto		Parker Brothers	shooter	2	bts
 	93b17c39	4096	Sneak 'n Peek (USA)	USA				U.S. Games	puzzle	2	bts
-	93c49a58	4096	3-D Zapper (USA) (Proto)	USA		Proto	1982	U.S. Games Corporation / Vidtec	shooter	1	
+	93c49a58	4096	3-D Zapper (USA) (Proto)	USA		Proto	1982	U.S. Games Corporation / Vidtec	shooter	1	bs
 	93c9eb47	16384	Secret Quest (USA)	USA			1989	Atari	action	1	bts
 	93da13cc	8192	Fathom (USA)	USA				Imagic	action	1	bts
 	943e8e12	8192	Alpha Beam with Ernie (Europe)	Europe							bts
@@ -500,11 +500,11 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	97ba488f	8192	Cookie Monster Munch (USA)	USA				Atari	education	2	bts
 	991d2348	32768	Fatal Run (Europe)	Europe				Atari	racing	1	bts
 	99365f26	2048	Laser Blast (USA)	USA			1981	Activision	action	1	bts
-	99a2a654	4096	Bobby Is Going Home (USA)	USA				Bit Corp.	action	1	bts
+	99a2a654	4096	Bobby Is Going Home (USA)	USA				Bit Corp.	action	1	bs
 	99c240c1	4096	Great Escape (USA)	USA			1983	Bomb	shooter	1	bts
 	9a08fc7c	8192	Go Fish! (World) (PAL)	World		PAL					b
 	9a346ce2	4096	Save the Whales (USA) (Proto)	USA		Proto		Fox Video Games	action	2	bts
-	9a8505b6	32768	Angry Video Game Nerd K.O. Boxing (World) (PAL 60hz)	World		PAL 60hz					b
+	9a8505b6	32768	Angry Video Game Nerd K.O. Boxing (World) (PAL 60hz)	World		PAL 60hz					bs
 	9a98888c	4096	Skindiver (Europe)	Europe			1983	Sancho	action	1	bts
 	9ac6a295	4096	Wall Ball (USA)	USA				Avalon Hill	action	1	bts
 	9aee6e8e	4096	River Raid (Europe)	Europe							ts
@@ -560,14 +560,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	a8ebe2dc	4096	Quick Step (Europe)	Europe							bs
 	a9400431	4096	Birthday Mania (USA) (Robert A. Tokar)	USA		Robert A. Tokar		Anthony Tokar		1	bs
 	a970b3e3	4096	Solar Storm (USA)	USA				Imagic	action	2	bts
-	aa168aaa	4096	Dschungel Boy (Europe)	Europe							s
-	aa4d1492	4096	Fire Birds (Europe)	Europe							bs
+	aa168aaa	4096	Dschungel Boy (Europe)	Europe							bts
+	aa4d1492	4096	Fire Birds (Europe)	Europe							bts
 	aa62d961	4096	Haunted House (USA)	USA				Atari	adventure	1	bts
 	aa7648f3	8192	Vanguard (Europe)	Europe							ts
 	ab0f6091	8192	Monster Cise (USA) (Proto)	USA		Proto					bts
 	ab24d73e	2048	Space Jockey (USA)	USA				U.S. Games	action	1	bts
 	ab3a2b77	4096	Assault (USA)	USA				Bomb	action	1	bts
-	ab9db991	4096	kleine Bar, Der (Germany)	Germany							
+	ab9db991	4096	kleine Bar, Der (Germany)	Germany							bts
 	ac0a9ce0	4096	Karate (USA)	USA				Froggo Games Corporation	sports	2	bts
 	ac2920ef	4096	Squirrel ~ O Esquilo (USA)	USA				Bit Corp.	platformer	1	bts
 	ac80976b	4096	Missile Control (Europe)	Europe				Video Gems	action	1	bts
@@ -580,7 +580,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	add0115d	4096	McDonald's - Golden Arches Adventure (USA) (Proto)	USA		Proto		Parker Brothers	action	1	bts
 	add0b98a	8192	Porky's (USA)	USA				Fox Video Games	action	1	bts
 	ae15c45d	2048	Zoo Keeper Sounds (USA) (Proto)	USA		Proto		AtariAge			bts
-	ae444f76	8192	Donkey Kong Junior (Australia) (En,De)	Australia							ts
+	ae444f76	8192	Donkey Kong Junior (Australia) (En,De)	Australia							bts
 	ae897e53	2048	Breakout (Europe)	Europe							bts
 	ae915725	8192	Dumbo's Flying Circus (USA) (Proto)	USA		Proto		Prototype	adventure	1	bts
 	aeaabe99	8192	Realsports Soccer (Europe)	Europe							bs
@@ -589,12 +589,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	aff3b46e	4096	Star Voyager (World)	World							ts
 	b028e338	2048	Night Driver (Europe)	Europe							ts
 	b0555578	8192	Big Bird's Egg Catch (Europe)	Europe				Atari	education	2	bts
-	b0ae97ec	4096	Motocross (Europe) (Suntek)	Europe		Suntek					b
+	b0ae97ec	4096	Motocross (Europe) (Suntek)	Europe		Suntek					bs
 	b0e53814	4096	Air Raid (USA)	USA				Men-A-Vision	shooter	1	bts
 	b0f20d31	4096	Super Breakout (USA)	USA				Atari	action	2	bts
 	b13ec413	2048	Freeway (USA)	USA			1981	Activision	action	2	bts
 	b1497e10	8192	Miss Piggy's Wedding (USA) (Proto)	USA		Proto		Atari	action		bts
-	b1722fb0	4096	Defender (Europe)	Europe							ts
+	b1722fb0	4096	Defender (Europe)	Europe							bts
 	b1a6a23e	4096	Bumper Bash (USA)	USA			1983	Spectravision	arcade	1	bts
 	b1b11806	4096	Halloween (USA)	USA				Wizard Video Games	action	1	bts
 	b1cb7cdc	2048	Codebreaker (Europe)	Europe				Atari	puzzle	2	bts
@@ -629,9 +629,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	b89aaeaf	8192	Good Luck, Charlie Brown (USA) (Proto)	USA		Proto		Atari			bs
 	b89aff8b	4096	Shootin' Gallery (USA)	USA				Imagic	shooter	1	bts
 	b92c49e3	8448	Suicide Mission (USA)	USA			1982	Arcadia Systems	action	2	bts
-	b93a7346	4096	Eddy Langfinger, der Museumsdieb (Germany)	Germany							
+	b93a7346	4096	Eddy Langfinger, der Museumsdieb (Germany)	Germany							bts
 	b959a92f	4096	Mission 3,000 A.D. (USA)	USA				Bit Corp.	action	1	bts
-	b99fc2bf	8192	Go Fish! (World)	World				AtariAge	action		b
+	b99fc2bf	8192	Go Fish! (World)	World				AtariAge	action		bs
 	b9ab57e6	8192	Kangaroo (USA)	USA				Atari	action	2	bts
 	b9cd3f86	16384	Summer Games (USA)	USA				Epyx	sports	8	bts
 	b9d549a2	4096	International Soccer (USA)	USA				M Network	sports	2	bts
@@ -659,7 +659,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c183fbbc	16384	BurgerTime (USA)	USA				Mattel Electronics	platformer	2	bts
 	c1da05f6	4096	Zoo Fun (USA)	USA				Home Vision	platformer	1	bts
 	c207f43e	4096	BASIC Programming (Europe)	Europe				Atari		1	bts
-	c22cd3bc	16384	Double Dunk (Europe)	Europe							ts
+	c22cd3bc	16384	Double Dunk (Europe)	Europe							bts
 	c29f7285	16384	Radar Lock (USA)	USA				Atari	action	1	bts
 	c2bcc789	4096	Hangman ~ Spelling (USA)	USA				Atari	strategy	2	bts
 	c2dbcefe	4096	Confrontation (USA) (Proto)	USA		Proto		Answer Software	strategy		bts
@@ -674,7 +674,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	c4f16d4d	4096	Frisco (USA)	USA				Home Vision	action		bts
 	c53d0352	16384	California Games (Europe)	Europe				Epyx	sports	8	bts
 	c5b29962	4096	Crypts of Chaos (USA)	USA				Fox Video Games	action	1	bts
-	c6b6bce5	4096	Feuerwehr im Einsatz (Germany)	Germany							bs
+	c6b6bce5	4096	Feuerwehr im Einsatz (Germany)	Germany							bts
 	c6b82fc6	4096	Pharaoh's Curse (Europe)	Europe				TechnoVision	action	1	bts
 	c6d30567	4096	Lilly Adventure (USA)	USA				Home Vision	platformer	1	bts
 	c7734be6	4096	Sorcerer (USA)	USA				Mythicon, Inc.	action	2	bts
@@ -708,7 +708,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	cb864b21	8448	Going-Up (USA) (Proto)	USA		Proto					bs
 	cbc01134	8192	Ms. Pac-Man (Europe)	Europe							ts
 	cbc87a48	2048	Slot Racers (Europe)	Europe							bs
-	cbeb7a56	4096	Black Hole (Germany)	Germany							b
+	cbeb7a56	4096	Black Hole (Germany)	Germany							bts
 	cc6a454a	2048	Video Olympics (Europe)	Europe							b
 	cc6e0f22	4096	Sky Skipper (USA)	USA				Parker Brothers	action	1	bts
 	ccc82dd0	16384	Millipede (USA)	USA				Atari	shooter	1	bts
@@ -716,7 +716,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ccf597d8	8192	Pressure Cooker (USA)	USA				Activision	action	2	bts
 	cde3530e	8192	Stargate (USA)	USA			1984	Atari	shooter	1	bts
 	ce5097fd	4096	Threshold (USA)	USA				Tigervision	action	2	bts
-	ceddf26b	4096	Actionauts (USA) (Proto)	USA		Proto	1984	Imagic	simulation	1	
+	ceddf26b	4096	Actionauts (USA) (Proto)	USA		Proto	1984	Imagic	simulation	1	bs
 	cf174b57	4096	Warlords (USA)	USA				Sears	action	4	bts
 	cf7f8944	2048	Air-Sea Battle (Europe)	Europe				Sears	shooter	2	bts
 	cfebef9e	8192	Wing War (Europe)	Europe				Imagic	action	1	bts
@@ -732,7 +732,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d1efe8bb	2048	Gamma-Attack (USA)	USA				Gammation	action	2	bts
 	d214f241	4096	Astroblast (USA)	USA				M Network	shooter	2	bts
 	d23cd66c	4096	London Blitz (USA)	USA				Avalon Hill	strategy	1	bts
-	d26b820b	2048	Dragster (Europe)	Europe							ts
+	d26b820b	2048	Dragster (Europe)	Europe							bts
 	d28afb2c	8192	Tapper (USA)	USA				SEGA	action	2	bts
 	d2a330a3	4096	Circus Atari (Japan, USA) (En)	Japan,USA			1980	Atari	adventure	2	bts
 	d2a620c9	8192	Burying E.T. (World)	World							
@@ -742,12 +742,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d32ef4ac	4096	Skydiver (Europe)	Europe							bs
 	d35b22f9	4096	TRON - Deadly Discs (USA)	USA				Mattel Electronics	action	1	bts
 	d37f3fb3	4096	Squeeze Box (USA)	USA				U.S. Games	action	1	bts
-	d3e48afe	4096	Ente und der Wolf, Die (Germany)	Germany							
+	d3e48afe	4096	Ente und der Wolf, Die (Germany)	Germany							bts
 	d3f6a968	8192	Stargate (Europe)	Europe							ts
 	d457b245	16384	Sentinel (USA)	USA				Atari	action	1	bts
-	d485e58c	4096	Gangster Alley (Europe)	Europe							ts
+	d485e58c	4096	Gangster Alley (Europe)	Europe							bts
 	d48ebac0	2048	Basic Math (USA)	USA				Atari	education	1	bts
-	d5622d0b	16384	Crystal Castles (Europe)	Europe							ts
+	d5622d0b	16384	Crystal Castles (Europe)	Europe							bts
 	d57d3189	65536	Zippy the Porcupine (World) (v2.0)	World	v2.0						bs
 	d5a5eb9e	4096	Plaque Attack (USA)	USA				Activision	education	2	bts
 	d5bfa09b	4096	Exocet (Netherlands) (En)	Netherlands							bts
@@ -781,8 +781,8 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ddc9a881	4096	Pac-Man (USA)	USA				Namco	action	2	bts
 	ddff6850	16384	Winter Games (USA)	USA				Epyx	sports	8	bts
 	de97103d	8192	Super Cobra (USA)	USA				Parker Brothers	shooter	1	bts
-	dee8e883	4096	Gorf (Europe)	Europe							ts
-	df3657f2	4096	Fussball (Germany)	Germany							
+	dee8e883	4096	Gorf (Europe)	Europe							bts
+	df3657f2	4096	Fussball (Germany)	Germany							bts
 	df96102b	8192	Robin Hood (USA)	USA				Xonox	action	2	bts
 	dfa1c825	4096	Yars' Revenge (USA)	USA			1981	Atari	shooter	2	bts
 	e05fe273	8192	Raiders of the Lost Ark (USA)	USA				Atari	adventure	1	bts
@@ -809,9 +809,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	e6dabc1b	8192	Tempest (USA) (Proto) (Atari Anthology)	USA		Proto|Atari Anthology		Atari	shooter		s
 	e71358d3	8192	Battlezone (Europe)	Europe							bts
 	e74f1b59	2048	Checkers (USA)	USA			1980	Activision	strategy	2	bts
-	e7514705	4096	Apples and Dolls (Brazil) (En)	Brazil				Zimag	action	1	bs
+	e7514705	4096	Apples and Dolls (Brazil) (En)	Brazil				Zimag	action	1	bts
 	e78fe552	4096	Encounter at L-5 (USA)	USA				Data Age	shooter	2	bts
-	e7af7d8e	8192	Galaxian (Europe)	Europe							ts
+	e7af7d8e	8192	Galaxian (Europe)	Europe							bts
 	e8189eeb	4096	Bachelorette Party (USA)	USA				Mystique	action	2	bts
 	e81e232a	4096	Red Sea Crossing (USA)	USA			1983	Steve Stack, Inc.	action	1	bts
 	e83f5848	4096	Missile War ~ Astro War ~ Astrowar (Europe)	Europe				Goliath	shooter	1	bts
@@ -833,7 +833,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ec389caa	4096	Texas Chainsaw Massacre, The (USA)	USA				Wizard Video Games	action	1	bts
 	ec959bf2	8192	Tutankham (USA)	USA				Parker Brothers	action	2	bts
 	ecd891b3	4096	Crackpots (USA)	USA				Activision	shooter	2	bts
-	ed030be2	4096	Springteufel, Die (Germany)	Germany							
+	ed030be2	4096	Springteufel, Die (Germany)	Germany							bts
 	ed346394	65536	Zippy the Porcupine (World) (v2.0) (PAL)	World	v2.0	PAL					
 	ed778991	12288	Mountain King (USA)	USA				CBS Software	platformer	1	bts
 	ee7b80d1	16384	Dig Dug (USA)	USA				Atari	action	1	bts
@@ -862,7 +862,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f2b43ef2	16384	Radar Lock (Europe)	Europe							ts
 	f331b069	4096	Donkey Kong (USA)	USA				Coleco Industries, Inc.	platformer	1	bts
 	f33a9a2d	4096	Deadly Duck (USA)	USA				Fox Video Games	shooter	1	bts
-	f394a9bb	8192	Pleiades (USA) (Proto 2)	USA		Proto 2	1983				
+	f394a9bb	8192	Pleiades (USA) (Proto 2)	USA		Proto 2	1983				s
 	f497456e	4096	Fire Spinner (USA)	USA				Suntek	action		bts
 	f5802a6c	8192	Xevious (USA) (Proto)	USA		Proto	1984	Atari	shooter	1	bts
 	f5e1af92	4096	Frogger (USA)	USA				Parker Brothers	action	2	bts
@@ -889,12 +889,12 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	fbc1911d	4096	Spider Maze (USA)	USA				Quelle	platformer	2	bts
 	fc11bf67	4096	Jawbreaker (USA)	USA				Tigervision	action	2	bts
 	fc141c20	4096	Pooyan (Europe)	Europe							ts
-	fc2d83ac	4096	Enduro (Europe)	Europe							ts
+	fc2d83ac	4096	Enduro (Europe)	Europe							bts
 	fc35704b	4096	Armor Ambush (USA)	USA				M Network	shooter	2	bts
 	fca9c17b	4096	Stargunner (USA)	USA			1982	Telesys	shooter	2	bts
 	fd0c8bfc	33792	Escape from the Mindmaster (USA)	USA			1982	Starpath Corporation	action	1	bts
 	fd8c81e5	8192	Tooth Protectors (USA)	USA				Johnson & Johnson	action	1	bts
-	fdaa9d20	4096	Gas Hog ~ Piraten Schiff (Europe)	Europe							b
+	fdaa9d20	4096	Gas Hog ~ Piraten Schiff (Europe)	Europe							bs
 	fdf79a60	4096	Death Trap (USA)	USA				Avalon Hill	strategy	1	bts
 	fe24be60	4096	Pooyan (USA)	USA				Konami	shooter	2	bts
 	fea0d6d5	2048	Bowling (USA)	USA			1978	Atari	sports	2	bts

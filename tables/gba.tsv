@@ -33,7 +33,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	16d294d1	33554432	Shiruike II - Yu Meiren (Taiwan)	Taiwan							
 	1821da49	33506864	BeatBeast (World) (GBA Jam 2024)	World		GBA Jam 2024					bts
 	1822f291	17901224	Trials of Chaos (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	18ce5322	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							b
+	18ce5322	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							bts
 	18f2166d	5125100	Misfortune Advance (World)	World							
 	1a1397de	1823864	Another World (World) (Fr) (v1.2)	World	v1.2						b
 	1b463c9e	7609632	Uranus Zero EV (World) (En,Fr) (v1.1)	World	v1.1						
@@ -85,22 +85,22 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	3ac16d5c	1057008	Ring Dash (World)	World							
 	3b936e97	784216	notenogram (World) (GBA Jam 2022)	World		GBA Jam 2022					b
 	3c31501c	3482456	Butano Fighter (World)	World							bts
-	3db7a213	262144	Action Replay GBX (Europe) (En,Fr,De,It) (v3.1)	Europe	v3.1						b
+	3db7a213	262144	Action Replay GBX (Europe) (En,Fr,De,It) (v3.1)	Europe	v3.1						bts
 	3e1705e2	33554432	Master System 106-in-1 (World) (Pirate)	World		Pirate					
 	3e1b693a	33554432	Spider-Man 3 (USA)	USA							bts
 	3e276294	16777216	Yu-Gi-Oh! - Day of the Duelist - World Championship Tournament 2005 (Europe) (En,Ja,Fr,De,Es,It) (Early Days Collection)	Europe		Early Days Collection					
 	3f127891	7957428	Varooom 3D (World) (GBA Jam 2021)	World		GBA Jam 2021					bs
 	3f3025dc	4176236	Cronela's Mansion (World) (Demo 1)	World		Demo 1					
 	3f7108ec	3454668	Ayu Ayu Panic Advance (World) (v1.02)	World	v1.02						
-	3fc75439	1048576	Action Replay MAX (Europe)	Europe							
+	3fc75439	1048576	Action Replay MAX (Europe)	Europe							bts
 	401e10ea	3690631	Turok Advance (Unknown) (Proto) (Earlier)			Unknown|Proto|Earlier					bts
 	41ea5b0b	1775856	Anguna - Warriors of Virtue (World) (v0.95) (Itch.io)	World	v0.95	Itch.io					bs
 	42346d49	8618976	Green Memories (World) (v1.5.0) (Flash64)	World	v1.5.0	Flash64					
-	4304bd2d	262144	Action Replay (Europe) (En,Fr,De,It) (v3.3)	Europe	v3.3						b
+	4304bd2d	262144	Action Replay (Europe) (En,Fr,De,It) (v3.3)	Europe	v3.3						bts
 	4431021a	543552	BoulderCrash GBA (World)	World							
 	44e603a2	92616	Stepper (World) (v1.8)	World	v1.8						
 	44ea10fa	2278832	Powder (World) (v1.18)	World	v1.18						bts
-	45bb6f4e	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							b
+	45bb6f4e	262144	Action Replay GBX (Europe) (En,Fr,De,It)	Europe							bts
 	4683dbb5	33554432	Ultraman - Confrontation Between Justice and Evil (Russia)	Russia							
 	46ad658a	485108	Flood (World) (Proto)	World		Proto					
 	46d31560	3986555	Galacard Advance (World)	World							
@@ -115,14 +115,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	4e6e3e92	1539888	Army Men - Sarge's Heroes (USA, Europe) (Proto 7)	USA,Europe		Proto 7					
 	4ee84f31	336456	ZenF (World) (v1.1)	World	v1.1						
 	4f39c174	33554432	Harry Potter Collection (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da)	Europe							bts
-	4f3e7427	131072	Xploder Advance (Europe)	Europe							
+	4f3e7427	131072	Xploder Advance (Europe)	Europe							ts
 	4ffa611d	1449956	With the Last Moonbeam (World)	World							bts
 	51ef4700	33554432	Digimon - Ruby and Sapphire (USA)	USA							
 	5247772c	8388608	Megaman - Battle Network 5 - Team Colonel (Europe) (Virtual Console)	Europe		Virtual Console		Capcom	rpg	2	bts
 	52957c3a	524288	Manolo & Benito (World)	World							
 	52dac8c6	1365740	Airball (World) (v1.3)	World	v1.3						
 	52f463fe	33554432	Crayon Shin-chan - Densetsu o Yobu Omake no Miyako Shockgaan! (Japan)	Japan							bts
-	53437bd0	1125492	Mooncat's Trio (World) (v1.2)	World	v1.2						
+	53437bd0	1125492	Mooncat's Trio (World) (v1.2)	World	v1.2						b
 	534a0f4d	1930492	uCity Advance (World) (v1.0.2)	World	v1.0.2						bs
 	536669c1	8388608	Digimon Rury (USA)	USA							
 	53d4f7c5	4237460	Rick Dangerous (World)	World							
@@ -136,7 +136,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	5a5ef8e3	4194304	Lord of the Rings, The - The Return of the King (USA)	USA							bts
 	5a64b473	8350032	Kien (World) (Incube8 Games)	World		Incube8 Games					b
 	5aa30d90	3336260	Luggage Retrieval Officer (World)	World							b
-	5ad72359	262144	Action Replay GBX (Europe)	Europe							b
+	5ad72359	262144	Action Replay GBX (Europe)	Europe							bts
 	5be69b8d	524288	Metal Warrior 4 - Agents of Metal (World) (v1.1)	World	v1.1						bts
 	5c1fb22d	6235380	Sips (World) (GBA WinterJam 2023)	World		GBA WinterJam 2023					bs
 	5c369367	3445528	Dungeon Durban (World) (v1.1.0)	World	v1.1.0						
@@ -201,7 +201,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	892347d4	33554432	Hali Bote IV (Taiwan)	Taiwan							
 	8aeb0a4b	31810136	Kirby Slide + (World)	World							
 	8c3b3702	5231624	World of Zoink (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	8c9a56c4	1123908	Mooncat's Trio (World) (v1.1)	World	v1.1						
+	8c9a56c4	1123908	Mooncat's Trio (World) (v1.1)	World	v1.1						b
 	8d780224	33554432	Legend of Spyro, The - The Eternal Night (USA) (En,Fr)	USA							bts
 	8dbe63b7	673964	Hex Advance (World) (Proto)	World		Proto					
 	8e0a9112	33554432	Sonic 3 - Fighter Sonic (USA)	USA							
@@ -212,7 +212,7 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	8f47fa54	4194304	Zook Man ZX4 (Taiwan)	Taiwan							
 	8f482df4	33554432	Harry Potter IV (USA)	USA							
 	8ff9915b	3345358	Time for The Chickens to Go to Sleep (World) (Auto Demo) (GBA Jam 2021)	World		Auto Demo|GBA Jam 2021					
-	9027917f	8388608	Qwak (Europe) (En,Fr,De,Es,It)	Europe			2006	Jamie Woodhouse	action	1	bs
+	9027917f	8388608	Qwak (Europe) (En,Fr,De,Es,It)	Europe			2006	Jamie Woodhouse	action	1	bts
 	91344285	304344	Bounty Hunter X (World)	World							
 	91768d65	5732592	Trogdor! (World) (v3.1)	World	v3.1						
 	91d29e6f	347752	Cat-Venture (World) (Demo 2)	World		Demo 2					
@@ -227,10 +227,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	98235433	33554432	Happy Feet (USA) (En,Fr)	USA							bts
 	9923c8df	10005152	Work Life (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	9ab229b1	908700	Necropolis (World) (GBA Jam 2021)	World		GBA Jam 2021					bts
-	9ad94c62	262144	GameShark GBA (USA)	USA							
+	9ad94c62	262144	GameShark GBA (USA)	USA							ts
 	9b76b90b	33554432	Crash & Spyro Superpack - Spyro Orange - The Cortex Conspiracy + Crash Bandicoot Purple - Ripto's Rampage (USA)	USA							bts
 	9b777cba	4194304	Apotris (World) (v4.1.0)	World	v4.1.0						bts
-	9c249666	1048576	Pro Action Replay (Japan)	Japan							
+	9c249666	1048576	Pro Action Replay (Japan)	Japan							bts
 	9c5d3395	3377424	Dungeon Durban (World) (v1.0.1)	World	v1.0.1						
 	9cc88417	1924948	uCity Advance (World)	World							bs
 	9dc4dc05	4194304	Rockman & Crystal (USA)	USA							
@@ -257,10 +257,10 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	ac355418	8388608	Shuma Guaishou - Hongbaoshi Ban (Taiwan)	Taiwan							
 	ad17d41e	4194304	Digimon Sapphire (USA)	USA							
 	ad634c54	499440	CCCP (World)	World							
-	ad71f6ff	131072	Xploder Advance (Europe)	Europe							
+	ad71f6ff	131072	Xploder Advance (Europe)	Europe							ts
 	ada914c3	4194304	Ebobo (World)	World							
 	adbcba92	7610684	Uranus Zero EV (World) (En,Fr)	World							
-	ae3fa4b1	8616724	Green Memories (World) (v1.5.0)	World	v1.5.0						
+	ae3fa4b1	8616724	Green Memories (World) (v1.5.0)	World	v1.5.0						bts
 	aec144b3	52520	Donsol (World)	World							b
 	af572de8	15894868	Skyland (World) (Proto 2)	World		Proto 2					
 	afdf2c03	371136	Brush Rush (World) (Proto) (GBA WinterJam 2023)	World		Proto|GBA WinterJam 2023					
@@ -313,14 +313,14 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	d0ffe138	33554432	Shrek Prezessin (Russia)	Russia							
 	d271c516	16075456	Skyland (World) (Proto 4)	World		Proto 4					
 	d3f841f3	8388608	Moorhuhn Jagd (Europe) (Proto)	Europe		Proto					
-	d48d5587	131072	X-Terminator Advance (Japan)	Japan							
+	d48d5587	131072	X-Terminator Advance (Japan)	Japan							bts
 	d492de63	449396	Building Bomber (World)	World							
 	d4f6c94d	33554432	My Animal Centre in Africa (Europe) (En,Fr,De,Es,It)	Europe							bts
 	d5275f91	1571216	Discrete Orange (World) (Demo 2)	World		Demo 2					
 	d52aa1cf	706248	GBA Asteroids (World) (GBA Jam 2024)	World		GBA Jam 2024					
 	d6260d4c	262144	Action Replay GBX (Germany)	Germany							
 	d7046500	6053920	Sekhmet's Playground (World) (GBA Jam 2024)	World		GBA Jam 2024					
-	d71dbca6	262144	GameShark GBA (USA)	USA							
+	d71dbca6	262144	GameShark GBA (USA)	USA							ts
 	d72c620f	33554432	Rayman IV (USA)	USA							b
 	d8295e43	1464936	Army Men - Sarge's Heroes (USA, Europe) (Proto 3)	USA,Europe		Proto 3					
 	d8d17420	10436680	Hexes (World)	World							
@@ -365,9 +365,9 @@ code	crc	size	name	region	rev	tags	year	publisher	genres	players	kinds
 	f40e19a9	16777216	Konjiki no Gashbell!! - Unare! Yuujou no Zakeru 2 (Japan) (Rev 1)	Japan	Rev 1						bts
 	f4641711	33554432	Renzhe Shen Gui 2 (Taiwan)	Taiwan							
 	f4942faa	2077496	Gambit Advance (World) (v1.1)	World	v1.1						
-	f4ec1ad4	1933560	uCity Advance (World) (v1.0.3)	World	v1.0.3						
+	f4ec1ad4	1933560	uCity Advance (World) (v1.0.3)	World	v1.0.3						bs
 	f5757128	2153332	Gren's GBA Game Pack (World)	World							
-	f5b2f65e	65536	CodeBreaker (USA)	USA							
+	f5b2f65e	65536	CodeBreaker (USA)	USA							bts
 	f5cd5c7c	291556	Army Men - Sarge's Heroes (USA, Europe) (Proto 1)	USA,Europe		Proto 1					
 	f5d36ad2	5418248	Celeste Classic (World) (v1.1)	World	v1.1						bts
 	f70ebb99	16777216	Kirby & The Amazing Mirror (USA) (Virtual Console)	USA		Virtual Console	2004	Nintendo	platformer	4	bts
@@ -1026,7 +1026,7 @@ AGAJ	6c20ea42	4194304	Gradius Generation (Japan)	Japan			2002	Konami	shooter	1	b
 AGAP	3722bdfa	4194304	Gradius Advance (Europe)	Europe				Konami	shooter	1	bts
 AGBJ	8904b833	4194304	Animaniacs - Hollywood Hypnotics (Europe) (En,Fr,De,Es,It) (Proto)	Europe		Proto					
 AGBJ	954d2619	2273956	Yoshi Sample (Japan) (En) (SDK 3.0) (Tech Demo)	Japan		SDK 3.0|Tech Demo					ts
-AGBJ	a1b64f16	131072	GBA AV Adapter (China)	China							
+AGBJ	a1b64f16	131072	GBA AV Adapter (China)	China							bts
 AGBJ	c0a0a979	4194304	GetBackers Dakkanya - Jigoku no Scaramouche (Japan)	Japan			2001	Konami			bts
 AGBJ	d78b5a1f	4194304	Pokemon - Liechi Berry Glitch Fix & Shiny Zigzagoon Distribution (Europe) (Kiosk)	Europe		Kiosk					bts
 AGCJ	30d04ad9	4194304	Guru Logichamp (Japan)	Japan			2001	Compile	puzzle	1	b
@@ -1189,7 +1189,7 @@ AJJE	948531d4	4194304	Jazz Jackrabbit (USA, Europe)	USA,Europe				Jaleco	platfor
 AJKJ	b80aa966	8388608	Jikkyou World Soccer Pocket 2 (Japan)	Japan			2002	Konami	sports	2	bts
 AJLE	b2477b72	8388608	Justice League - Injustice for All (USA)	USA			2001	Midway	platformer	1	bts
 AJLP	d71c4382	8388608	Justice League - Injustice for All (Europe) (En,Fr,De,Es,It)	Europe				Midway	platformer	1	bts
-AJME	96488632	8388608	Jonny Moseley Mad Trix (USA) (En,Fr,De,Es,It)	USA				The 3DO Company	sports	1	b
+AJME	96488632	8388608	Jonny Moseley Mad Trix (USA) (En,Fr,De,Es,It)	USA				The 3DO Company	sports	1	bts
 AJNE	d3ee0c51	4194304	Jimmy Neutron - Boy Genius (USA)	USA			2001	THQ	platformer	4	bts
 AJNX	a9423234	4194304	Jimmy Neutron - Boy Genius (Europe) (En,Fr,De,Es)	Europe				THQ	platformer	4	bts
 AJOJ	70123550	8388608	Magical Houshin (Japan)	Japan			2002				bts
@@ -3480,7 +3480,7 @@ KYGE	e64c265c	8388608	Yoshi Topsy-Turvy (USA)	USA			2005	Nintendo	platformer	1	b
 KYGJ	31594b7a	8388608	Yoshi no Banyuuinryoku (Japan)	Japan				Nintendo	platformer	1	bts
 KYGP	05f4d0aa	8388608	Yoshi's Universal Gravitation (Europe) (En,Fr,De,Es,It)	Europe			2005	Nintendo	platformer	1	bts
 MCAT	b05d5339	1175680	Mooncat's Trio (World)	World							b
-PDA1	424f71e5	1048576	GBA Personal Organizer (USA)	USA							
+PDA1	424f71e5	1048576	GBA Personal Organizer (USA)	USA							bts
 PEAJ	a4ef4e95	4194304	Card e-Reader (Japan)	Japan							bts
 PSAE	8b27cd67	8388608	e-Reader (USA)	USA							bts
 PSAJ	4139e7c3	8388608	Card e-Reader+ (Japan)	Japan							bts
