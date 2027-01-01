@@ -308,7 +308,8 @@ game	modified	hashes	md5	code	kind	name
 11613	2025-12-05 00:49:16	1	07c35fe1c718		hack	Pokemon FireRed - Pokemon Vega (En) (v20200823) (Pokemon Vega Te
 11622	-	914				
 11737	2022-03-28 11:54:16	1	c17c11ca978c		hack	Fire Emblem - The Sacred Stones - Iron Emblem (Alt Menus) (v1.2)
-11815	?	1	9659ad1c3382		hack	Pokemon Emerald - Touhoumon - World Link (v1.42 + flagfix) (Aich
+11815	-	2	9659ad1c3382		hack	Pokemon Emerald - Touhoumon - World Link (v1.42 + flagfix) (Aich
+11815	-	2	dbaec3aca369		hack	Pokemon Emerald - Touhoumon - World Link (v1.42 + flagfix) (Aich
 11840	-	1	2e8a0b195fb8		hack	Pokemon FireRed - Touhou Puppet Play Enhanced (Reloaded) (v6.8d)
 11843	2026-02-17 05:55:09	35				
 12443	2024-07-15 01:46:44	1	1d0d29c33cc9		hack	Pokemon Emerald - Flora Sky (Completed Dex) (Sky)
@@ -328,7 +329,7 @@ game	modified	hashes	md5	code	kind	name
 13772	2025-03-04 21:52:26	3	cb610fc3ead6	A9QJ	translation	Kururin Paradise (Japan) (En) (v1.1.0) (Dimedime)
 13941	2024-09-25 01:47:28	2	b8f3af757403	A2IJ	translation	Magi Nation (Japan) (En) (v1.02) (Aplier)
 14159	-	1				
-14171	?	1	e56da89876f4		prototype	Diddy Kong Pilot (Unknown) (Proto) (2003)
+14171	2023-02-13 09:55:59	1	e56da89876f4		prototype	Diddy Kong Pilot (Unknown) (Proto) (2003)
 14176	-	3	1d4b5c5eb1cd	U33J	translation	Shin Bokura no Taiyou - Gyakushuu no Sabata (Japan) (En) (v0.7b
 14176	-	3	6c9979dc4888	U33J	translation	Shin Bokura no Taiyou - Gyakushuu no Sabata (Japan) (En) (v0.7b)
 14177	2026-01-21 18:03:43	2	44214175b0dc		hack	Castlevania - Aria of Sorrow Persephone (v1.0) (caminopreacher)
@@ -341,7 +342,7 @@ game	modified	hashes	md5	code	kind	name
 14410	-	1	56a151cd2cfc		hack	Pokemon Ruby Destiny - Reign of Legends (destinedjagold)
 14411	-	1	ef880909aefc		hack	Pokemon Ruby Destiny - Rescue Rangers (destinedjagold)
 14412	-	1	ed06b24fa47c		hack	Pokemon Ruby - Ruby Destiny - Broken Timeline (Beta 1) (destined
-14438	-	1	bc7ef5d26a45		hack	Pokemon - Gaia Version (Various)
+14438	2027-01-01 11:08:20	1	bc7ef5d26a45		hack	Pokemon - Gaia Version (Various)
 14458	2022-12-07 00:56:53	1				
 14462	-	2	38057829821c		hack	Pokemon Emerald - Altair (v202009940) (Dr. Akimbo)
 14462	-	2	3d7603d17a05		hack	Pokemon Emerald - Sirius (v202009940) (Dr. Akimbo)
@@ -433,8 +434,8 @@ game	modified	hashes	md5	code	kind	name
 18809	-	2	87dbb4e8403f		hack	Pokemon FireRed - Sors (v1.3) (#Vytron)
 18820	2022-10-19 08:09:08	1	998551e09734		hack	Fire Emblem - The Sacred Stones - Bandit Emblem (v1.0) (RandomWi
 18821	2022-04-01 10:09:41	1	34d0cf3cadfc		hack	Fire Emblem - The Sacred Stones - Bases and Bandits (ArcherBias)
-18834	-	2	05f5ffcea31f		hack	Pokemon Emerald - Perfect Emerald (Original) (v5.5)
-18834	-	2	c05a8d19599f		hack	Pokemon Emerald - Perfect Emerald (Physical Special Split) (v5.5
+18834	2027-01-01 08:07:43	2	05f5ffcea31f		hack	Pokemon Emerald - Perfect Emerald (Original) (v5.5)
+18834	2027-01-01 08:07:43	2	c05a8d19599f		hack	Pokemon Emerald - Perfect Emerald (Physical Special Split) (v5.5
 18839	-	1				
 18968	-	1	80c9b3220f3f		hack	FE8 - Trainee Emblem (v1.3) (ArcherBias)
 18985	2025-07-05 20:02:58	1	63940c626d3b		hack	Pokemon FireRed - Sword and Shield Ultimate Plus (En) (v1.2.1.2)
@@ -487,7 +488,7 @@ game	modified	hashes	md5	code	kind	name
 21881	-	2	ae28a549a110		hack	Pokemon Emerald - R.O.W.E. (v1.8.3) (rioluwott)
 21892	-	1	0fe6daf45e34	AORJ	translation	Oriental Blue - Ao no Tengai (Japan) (En) (v1.0) (Kingcom, Tom)
 21948	2023-03-16 18:37:08	1	766094925834		prototype	Mario Kart XXL (Europe) (Demo)
-21953	?	1	9489e4852e48		hack	Pokemon Emerald - Pokemon Dual-Type Emerald (v2025-03-09) (tommy
+21953	2024-02-24 02:35:09	1	9489e4852e48		hack	Pokemon Emerald - Pokemon Dual-Type Emerald (v2025-03-09) (tommy
 22046	-	1	94586da02bd5		hack	Pokemon FireRed - Ash Kanto - Mewtwo Strikes Back (An_Kit)
 22291	2024-06-20 15:51:30	1	344c07ad6b71		homebrew	Super Block Jump (World) (v1.13a) (Aftermarket) (Unl)
 22389	-	1	c99d310e0c56		hack	FE8 - The Lonely Mirror (v4.1) (Classic) (caladrius)
@@ -752,7 +753,7 @@ game	modified	hashes	md5	code	kind	name
 35148	-	1	c3abde8ad8cc		hack	FE8 - Fire Emblem - Gheb Fe (v0.96) (FurryYunSeong)
 35149	-	1	ee10642dbea5		hack	FE7 - Fire Emblem - Duo Geno Escapo (v1.0) (SageMatthis, CM9)
 35439	2026-01-19 06:41:10	1	04507c08f149	ASPE	prototype	SpongeBob SquarePants - SuperSponge (USA, Europe) (Beta) (2001-0
-35631	?	1	068c1784d3e6		hack	Pokemon Emerald - Pokemon Heart & Soul (v2.0.6) (Lil Dill)
+35631	2026-12-30 15:57:54	1	068c1784d3e6		hack	Pokemon Emerald - Pokemon Heart & Soul (v2.0.6) (Lil Dill)
 36235	-	1				
 36407	-	1	5f78da393160		hack	Pokemon Sapphire - Royal Sapphire (v1.7) (ShockinglyGongas)
 36526	-	2				
@@ -906,5 +907,4 @@ game	modified	hashes	md5	code	kind	name
 50041	-	1	c950a129519f		hack	Yu-Gi-Oh! The Eternal Duelist Soul - Yu-Gi-Oh! Yuggidrasil (v202
 50050	-	1	bbc16a56a1c8		homebrew	CastleEvil (World) (v0.9) (Aftermarket) (Rhody Games)
 50066	-	1	97f2b87aab38		hack	Pokemon Journey v1.0
-50111	?	2	df1ec04c98c1		homebrew	Pokemon Trading Card Game Advanced (v0.9.34)
-50111	?	2	fd2c71369e1d		homebrew	Pokemon Trading Card Game ADVANCED (v0.9.43)
+50111	-	1	882e8b8021d3		homebrew	Pokemon Trading Card Game Advanced (v0.9.47)
